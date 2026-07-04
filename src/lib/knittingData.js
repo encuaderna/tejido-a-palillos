@@ -44,7 +44,7 @@ export const STITCHES = [
       { name: "Bufanda sencilla", level: "intermedio", materials: ["2 ovillos de lana gruesa", "Palillos nº 7"], time: "6-8 horas", steps: ["Montar 25 puntos.", "Tejer en punto bobo hasta alcanzar 150 cm.", "Cerrar puntos.", "Rematar hebras y bloquear."], checklist: ["Montar puntos", "Tejer 50 cm", "Tejer 100 cm", "Tejer 150 cm", "Cerrar y rematar"] },
       { name: "Cojín tejido", level: "desafiante", materials: ["3 ovillos de lana gruesa", "Palillos nº 8", "Relleno de cojín"], time: "10-12 horas", steps: ["Montar 40 puntos.", "Tejer dos paneles iguales de 40x40 cm.", "Coser tres lados.", "Insertar relleno y cerrar."], checklist: ["Panel 1 completo", "Panel 2 completo", "Coser 3 lados", "Insertar relleno", "Cerrar último lado"] }
     ],
-    image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&q=80"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/R%C3%A4tstickning.jpg/400px-R%C3%A4tstickning.jpg"
   },
   {
     id: "punto-reves",
@@ -80,7 +80,7 @@ export const STITCHES = [
       { name: "Cuello cerrado", level: "intermedio", materials: ["1 ovillo de lana suave", "Palillos nº 6"], time: "4-5 horas", steps: ["Montar 60 puntos.", "Tejer en punto jersey por 25 cm.", "Cerrar y coser los extremos formando un tubo."], checklist: ["Montar puntos", "Tejer 10 cm", "Tejer 25 cm", "Cerrar y coser"] },
       { name: "Gorro básico", level: "desafiante", materials: ["1 ovillo de lana gruesa", "Palillos circulares nº 7"], time: "5-7 horas", steps: ["Montar 60 puntos.", "Tejer 15 cm en punto jersey.", "Hacer disminuciones cada 2 vueltas.", "Cerrar y rematar la punta."], checklist: ["Montar puntos", "Cuerpo del gorro", "Disminuciones", "Cerrar punta", "Rematar"] }
     ],
-    image: "https://images.unsplash.com/photo-1606757389723-22a8b8e69f3d?w=400&q=80"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Purl_stitch.jpg/400px-Purl_stitch.jpg"
   },
   {
     id: "punto-bobo",
@@ -116,7 +116,7 @@ export const STITCHES = [
       { name: "Manta de bebé", level: "intermedio", materials: ["4 ovillos de lana suave", "Palillos nº 7"], time: "15-20 horas", steps: ["Montar 80 puntos.", "Tejer en punto bobo hasta 80 cm.", "Cerrar puntos.", "Rematar y bloquear."], checklist: ["Montar puntos", "Tejer 20 cm", "Tejer 40 cm", "Tejer 60 cm", "Tejer 80 cm", "Cerrar y bloquear"] },
       { name: "Bolso tejido", level: "desafiante", materials: ["2 ovillos de lana rústica", "Palillos nº 8", "Botón grande"], time: "8-10 horas", steps: ["Tejer dos rectángulos de 30x35 cm.", "Coser los laterales e inferior.", "Tejer tira para asa.", "Coser asa y añadir botón."], checklist: ["Rectángulo 1", "Rectángulo 2", "Coser laterales", "Tejer asa", "Coser asa", "Añadir botón"] }
     ],
-    image: "https://images.unsplash.com/photo-1603308858543-1c3a4f00ac37?w=400&q=80"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Garter_stitch_knitting.jpg/400px-Garter_stitch_knitting.jpg"
   },
   {
     id: "montaje-puntos",
@@ -154,7 +154,7 @@ export const STITCHES = [
       { name: "Marcapáginas tejido", level: "intermedio", materials: ["Lana fina", "Palillos nº 3"], time: "1-2 horas", steps: ["Montar 5 puntos.", "Tejer 20 cm en punto bobo.", "Cerrar puntos.", "Añadir borla decorativa."], checklist: ["Montar 5 puntos", "Tejer 20 cm", "Cerrar", "Hacer borla", "Coser borla"] },
       { name: "Diadema tejida", level: "desafiante", materials: ["Lana suave", "Palillos nº 5", "Botón"], time: "2-3 horas", steps: ["Montar 10 puntos.", "Tejer 45 cm en punto elástico.", "Cerrar puntos.", "Coser extremos y añadir botón."], checklist: ["Montar puntos", "Tejer banda", "Cerrar", "Coser", "Añadir botón"] }
     ],
-    image: "https://images.unsplash.com/photo-1594736797933-d0401ba2fe39?w=400&q=80"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Casting_on_a_knitting_stitch.jpg/400px-Casting_on_a_knitting_stitch.jpg"
   },
   {
     id: "cerrar-puntos",
@@ -192,7 +192,7 @@ export const STITCHES = [
       { name: "Funda de celular", level: "intermedio", materials: ["Lana de algodón", "Palillos nº 4", "Aguja lanera"], time: "2-3 horas", steps: ["Montar puntos según el ancho del celular.", "Tejer un rectángulo del largo adecuado.", "Cerrar puntos.", "Doblar y coser un lateral y la base."], checklist: ["Montar puntos", "Tejer rectángulo", "Cerrar", "Coser lateral", "Coser base"] },
       { name: "Estuche para lentes", level: "desafiante", materials: ["Lana de algodón gruesa", "Palillos nº 5", "Botón", "Aguja lanera"], time: "3-4 horas", steps: ["Montar 20 puntos.", "Tejer rectángulo de 18 cm.", "Cerrar puntos.", "Doblar, coser y añadir solapa con botón."], checklist: ["Tejer pieza", "Cerrar", "Doblar y coser", "Hacer solapa", "Coser botón", "Hacer ojal"] }
     ],
-    image: "https://images.unsplash.com/photo-1559087867-ce4c91325525?w=400&q=80"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Casting_off.jpg/400px-Casting_off.jpg"
   },
 
   // INTERMEDIATE (5)
@@ -230,7 +230,7 @@ export const STITCHES = [
       { name: "Polaina corta", level: "intermedio", materials: ["1 ovillo de lana gruesa", "Palillos circulares nº 6"], time: "5-6 horas", steps: ["Montar 40 puntos en circular.", "Tejer 5 cm de elástico 1x1.", "Continuar en jersey hasta 20 cm.", "Terminar con 5 cm de elástico.", "Cerrar."], checklist: ["Elástico inferior", "Cuerpo jersey", "Elástico superior", "Cerrar"] },
       { name: "Chaleco sin mangas", level: "desafiante", materials: ["3 ovillos de lana", "Palillos nº 6", "Aguja lanera"], time: "20-25 horas", steps: ["Tejer panel delantero en jersey.", "Tejer panel trasero.", "Dar forma a sisas y cuello.", "Coser hombros y laterales.", "Añadir bordes de elástico."], checklist: ["Panel delantero", "Panel trasero", "Forma de sisas", "Coser hombros", "Coser laterales", "Bordes"] }
     ],
-    image: "https://images.unsplash.com/photo-1599733594230-6b823276d24f?w=400&q=80"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Stockinette.jpg/400px-Stockinette.jpg"
   },
   {
     id: "punto-elastico",
@@ -266,7 +266,7 @@ export const STITCHES = [
       { name: "Cuello elástico", level: "intermedio", materials: ["2 ovillos de lana suave", "Palillos circulares nº 6"], time: "4-5 horas", steps: ["Montar 80 puntos en circular.", "Tejer en elástico 1x1 por 25 cm.", "Cerrar elásticamente."], checklist: ["Montar en circular", "Tejer 10 cm", "Tejer 25 cm", "Cierre elástico"] },
       { name: "Gorro con doblez", level: "desafiante", materials: ["1 ovillo de lana gruesa", "Palillos circulares nº 7"], time: "5-7 horas", steps: ["Montar 72 puntos.", "Tejer 20 cm en elástico 1x1.", "Comenzar disminuciones.", "Cerrar la corona."], checklist: ["Montar", "Cuerpo elástico", "Inicio disminuciones", "Corona", "Rematar"] }
     ],
-    image: "https://images.unsplash.com/photo-1584466977773-e625c37cdd50?w=400&q=80"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Ribbing.jpg/400px-Ribbing.jpg"
   },
   {
     id: "punto-arroz",
@@ -302,7 +302,7 @@ export const STITCHES = [
       { name: "Funda de almohadón", level: "intermedio", materials: ["2 ovillos de lana", "Palillos nº 6", "Almohadón"], time: "8-10 horas", steps: ["Tejer dos paneles de 40x40 cm en punto arroz.", "Coser tres lados.", "Insertar almohadón.", "Cerrar con botones."], checklist: ["Panel 1", "Panel 2", "Coser 3 lados", "Añadir botones", "Insertar almohadón"] },
       { name: "Manta de regazo", level: "desafiante", materials: ["5 ovillos de lana suave", "Palillos nº 8"], time: "25-30 horas", steps: ["Montar 100 puntos.", "Tejer completamente en punto arroz.", "Continuar hasta 120 cm.", "Cerrar y bloquear."], checklist: ["Montar", "Tejer 30 cm", "Tejer 60 cm", "Tejer 90 cm", "Tejer 120 cm", "Cerrar y bloquear"] }
     ],
-    image: "https://images.unsplash.com/photo-1571019613576-2b22c76fd955?w=400&q=80"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Seed_stitch_knitting.jpg/400px-Seed_stitch_knitting.jpg"
   },
   {
     id: "aumentos",
@@ -339,7 +339,7 @@ export const STITCHES = [
       { name: "Hoja decorativa", level: "intermedio", materials: ["Lana verde", "Palillos nº 4"], time: "2-3 horas", steps: ["Montar 3 puntos.", "Aumentar simétricamente para forma de hoja.", "Al llegar al ancho máximo, comenzar disminuciones.", "Cerrar en punta."], checklist: ["Inicio", "Fase de aumento", "Ancho máximo", "Fase de disminución", "Punta final"] },
       { name: "Chal triangular", level: "desafiante", materials: ["2 ovillos de lana fina", "Palillos circulares nº 5"], time: "15-20 horas", steps: ["Montar 3 puntos.", "Aumentar al inicio y final de cada vuelta de derecho.", "Continuar hasta el ancho deseado.", "Cerrar elásticamente.", "Bloquear para abrir el patrón."], checklist: ["Montar 3 puntos", "Tejer 30 cm de ancho", "Tejer 60 cm", "Ancho final", "Cerrar", "Bloquear"] }
     ],
-    image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&q=80"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Kfb_increase.jpg/400px-Kfb_increase.jpg"
   },
   {
     id: "disminuciones",
@@ -376,7 +376,7 @@ export const STITCHES = [
       { name: "Gorrito de bebé", level: "intermedio", materials: ["1 ovillo de lana suave de bebé", "Palillos nº 4"], time: "4-5 horas", steps: ["Montar 60 puntos.", "Tejer cuerpo en punto jersey.", "Disminuir uniformemente para la corona.", "Cerrar con punto estrella."], checklist: ["Borde elástico", "Cuerpo", "Disminuciones corona", "Cerrar estrella"] },
       { name: "Calcetines básicos", level: "desafiante", materials: ["1 ovillo de lana para calcetines", "Palillos de doble punta nº 3"], time: "12-15 horas", steps: ["Montar en 4 agujas.", "Tejer caña en elástico.", "Formar talón con vueltas cortas.", "Disminuir para empeine.", "Cerrar punta."], checklist: ["Caña", "Talón", "Empeine", "Pie", "Punta"] }
     ],
-    image: "https://images.unsplash.com/photo-1606757389723-22a8b8e69f3d?w=400&q=80"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/K2tog_decrease.jpg/400px-K2tog_decrease.jpg"
   },
 
   // ADVANCED (5)
@@ -414,7 +414,7 @@ export const STITCHES = [
       { name: "Pañuelo calado", level: "intermedio", materials: ["1 ovillo de lana fina", "Palillos nº 4"], time: "10-12 horas", steps: ["Montar puntos.", "Tejer patrón de calado en zigzag.", "Continuar hasta el largo deseado.", "Cerrar.", "Bloquear."], checklist: ["Montar", "Patrón zigzag 25%", "Patrón zigzag 50%", "Patrón zigzag 75%", "Cerrar", "Bloquear"] },
       { name: "Chal de encaje", level: "desafiante", materials: ["2 ovillos de lana fina", "Palillos circulares nº 4", "Alfileres de bloqueo"], time: "30-40 horas", steps: ["Montar pocos puntos y aumentar formando triángulo.", "Incorporar patrón de calado complejo.", "Tejer borde decorativo.", "Cerrar.", "Bloquear exhaustivamente."], checklist: ["Inicio triangular", "Cuerpo con calado", "Borde decorativo", "Cierre", "Bloqueo"] }
     ],
-    image: "https://images.unsplash.com/photo-1603308858543-1c3a4f00ac37?w=400&q=80"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Lace_knitting_sample.jpg/400px-Lace_knitting_sample.jpg"
   },
   {
     id: "trenzas",
@@ -451,7 +451,7 @@ export const STITCHES = [
       { name: "Banda para el pelo con trenza", level: "intermedio", materials: ["Lana media", "Palillos nº 5", "Aguja auxiliar"], time: "3-4 horas", steps: ["Montar 16 puntos.", "Tejer con trenza central.", "Continuar hasta 50 cm.", "Cerrar y coser extremos."], checklist: ["Montar", "Patrón de trenza", "Largo completo", "Cerrar", "Coser"] },
       { name: "Funda de cojín con trenzas", level: "desafiante", materials: ["3 ovillos de lana gruesa", "Palillos nº 7", "Aguja auxiliar"], time: "15-18 horas", steps: ["Tejer panel frontal con múltiples trenzas.", "Tejer panel trasero liso.", "Coser paneles.", "Insertar cojín."], checklist: ["Panel frontal con trenzas", "Panel trasero", "Coser 3 lados", "Insertar cojín", "Cerrar"] }
     ],
-    image: "https://images.unsplash.com/photo-1594736797933-d0401ba2fe39?w=400&q=80"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Aran_knitting.jpg/400px-Aran_knitting.jpg"
   },
   {
     id: "jacquard",
@@ -488,7 +488,7 @@ export const STITCHES = [
       { name: "Gorro Fair Isle", level: "intermedio", materials: ["2 colores de lana", "Palillos circulares nº 5"], time: "8-10 horas", steps: ["Montar en circular.", "Tejer borde de elástico en color principal.", "Seguir gráfico de Fair Isle.", "Disminuir para corona.", "Cerrar."], checklist: ["Borde", "Patrón Fair Isle 50%", "Patrón completo", "Disminuciones", "Cerrar"] },
       { name: "Manoplas con patrón", level: "desafiante", materials: ["2-3 colores de lana", "Palillos doble punta nº 4"], time: "12-15 horas", steps: ["Montar para puño.", "Tejer puño en elástico.", "Seguir gráfico con patrón noruego.", "Formar pulgar.", "Cerrar punta."], checklist: ["Puño manopla 1", "Patrón manopla 1", "Pulgar manopla 1", "Puño manopla 2", "Patrón manopla 2", "Pulgar manopla 2"] }
     ],
-    image: "https://images.unsplash.com/photo-1559087867-ce4c91325525?w=400&q=80"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Fair_isle_yoke.jpg/400px-Fair_isle_yoke.jpg"
   },
   {
     id: "punto-brioche",
@@ -524,7 +524,7 @@ export const STITCHES = [
       { name: "Bufanda brioche bicolor", level: "intermedio", materials: ["2 ovillos de colores contrastantes", "Palillos nº 7"], time: "12-15 horas", steps: ["Montar con color A.", "Tejer brioche alternando colores.", "Cada lado mostrará un color principal.", "Cerrar.", "Rematar hebras."], checklist: ["Montar", "Inicio bicolor", "Tejer 50 cm", "Tejer 120 cm", "Cerrar", "Rematar"] },
       { name: "Cojín brioche", level: "desafiante", materials: ["3 ovillos de lana gruesa", "Palillos nº 8", "Relleno"], time: "18-22 horas", steps: ["Tejer dos paneles en brioche.", "Bloquear los paneles.", "Coser tres lados.", "Insertar relleno.", "Cerrar."], checklist: ["Panel 1", "Panel 2", "Bloquear", "Coser", "Rellenar", "Cerrar"] }
     ],
-    image: "https://images.unsplash.com/photo-1584466977773-e625c37cdd50?w=400&q=80"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Patentstickning.jpg/400px-Patentstickning.jpg"
   },
   {
     id: "intarsia",
@@ -561,7 +561,7 @@ export const STITCHES = [
       { name: "Paño con diseño geométrico", level: "intermedio", materials: ["2-3 colores de lana de algodón", "Palillos nº 5"], time: "5-7 horas", steps: ["Montar 35 puntos.", "Seguir gráfico con formas geométricas.", "Cruzar hebras en cada cambio.", "Cerrar.", "Rematar todas las hebras."], checklist: ["Montar", "Gráfico 25%", "Gráfico 50%", "Gráfico 75%", "Cerrar", "Rematar hebras"] },
       { name: "Cojín con inicial", level: "desafiante", materials: ["2 colores de lana gruesa", "Palillos nº 7", "Gráfico con letra"], time: "12-15 horas", steps: ["Diseñar gráfico con la inicial.", "Tejer panel frontal siguiendo el gráfico.", "Tejer panel trasero liso.", "Coser y rellenar."], checklist: ["Gráfico diseñado", "Panel frontal inicio", "Letra completa", "Panel trasero", "Coser y rellenar"] }
     ],
-    image: "https://images.unsplash.com/photo-1571019613576-2b22c76fd955?w=400&q=80"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Intarsia_square.jpg/400px-Intarsia_square.jpg"
   }
 ];
 

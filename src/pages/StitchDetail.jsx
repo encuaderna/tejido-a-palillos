@@ -43,11 +43,13 @@ export default function StitchDetail() {
 
       {/* Hero image */}
       <div className="relative h-44 sm:h-60 overflow-hidden bg-stone-200">
+        <div className="absolute inset-0 flex items-center justify-center text-6xl text-stone-300 select-none">🧶</div>
         <img
           src={stitch.image}
           alt={stitch.name}
-          className="w-full h-full object-cover"
+          className="relative w-full h-full object-cover"
           loading="eager"
+          onError={(e) => { e.target.style.display = 'none'; }}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-black/10 to-transparent" />
         <div className="absolute bottom-3 left-4 flex items-center gap-2">

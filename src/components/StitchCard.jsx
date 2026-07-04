@@ -12,11 +12,12 @@ export default function StitchCard({ stitch, completed = false }) {
       className="group block bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all border border-stone-100 active:scale-[0.98]"
     >
       <div className="relative h-32 sm:h-36 overflow-hidden bg-stone-100">
+        <div className="absolute inset-0 flex items-center justify-center text-3xl text-stone-200 select-none">🧶</div>
         <img
           src={stitch.image}
           alt={stitch.name}
           loading="lazy"
-          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+          className="relative w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
           onError={(e) => { e.target.style.display = 'none'; }}
         />
         {completed && (
