@@ -4,14 +4,14 @@ import { STITCHES } from "@/lib/knittingData";
 import { getCompletedStitches, toggleStitchCompleted } from "@/lib/storageHelper";
 import LevelBadge from "@/components/LevelBadge";
 import PageHeader from "@/components/PageHeader";
-import { CheckCircle2, Circle, AlertTriangle, Lightbulb, Package, List, ChevronDown, ChevronUp, Plus } from "lucide-react";
+import { CheckCircle2, Circle, AlertTriangle, Lightbulb, Package, List, ChevronDown, ChevronUp } from "lucide-react";
+import StitchProjects from "@/components/StitchProjects";
 
 export default function StitchDetail() {
   const { id } = useParams();
   const stitch = STITCHES.find((s) => s.id === id);
   const [completed, setCompleted] = useState([]);
   const [showErrors, setShowErrors] = useState(false);
-  const [showProjects, setShowProjects] = useState(false);
 
   useEffect(() => {
     setCompleted(getCompletedStitches());
@@ -145,47 +145,7 @@ export default function StitchDetail() {
         </section>
 
         {/* Projects */}
-        <section>
-          <button
-            onClick={() => setShowProjects(!showProjects)}
-            className="flex items-center justify-between w-full bg-emerald-50 rounded-2xl p-3.5 border border-emerald-100 text-left"
-          >
-            <span className="flex items-center gap-2 font-semibold text-emerald-800 text-sm">
-              📁 Proyectos sugeridos ({stitch.projects.length})
-            </span>
-            {showProjects ? <ChevronUp className="w-4 h-4 text-emerald-400" /> : <ChevronDown className="w-4 h-4 text-emerald-400" />}
-          </button>
-          {showProjects && (
-            <div className="mt-2 space-y-3">
-              {stitch.projects.map((proj, i) => (
-                <div key={i} className="bg-white rounded-xl p-4 border border-stone-100">
-                  <div className="flex items-start justify-between gap-2 mb-2">
-                    <h4 className="font-semibold text-stone-800 text-sm">{proj.name}</h4>
-                    <span className="flex-shrink-0 text-[10px] px-2 py-0.5 rounded-full bg-stone-100 text-stone-500 capitalize">{proj.level}</span>
-                  </div>
-                  <div className="flex gap-3 text-xs text-stone-400 mb-3">
-                    <span>⏱ {proj.time}</span>
-                    <span>🧶 {proj.materials.length} materiales</span>
-                  </div>
-                  <ol className="space-y-1 mb-3">
-                    {proj.steps.map((step, j) => (
-                      <li key={j} className="text-xs text-stone-600 flex gap-2">
-                        <span className="text-amber-500 font-bold flex-shrink-0">{j + 1}.</span>
-                        <span>{step}</span>
-                      </li>
-                    ))}
-                  </ol>
-                  <Link
-                    to={`/proyectos?add=${encodeURIComponent(proj.name)}&stitch=${encodeURIComponent(stitch.name)}`}
-                    className="inline-flex items-center gap-1 text-xs text-amber-600 font-semibold hover:text-amber-700 bg-amber-50 px-3 py-1.5 rounded-lg"
-                  >
-                    <Plus className="w-3 h-3" /> Agregar a mis proyectos
-                  </Link>
-                </div>
-              ))}
-            </div>
-          )}
-        </section>
+        <StitchProjects projects={stitch.projects} stitchName={stitch.name} />
       </div>
     </div>
   );

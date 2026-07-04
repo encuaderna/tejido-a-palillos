@@ -40,9 +40,34 @@ export const STITCHES = [
       "La hebra siempre se enrolla de derecha a izquierda alrededor del palillo."
     ],
     projects: [
-      { name: "Paño de cocina básico", level: "simple", materials: ["Lana de algodón", "Palillos nº 5"], time: "2-3 horas", steps: ["Montar 30 puntos.", "Tejer todas las vueltas en punto derecho (punto bobo).", "Continuar hasta obtener un cuadrado de 20x20 cm.", "Cerrar puntos.", "Rematar hebras."], checklist: ["Montar puntos", "Tejer 40 vueltas", "Cerrar puntos", "Rematar hebras"] },
-      { name: "Bufanda sencilla", level: "intermedio", materials: ["2 ovillos de lana gruesa", "Palillos nº 7"], time: "6-8 horas", steps: ["Montar 25 puntos.", "Tejer en punto bobo hasta alcanzar 150 cm.", "Cerrar puntos.", "Rematar hebras y bloquear."], checklist: ["Montar puntos", "Tejer 50 cm", "Tejer 100 cm", "Tejer 150 cm", "Cerrar y rematar"] },
-      { name: "Cojín tejido", level: "desafiante", materials: ["3 ovillos de lana gruesa", "Palillos nº 8", "Relleno de cojín"], time: "10-12 horas", steps: ["Montar 40 puntos.", "Tejer dos paneles iguales de 40x40 cm.", "Coser tres lados.", "Insertar relleno y cerrar."], checklist: ["Panel 1 completo", "Panel 2 completo", "Coser 3 lados", "Insertar relleno", "Cerrar último lado"] }
+      {
+        level: "niños",
+        title: "Pulsera de colores",
+        materials: ["Lana gruesa de colores", "Palillos nº 7"],
+        steps: ["Monta 4 puntos.", "Teje 15 cm en punto derecho.", "Cierra los puntos.", "Ata los extremos alrededor de la muñeca."],
+        tips: "Usa lana de colores brillantes para que sea más divertido."
+      },
+      {
+        level: "básico",
+        title: "Paño de cocina",
+        materials: ["Lana de algodón", "Palillos nº 5"],
+        steps: ["Monta 25 puntos.", "Teje todas las vueltas en punto derecho.", "Continúa hasta 20 cm de largo.", "Cierra los puntos.", "Remata las hebras."],
+        tips: "El algodón es ideal porque absorbe bien y se lava fácil."
+      },
+      {
+        level: "intermedio",
+        title: "Bufanda larga",
+        materials: ["2 ovillos de lana gruesa", "Palillos nº 7"],
+        steps: ["Monta 20 puntos.", "Teje en punto derecho durante 150 cm.", "Cierra los puntos.", "Remata las hebras.", "Opcional: agrega flecos en los extremos.", "Bloquea si usas lana natural."],
+        tips: "Cuenta las vueltas por grupos de 10 para no perderte."
+      },
+      {
+        level: "avanzado",
+        title: "Camino de mesa con diseño en relieve",
+        materials: ["3 ovillos de lana de algodón", "Palillos nº 5", "Aguja lanera"],
+        steps: ["Monta 40 puntos.", "Teje 5 cm en punto bobo como borde.", "Alterna secciones de punto derecho liso con secciones de nervios (punto derecho en el revés).", "Continúa el patrón hasta 120 cm.", "Teje 5 cm en punto bobo de cierre.", "Cierra los puntos.", "Remata todas las hebras.", "Bloquea húmedo para definir el relieve."],
+        tips: "El punto derecho sobre el revés crea un relieve sutil muy elegante."
+      }
     ],
     image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Garterstitch.jpg/400px-Garterstitch.jpg"
   },
@@ -76,9 +101,34 @@ export const STITCHES = [
       "Observa la textura: el revés forma bultitos horizontales."
     ],
     projects: [
-      { name: "Muestra de punto jersey", level: "simple", materials: ["Lana lisa", "Palillos nº 5"], time: "1-2 horas", steps: ["Montar 20 puntos.", "Vuelta 1: todo derecho.", "Vuelta 2: todo revés.", "Alternar hasta tener 15 cm.", "Cerrar puntos."], checklist: ["Montar puntos", "5 vueltas", "10 vueltas", "Cerrar"] },
-      { name: "Cuello cerrado", level: "intermedio", materials: ["1 ovillo de lana suave", "Palillos nº 6"], time: "4-5 horas", steps: ["Montar 60 puntos.", "Tejer en punto jersey por 25 cm.", "Cerrar y coser los extremos formando un tubo."], checklist: ["Montar puntos", "Tejer 10 cm", "Tejer 25 cm", "Cerrar y coser"] },
-      { name: "Gorro básico", level: "desafiante", materials: ["1 ovillo de lana gruesa", "Palillos circulares nº 7"], time: "5-7 horas", steps: ["Montar 60 puntos.", "Tejer 15 cm en punto jersey.", "Hacer disminuciones cada 2 vueltas.", "Cerrar y rematar la punta."], checklist: ["Montar puntos", "Cuerpo del gorro", "Disminuciones", "Cerrar punta", "Rematar"] }
+      {
+        level: "niños",
+        title: "Muestra de texturas",
+        materials: ["Lana gruesa de color liso", "Palillos nº 7"],
+        steps: ["Monta 10 puntos.", "Teje 3 vueltas en punto derecho.", "Teje 3 vueltas en punto revés.", "Observa la diferencia de textura.", "Cierra los puntos."],
+        tips: "Ver y tocar la diferencia entre derecho y revés es la mejor forma de aprenderlo."
+      },
+      {
+        level: "básico",
+        title: "Paño facial reversible",
+        materials: ["Lana de algodón suave", "Palillos nº 5"],
+        steps: ["Monta 20 puntos.", "Alterna: vuelta de derecho, vuelta de revés.", "Continúa hasta 15 cm.", "Cierra los puntos.", "Remata las hebras."],
+        tips: "El algodón es suave para la piel y fácil de lavar."
+      },
+      {
+        level: "intermedio",
+        title: "Cuello tubo sencillo",
+        materials: ["1 ovillo de lana suave", "Palillos nº 6", "Aguja lanera"],
+        steps: ["Monta 50 puntos.", "Teje en punto jersey por 20 cm.", "Cierra los puntos.", "Dobla el tejido y cose los extremos laterales formando un tubo.", "Remata las hebras interiores.", "Bloquea suavemente con vapor."],
+        tips: "Deja 2–3 puntos de borde en punto bobo para que el tubo no se enrolle."
+      },
+      {
+        level: "avanzado",
+        title: "Top sin mangas en punto jersey",
+        materials: ["4 ovillos de lana media", "Palillos nº 5", "Palillos circulares nº 5", "Aguja lanera"],
+        steps: ["Teje el panel trasero: monta según talla y teje jersey hasta el largo deseado.", "Forma las sisas con disminuciones graduales.", "Teje el panel delantero igual con escote en V.", "Une los hombros con costura de tres agujas.", "Cose los laterales.", "Recoge los puntos del cuello y mangas con palillos circulares.", "Teje bordes en punto elástico.", "Bloquea la pieza terminada."],
+        tips: "Haz siempre una muestra de tensión antes de comenzar para que la talla sea exacta."
+      }
     ],
     image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/RL_-_linke_Seite.jpg/400px-RL_-_linke_Seite.jpg"
   },
@@ -112,9 +162,34 @@ export const STITCHES = [
       "Marca un lado con un marcador de puntos para orientarte."
     ],
     projects: [
-      { name: "Posavasos tejidos", level: "simple", materials: ["Restos de lana de algodón", "Palillos nº 4"], time: "30 min c/u", steps: ["Montar 15 puntos.", "Tejer en punto bobo hasta formar un cuadrado.", "Cerrar puntos.", "Rematar hebras."], checklist: ["Montar puntos", "Tejer cuadrado", "Cerrar", "Rematar"] },
-      { name: "Manta de bebé", level: "intermedio", materials: ["4 ovillos de lana suave", "Palillos nº 7"], time: "15-20 horas", steps: ["Montar 80 puntos.", "Tejer en punto bobo hasta 80 cm.", "Cerrar puntos.", "Rematar y bloquear."], checklist: ["Montar puntos", "Tejer 20 cm", "Tejer 40 cm", "Tejer 60 cm", "Tejer 80 cm", "Cerrar y bloquear"] },
-      { name: "Bolso tejido", level: "desafiante", materials: ["2 ovillos de lana rústica", "Palillos nº 8", "Botón grande"], time: "8-10 horas", steps: ["Tejer dos rectángulos de 30x35 cm.", "Coser los laterales e inferior.", "Tejer tira para asa.", "Coser asa y añadir botón."], checklist: ["Rectángulo 1", "Rectángulo 2", "Coser laterales", "Tejer asa", "Coser asa", "Añadir botón"] }
+      {
+        level: "niños",
+        title: "Posavasos cuadrado",
+        materials: ["Restos de lana gruesa de colores", "Palillos nº 7"],
+        steps: ["Monta 12 puntos.", "Teje en punto bobo hasta formar un cuadrado.", "Cierra los puntos.", "Remata las hebras."],
+        tips: "Cuando el largo es igual al ancho, ¡ya tienes tu cuadrado!"
+      },
+      {
+        level: "básico",
+        title: "Marcapáginas tejido",
+        materials: ["Lana gruesa de un color", "Palillos nº 7"],
+        steps: ["Monta 5 puntos.", "Teje en punto bobo durante 20 cm.", "Cierra los puntos.", "Hace una borla con la hebra sobrante y átala al extremo.", "Remata las hebras."],
+        tips: "Punto bobo es perfecto aquí porque no se enrolla ni se tuerce."
+      },
+      {
+        level: "intermedio",
+        title: "Bolso de mercado",
+        materials: ["2 ovillos de lana rústica", "Palillos nº 8", "Aguja lanera"],
+        steps: ["Monta 40 puntos.", "Teje en punto bobo hasta 35 cm de alto.", "Cierra los puntos.", "Dobla por la mitad y cose los laterales.", "Recoge 8 puntos en cada lado para el asa.", "Teje el asa en punto bobo hasta 40 cm.", "Cierra y cose el otro extremo al lado opuesto.", "Remata todas las hebras."],
+        tips: "La lana rústica encoge al lavarse así que monta unos puntos de más."
+      },
+      {
+        level: "avanzado",
+        title: "Manta de regazo con rayas y borde",
+        materials: ["5 ovillos en 2 colores contrastantes", "Palillos nº 8 o 9", "Aguja lanera"],
+        steps: ["Monta 90 puntos con el color A.", "Teje 8 cm en punto bobo (borde inferior).", "Alterna: 10 vueltas color A, 10 vueltas color B para crear rayas.", "Mantén siempre 5 puntos de punto bobo en cada lateral como borde.", "Continúa hasta 110 cm.", "Teje 8 cm en punto bobo con color A (borde superior).", "Cierra los puntos.", "Bloquea húmedo para aplanar."],
+        tips: "Al cambiar de color, lleva la hebra suelta por el lateral con movimientos sueltos."
+      }
     ],
     image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/R%C3%A4tstickning.jpg/400px-R%C3%A4tstickning.jpg"
   },
@@ -150,9 +225,34 @@ export const STITCHES = [
       "Usa un contador de vueltas o marca cada 10 puntos."
     ],
     projects: [
-      { name: "Práctica de montaje", level: "simple", materials: ["Lana de práctica", "Palillos nº 6"], time: "30 min", steps: ["Practicar montaje de 10 puntos.", "Desmontar y repetir.", "Montar 20 puntos.", "Montar 30 puntos."], checklist: ["Montar 10 puntos", "Montar 20 puntos", "Montar 30 puntos", "Tensión uniforme"] },
-      { name: "Marcapáginas tejido", level: "intermedio", materials: ["Lana fina", "Palillos nº 3"], time: "1-2 horas", steps: ["Montar 5 puntos.", "Tejer 20 cm en punto bobo.", "Cerrar puntos.", "Añadir borla decorativa."], checklist: ["Montar 5 puntos", "Tejer 20 cm", "Cerrar", "Hacer borla", "Coser borla"] },
-      { name: "Diadema tejida", level: "desafiante", materials: ["Lana suave", "Palillos nº 5", "Botón"], time: "2-3 horas", steps: ["Montar 10 puntos.", "Tejer 45 cm en punto elástico.", "Cerrar puntos.", "Coser extremos y añadir botón."], checklist: ["Montar puntos", "Tejer banda", "Cerrar", "Coser", "Añadir botón"] }
+      {
+        level: "niños",
+        title: "Collar de puntos de colores",
+        materials: ["Lana gruesa de 2 colores", "Palillos nº 8"],
+        steps: ["Monta 3 puntos con color A.", "Teje 5 cm.", "Cambia al color B y teje 5 cm más.", "Repite hasta tener 40 cm.", "Cierra los puntos y ata los extremos."],
+        tips: "Practicar el montaje con lana gruesa es más fácil porque los puntos se ven mejor."
+      },
+      {
+        level: "básico",
+        title: "Tira decorativa para regalo",
+        materials: ["Lana de colores", "Palillos nº 6"],
+        steps: ["Monta 4 puntos con nudo firme.", "Teje 30 cm en punto bobo.", "Cierra los puntos.", "Usa la tira como lazo para envolver regalos."],
+        tips: "El nudo del montaje debe ser ni muy apretado ni muy suelto para deslizar bien."
+      },
+      {
+        level: "intermedio",
+        title: "Diadema elástica con botón",
+        materials: ["Lana media suave", "Palillos nº 5", "1 botón", "Aguja lanera"],
+        steps: ["Monta 10 puntos.", "Teje 3 cm en punto bobo.", "Continúa en punto elástico 1x1 hasta 40 cm.", "Teje 3 cm en punto bobo.", "Cierra los puntos.", "En un extremo haz un ojal (salta 2 puntos).", "Cose el botón en el otro extremo.", "Ajusta al tamaño de cabeza deseado."],
+        tips: "Montar con tensión consistente desde el primer punto da un borde de mejor aspecto."
+      },
+      {
+        level: "avanzado",
+        title: "Chal rectangularo con borde de encaje básico",
+        materials: ["3 ovillos de lana fina", "Palillos nº 4", "Alfileres de bloqueo"],
+        steps: ["Monta 80 puntos con el método elástico (dos agujas).", "Teje 5 cm en punto arroz (borde).", "Continúa en punto jersey manteniendo 4 puntos de arroz en cada lateral.", "Al llegar a 140 cm teje 5 cm en punto arroz.", "Cierra de forma elástica (con palillo un número mayor).", "Remata todas las hebras.", "Bloquea húmedo fijando con alfileres.", "Deja secar completamente antes de desprender."],
+        tips: "El montaje elástico es clave para que el borde inicial tenga la misma elasticidad que el cierre."
+      }
     ],
     image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Cabel-caston-slip-new-stitch-on-needle.jpg/400px-Cabel-caston-slip-new-stitch-on-needle.jpg"
   },
@@ -188,9 +288,34 @@ export const STITCHES = [
       "Deja al menos 15 cm de cola para poder enhebrar la aguja."
     ],
     projects: [
-      { name: "Práctica de cierre", level: "simple", materials: ["Muestra tejida", "Palillos"], time: "15 min", steps: ["Toma una muestra ya tejida.", "Practica el cierre básico.", "Observa la tensión del borde.", "Repite si es necesario."], checklist: ["Cierre básico", "Tensión uniforme", "Último punto asegurado", "Hebra rematada"] },
-      { name: "Funda de celular", level: "intermedio", materials: ["Lana de algodón", "Palillos nº 4", "Aguja lanera"], time: "2-3 horas", steps: ["Montar puntos según el ancho del celular.", "Tejer un rectángulo del largo adecuado.", "Cerrar puntos.", "Doblar y coser un lateral y la base."], checklist: ["Montar puntos", "Tejer rectángulo", "Cerrar", "Coser lateral", "Coser base"] },
-      { name: "Estuche para lentes", level: "desafiante", materials: ["Lana de algodón gruesa", "Palillos nº 5", "Botón", "Aguja lanera"], time: "3-4 horas", steps: ["Montar 20 puntos.", "Tejer rectángulo de 18 cm.", "Cerrar puntos.", "Doblar, coser y añadir solapa con botón."], checklist: ["Tejer pieza", "Cerrar", "Doblar y coser", "Hacer solapa", "Coser botón", "Hacer ojal"] }
+      {
+        level: "niños",
+        title: "Muestra con borde terminado",
+        materials: ["Lana gruesa de color llamativo", "Palillos nº 8"],
+        steps: ["Monta 10 puntos.", "Teje 8 cm en punto bobo.", "Cierra los puntos paso a paso con cuidado.", "Asegura el último punto pasando la hebra.", "Remata la cola con la aguja lanera."],
+        tips: "Cierra lentamente para que el borde quede parejo desde el principio."
+      },
+      {
+        level: "básico",
+        title: "Funda de celular",
+        materials: ["Lana de algodón", "Palillos nº 4", "Aguja lanera"],
+        steps: ["Monta puntos según el ancho de tu celular.", "Teje en punto bobo hasta el largo del celular x2.", "Cierra los puntos con tensión relajada.", "Dobla y cose un lateral y la base.", "Remata las hebras."],
+        tips: "Cierra con un palillo un número más grande para que el borde no apriete."
+      },
+      {
+        level: "intermedio",
+        title: "Estuche para lentes con solapa",
+        materials: ["Lana de algodón gruesa", "Palillos nº 5", "1 botón", "Aguja lanera"],
+        steps: ["Monta 20 puntos.", "Teje 18 cm en punto arroz.", "En la vuelta siguiente cierra solo 8 puntos del centro (ojal de solapa).", "Cierra los puntos restantes normalmente.", "Dobla la pieza y cose laterales y base.", "Cose el botón en la parte frontal alineado con el ojal.", "Remata todas las hebras."],
+        tips: "Usa un palillo nº 6 solo para la vuelta de cierre si quieres un borde más elástico."
+      },
+      {
+        level: "avanzado",
+        title: "Bolso estructurado con asas",
+        materials: ["3 ovillos de lana resistente", "Palillos nº 6", "2 argollas metálicas", "Aguja lanera"],
+        steps: ["Monta 50 puntos.", "Teje el cuerpo en punto jersey con bordes de punto bobo por 40 cm.", "Cierra con tensión muy uniforme.", "Teje un segundo panel igual.", "Cose fondo y laterales con costura invisible.", "Teje dos tiras de 40 cm para las asas en punto bobo.", "Cierra las tiras y pásalas por las argollas.", "Cose las asas al interior del bolso.", "Remata y bloquea para dar forma."],
+        tips: "Una costura invisible en los laterales da un acabado limpio y profesional."
+      }
     ],
     image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Grafting_knitting.jpg/400px-Grafting_knitting.jpg"
   },
@@ -226,9 +351,34 @@ export const STITCHES = [
       "Agrega 3-4 puntos de borde en punto bobo a cada lado."
     ],
     projects: [
-      { name: "Paño facial suave", level: "simple", materials: ["Lana de algodón suave", "Palillos nº 4"], time: "2 horas", steps: ["Montar 25 puntos.", "Tejer 4 vueltas en punto bobo (borde).", "Continuar en punto jersey con 3 puntos bobo a cada lado.", "Terminar con 4 vueltas de punto bobo.", "Cerrar."], checklist: ["Borde inferior", "Cuerpo en jersey", "Borde superior", "Cerrar"] },
-      { name: "Polaina corta", level: "intermedio", materials: ["1 ovillo de lana gruesa", "Palillos circulares nº 6"], time: "5-6 horas", steps: ["Montar 40 puntos en circular.", "Tejer 5 cm de elástico 1x1.", "Continuar en jersey hasta 20 cm.", "Terminar con 5 cm de elástico.", "Cerrar."], checklist: ["Elástico inferior", "Cuerpo jersey", "Elástico superior", "Cerrar"] },
-      { name: "Chaleco sin mangas", level: "desafiante", materials: ["3 ovillos de lana", "Palillos nº 6", "Aguja lanera"], time: "20-25 horas", steps: ["Tejer panel delantero en jersey.", "Tejer panel trasero.", "Dar forma a sisas y cuello.", "Coser hombros y laterales.", "Añadir bordes de elástico."], checklist: ["Panel delantero", "Panel trasero", "Forma de sisas", "Coser hombros", "Coser laterales", "Bordes"] }
+      {
+        level: "niños",
+        title: "Muñeco-sobre de tela tejida",
+        materials: ["Lana gruesa de 2 colores", "Palillos nº 7", "Relleno de algodón"],
+        steps: ["Monta 12 puntos.", "Teje 15 cm en punto jersey.", "Cierra los puntos.", "Dobla y cose los lados y el fondo.", "Rellena con algodón.", "Cierra la parte superior cosiendo."],
+        tips: "El lado liso del punto jersey queda afuera, el lado con bultitos adentro."
+      },
+      {
+        level: "básico",
+        title: "Paño facial suave",
+        materials: ["Lana de algodón suave", "Palillos nº 4"],
+        steps: ["Monta 22 puntos.", "Teje 4 vueltas en punto bobo.", "Continúa en punto jersey con 2 puntos bobo a cada lado.", "Teje hasta 15 cm.", "Teje 4 vueltas en punto bobo.", "Cierra los puntos.", "Remata."],
+        tips: "Los bordes en punto bobo evitan que el paño se enrolle hacia los lados."
+      },
+      {
+        level: "intermedio",
+        title: "Gorro reversible",
+        materials: ["1 ovillo de lana gruesa", "Palillos circulares nº 7", "Aguja lanera"],
+        steps: ["Monta 72 puntos en circular.", "Teje 5 cm de elástico 1x1.", "Continúa en punto jersey por 15 cm.", "Repite 5 cm de elástico.", "Cierra los puntos.", "Cose la corona con costura de estrella.", "Remata las hebras.", "El gorro puede usarse de los dos lados."],
+        tips: "En circular, todas las vueltas van en la misma dirección: siempre punto derecho para jersey."
+      },
+      {
+        level: "avanzado",
+        title: "Chaleco sin mangas entallado",
+        materials: ["4 ovillos de lana media", "Palillos nº 5 y nº 4", "Aguja lanera"],
+        steps: ["Teje el panel trasero con disminuciones en las sisas.", "Teje el panel delantero con escote en V.", "Une hombros con costura de tres agujas.", "Cose laterales con costura invisible.", "Recoge puntos del escote con palillo nº 4 y teje borde elástico.", "Recoge puntos de las sisas y teje borde elástico.", "Bloquea la prenda terminada."],
+        tips: "Las disminuciones en sisa deben ser simétricas: usa marcadores para ambos lados a la vez."
+      }
     ],
     image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Stockinette_example_front.JPG/400px-Stockinette_example_front.JPG"
   },
@@ -262,9 +412,34 @@ export const STITCHES = [
       "Relaja la tensión, especialmente al cambiar de tipo de punto."
     ],
     projects: [
-      { name: "Muñequera simple", level: "simple", materials: ["Lana media", "Palillos nº 5"], time: "1-2 horas", steps: ["Montar 24 puntos.", "Tejer en elástico 1x1 por 15 cm.", "Cerrar.", "Coser los extremos."], checklist: ["Montar", "Tejer 15 cm", "Cerrar", "Coser"] },
-      { name: "Cuello elástico", level: "intermedio", materials: ["2 ovillos de lana suave", "Palillos circulares nº 6"], time: "4-5 horas", steps: ["Montar 80 puntos en circular.", "Tejer en elástico 1x1 por 25 cm.", "Cerrar elásticamente."], checklist: ["Montar en circular", "Tejer 10 cm", "Tejer 25 cm", "Cierre elástico"] },
-      { name: "Gorro con doblez", level: "desafiante", materials: ["1 ovillo de lana gruesa", "Palillos circulares nº 7"], time: "5-7 horas", steps: ["Montar 72 puntos.", "Tejer 20 cm en elástico 1x1.", "Comenzar disminuciones.", "Cerrar la corona."], checklist: ["Montar", "Cuerpo elástico", "Inicio disminuciones", "Corona", "Rematar"] }
+      {
+        level: "niños",
+        title: "Pulsera elástica",
+        materials: ["Lana gruesa suave", "Palillos nº 7"],
+        steps: ["Monta 10 puntos.", "Teje 3 cm en punto elástico 1x1.", "Cierra los puntos.", "Cose los extremos para formar un anillo.", "Pruébatela en la muñeca."],
+        tips: "El punto elástico se estira solo, así que no hace falta que sea exacto."
+      },
+      {
+        level: "básico",
+        title: "Muñequera cálida",
+        materials: ["Lana media de 1 color", "Palillos nº 5"],
+        steps: ["Monta 24 puntos.", "Teje en elástico 1x1 por 15 cm.", "Cierra los puntos elásticamente.", "Cose los extremos formando un tubo.", "Remata las hebras."],
+        tips: "Para cerrar elásticamente, usa un palillo un número mayor."
+      },
+      {
+        level: "intermedio",
+        title: "Cuello calentador",
+        materials: ["2 ovillos de lana suave", "Palillos circulares nº 6"],
+        steps: ["Monta 80 puntos en circular.", "Une los puntos cuidando que no se retuerzan.", "Teje en elástico 1x1 por 25 cm.", "Cierra todos los puntos elásticamente.", "Remata las hebras con aguja lanera."],
+        tips: "En circular el elástico es completamente simétrico: la versión perfecta para cuello."
+      },
+      {
+        level: "avanzado",
+        title: "Calcetines de caña alta",
+        materials: ["2 ovillos de lana para calcetines", "Palillos de doble punta nº 3"],
+        steps: ["Monta 60 puntos repartidos en 3 agujas.", "Teje 8 cm de elástico 1x1 para el puño.", "Continúa en punto jersey tubular por 18 cm.", "Forma el talón en agujas rectas con 30 puntos.", "Recoge los puntos del talón y une al tejido tubular.", "Teje el pie en tubular 20 cm.", "Disminuye la punta de forma simétrica.", "Cierra con costura Kitchener."],
+        tips: "Usa marcadores de inicio de vuelta para no perderte en las agujas de doble punta."
+      }
     ],
     image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Ribbstickning.jpg/400px-Ribbstickning.jpg"
   },
@@ -298,9 +473,34 @@ export const STITCHES = [
       "En elástico los puntos se alinean en columnas; en arroz se alternan."
     ],
     projects: [
-      { name: "Paño de punto arroz", level: "simple", materials: ["Lana de algodón", "Palillos nº 5"], time: "2-3 horas", steps: ["Montar 25 puntos.", "Tejer todo en punto arroz.", "Continuar hasta tener un cuadrado.", "Cerrar."], checklist: ["Montar", "Tejer cuadrado", "Cerrar", "Rematar"] },
-      { name: "Funda de almohadón", level: "intermedio", materials: ["2 ovillos de lana", "Palillos nº 6", "Almohadón"], time: "8-10 horas", steps: ["Tejer dos paneles de 40x40 cm en punto arroz.", "Coser tres lados.", "Insertar almohadón.", "Cerrar con botones."], checklist: ["Panel 1", "Panel 2", "Coser 3 lados", "Añadir botones", "Insertar almohadón"] },
-      { name: "Manta de regazo", level: "desafiante", materials: ["5 ovillos de lana suave", "Palillos nº 8"], time: "25-30 horas", steps: ["Montar 100 puntos.", "Tejer completamente en punto arroz.", "Continuar hasta 120 cm.", "Cerrar y bloquear."], checklist: ["Montar", "Tejer 30 cm", "Tejer 60 cm", "Tejer 90 cm", "Tejer 120 cm", "Cerrar y bloquear"] }
+      {
+        level: "niños",
+        title: "Pequeño tapete para la mesa",
+        materials: ["Lana gruesa de 1 color", "Palillos nº 8"],
+        steps: ["Monta 15 puntos.", "Teje en punto arroz hasta 12 cm.", "Cierra los puntos.", "Remata las hebras."],
+        tips: "Teje lo contrario de lo que ves: si hay un bultito, teje derecho encima."
+      },
+      {
+        level: "básico",
+        title: "Posavasos texturizado",
+        materials: ["Lana de algodón", "Palillos nº 5"],
+        steps: ["Monta 21 puntos (impar).", "Teje en punto arroz hasta obtener un cuadrado.", "Cierra los puntos.", "Remata las hebras."],
+        tips: "El punto arroz no se enrolla, por eso es ideal para accesorios planos."
+      },
+      {
+        level: "intermedio",
+        title: "Funda de almohadón",
+        materials: ["2 ovillos de lana media", "Palillos nº 6", "3 botones", "Aguja lanera"],
+        steps: ["Monta 51 puntos.", "Teje panel frontal en punto arroz hasta 40 cm.", "Cierra los puntos.", "Teje panel trasero igual.", "Cose tres lados.", "En la abertura del cuarto lado, cose 3 botones uniformemente.", "Haz los ojales a mano en el panel frontal.", "Introduce el almohadón."],
+        tips: "Los botones deben quedar centrados y equidistantes para un cierre elegante."
+      },
+      {
+        level: "avanzado",
+        title: "Chal cuadrado con degradado de puntos",
+        materials: ["3 ovillos en colores diferentes", "Palillos nº 6", "Aguja lanera"],
+        steps: ["Monta 3 puntos.", "Aumenta al inicio y final de cada vuelta impar.", "Mantén las primeras 30 vueltas en punto arroz puro.", "En las siguientes 30 vueltas, alterna bandas: 4 vueltas arroz, 4 vueltas jersey.", "En las últimas 30 vueltas, teje todo en jersey.", "Cambia de color entre secciones.", "Cierra de forma elástica.", "Bloquea para definir las texturas."],
+        tips: "La transición gradual entre texturas se ve más suave si los colores también cambian progresivamente."
+      }
     ],
     image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Mosstickning.jpg/400px-Mosstickning.jpg"
   },
@@ -335,9 +535,34 @@ export const STITCHES = [
       "Cuenta los puntos antes y después para verificar."
     ],
     projects: [
-      { name: "Triángulo de prueba", level: "simple", materials: ["Lana de práctica", "Palillos nº 5"], time: "1 hora", steps: ["Montar 3 puntos.", "Vuelta 1: aumentar en cada punto (6 puntos).", "Vuelta 2: tejer derecho.", "Continuar aumentando al inicio y final de cada vuelta impar.", "Cerrar al llegar a 30 puntos."], checklist: ["Montar 3 puntos", "Aumentar a 6", "Llegar a 15", "Llegar a 30", "Cerrar"] },
-      { name: "Hoja decorativa", level: "intermedio", materials: ["Lana verde", "Palillos nº 4"], time: "2-3 horas", steps: ["Montar 3 puntos.", "Aumentar simétricamente para forma de hoja.", "Al llegar al ancho máximo, comenzar disminuciones.", "Cerrar en punta."], checklist: ["Inicio", "Fase de aumento", "Ancho máximo", "Fase de disminución", "Punta final"] },
-      { name: "Chal triangular", level: "desafiante", materials: ["2 ovillos de lana fina", "Palillos circulares nº 5"], time: "15-20 horas", steps: ["Montar 3 puntos.", "Aumentar al inicio y final de cada vuelta de derecho.", "Continuar hasta el ancho deseado.", "Cerrar elásticamente.", "Bloquear para abrir el patrón."], checklist: ["Montar 3 puntos", "Tejer 30 cm de ancho", "Tejer 60 cm", "Ancho final", "Cerrar", "Bloquear"] }
+      {
+        level: "niños",
+        title: "Triángulo arcoíris",
+        materials: ["Lana gruesa de 2 colores", "Palillos nº 8"],
+        steps: ["Monta 3 puntos.", "Teje derecho aumentando 1 punto al inicio de cada vuelta.", "Sigue hasta 15 puntos.", "Cierra los puntos.", "¡Tienes un triángulo!"],
+        tips: "Cada vuelta tendrás un punto más: cuenta al final para verificar."
+      },
+      {
+        level: "básico",
+        title: "Hoja decorativa",
+        materials: ["Lana verde media", "Palillos nº 4"],
+        steps: ["Monta 3 puntos.", "Aumenta 1 punto al inicio y al final de cada vuelta impar.", "Continúa hasta 15 puntos (forma la parte ancha de la hoja).", "Ahora disminuye 1 punto al inicio y final de cada vuelta impar.", "Cierra al llegar a 3 puntos.", "Remata las hebras."],
+        tips: "Usa marcadores en los puntos de aumento para no olvidarte ninguno."
+      },
+      {
+        level: "intermedio",
+        title: "Cojín triangular relleno",
+        materials: ["2 ovillos de lana gruesa", "Palillos nº 7", "Relleno de fibra", "Aguja lanera"],
+        steps: ["Monta 3 puntos.", "Aumenta al inicio y fin de cada vuelta hasta tener 60 puntos.", "Cierra los puntos.", "Teje un segundo triángulo igual.", "Coloca los dos triangulos cara a cara y cose 2 lados.", "Rellena con fibra.", "Cierra el tercer lado.", "Remata todas las hebras."],
+        tips: "Un aumento limpio en cada extremo crea bordes en diagonal bien definidos."
+      },
+      {
+        level: "avanzado",
+        title: "Chal top-down con estrías de aumento",
+        materials: ["3 ovillos de lana fina", "Palillos circulares nº 4", "Marcadores de puntos"],
+        steps: ["Monta 3 puntos.", "Coloca marcadores antes y después del punto central.", "Vuelta derecho: aumenta con M1 antes y después de cada marcador.", "Vuelta revés: teje todo en revés.", "Repite hasta conseguir el ancho deseado.", "Cierra de forma muy elástica.", "Bloquea húmedo fijando con alfileres.", "Deja secar completamente."],
+        tips: "Los aumentos M1 (levantar hebra) son más invisibles que el Kfb en proyectos delicados."
+      }
     ],
     image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Howtoknit.jpg/400px-Howtoknit.jpg"
   },
@@ -372,9 +597,34 @@ export const STITCHES = [
       "Relaja ligeramente la tensión antes de tejer los dos juntos."
     ],
     projects: [
-      { name: "Muestra de disminuciones", level: "simple", materials: ["Lana de práctica", "Palillos nº 5"], time: "1 hora", steps: ["Montar 30 puntos.", "Tejer 4 vueltas.", "SSK al inicio, K2tog al final.", "Repetir hasta quedar con 6 puntos.", "Cerrar."], checklist: ["Montar 30", "Practicar SSK", "Practicar K2tog", "Llegar a 6 puntos", "Cerrar"] },
-      { name: "Gorrito de bebé", level: "intermedio", materials: ["1 ovillo de lana suave de bebé", "Palillos nº 4"], time: "4-5 horas", steps: ["Montar 60 puntos.", "Tejer cuerpo en punto jersey.", "Disminuir uniformemente para la corona.", "Cerrar con punto estrella."], checklist: ["Borde elástico", "Cuerpo", "Disminuciones corona", "Cerrar estrella"] },
-      { name: "Calcetines básicos", level: "desafiante", materials: ["1 ovillo de lana para calcetines", "Palillos de doble punta nº 3"], time: "12-15 horas", steps: ["Montar en 4 agujas.", "Tejer caña en elástico.", "Formar talón con vueltas cortas.", "Disminuir para empeine.", "Cerrar punta."], checklist: ["Caña", "Talón", "Empeine", "Pie", "Punta"] }
+      {
+        level: "niños",
+        title: "Corazón plano tejido",
+        materials: ["Lana gruesa roja o rosa", "Palillos nº 8"],
+        steps: ["Monta 20 puntos.", "Teje 5 vueltas en punto derecho.", "Empieza a disminuir 1 punto en cada extremo cada vuelta.", "Cuando queden 4 puntos, cierra.", "Remata las hebras."],
+        tips: "No importa si no queda perfecto: la forma se irá viendo al continuar."
+      },
+      {
+        level: "básico",
+        title: "Bolsa de lavanda triangular",
+        materials: ["Lana media de color claro", "Palillos nº 4", "Lavanda seca"],
+        steps: ["Monta 20 puntos.", "Teje en punto bobo.", "Disminuye 1 punto al inicio de cada vuelta hasta quedar con 2 puntos.", "Cierra esos 2 puntos.", "Dobla la pieza formando un triángulo.", "Cose dos lados.", "Rellena con lavanda.", "Cierra el tercer lado."],
+        tips: "Usar K2tog en cada vuelta crea una línea diagonal muy limpia."
+      },
+      {
+        level: "intermedio",
+        title: "Gorrito de bebé con corona en estrella",
+        materials: ["1 ovillo de lana suave de bebé", "Palillos nº 4", "Aguja lanera"],
+        steps: ["Monta 60 puntos.", "Teje 3 cm en elástico 1x1.", "Continúa en punto jersey por 10 cm.", "Vuelta de disminución: K2tog cada 6 puntos.", "Teje 2 vueltas normales.", "Repite: K2tog cada 5 puntos.", "Continúa disminuyendo hasta quedar 8 puntos.", "Corta la hebra, enhébra y pásala por los 8 puntos restantes.", "Aprieta y remata."],
+        tips: "Las disminuciones pareadas (K2tog cada N puntos) dan una corona simétrica en estrella."
+      },
+      {
+        level: "avanzado",
+        title: "Calcetines a dos agujas con talón alemán",
+        materials: ["1 ovillo de lana para calcetines", "Palillos de doble punta nº 2.5"],
+        steps: ["Monta 64 puntos en 4 agujas.", "Teje 8 cm de elástico 1x1.", "Continúa en jersey tubular 18 cm.", "Forma el talón con 32 puntos usando el método alemán.", "Recoge los puntos laterales del talón y une al tubo.", "Teje el pie 18 cm.", "Disminuye la punta con SSK al inicio y K2tog al final de las agujas de cada lado.", "Cierra con costura Kitchener."],
+        tips: "El talón alemán es el más fácil de alinear: cuenta siempre desde la marca central."
+      }
     ],
     image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/K2tog_decrease.jpg/400px-K2tog_decrease.jpg"
   },
@@ -410,9 +660,34 @@ export const STITCHES = [
       "Mantén tensión constante y bloquea el tejido terminado."
     ],
     projects: [
-      { name: "Paño con calado simple", level: "simple", materials: ["Lana de algodón fina", "Palillos nº 4"], time: "3-4 horas", steps: ["Montar 25 puntos.", "Bordes en punto bobo.", "Cuerpo con patrón de calado simple.", "Cerrar."], checklist: ["Montar", "Borde inferior", "Patrón calado", "Borde superior", "Cerrar"] },
-      { name: "Pañuelo calado", level: "intermedio", materials: ["1 ovillo de lana fina", "Palillos nº 4"], time: "10-12 horas", steps: ["Montar puntos.", "Tejer patrón de calado en zigzag.", "Continuar hasta el largo deseado.", "Cerrar.", "Bloquear."], checklist: ["Montar", "Patrón zigzag 25%", "Patrón zigzag 50%", "Patrón zigzag 75%", "Cerrar", "Bloquear"] },
-      { name: "Chal de encaje", level: "desafiante", materials: ["2 ovillos de lana fina", "Palillos circulares nº 4", "Alfileres de bloqueo"], time: "30-40 horas", steps: ["Montar pocos puntos y aumentar formando triángulo.", "Incorporar patrón de calado complejo.", "Tejer borde decorativo.", "Cerrar.", "Bloquear exhaustivamente."], checklist: ["Inicio triangular", "Cuerpo con calado", "Borde decorativo", "Cierre", "Bloqueo"] }
+      {
+        level: "niños",
+        title: "Banda con agujeros decorativos",
+        materials: ["Lana gruesa de color vivo", "Palillos nº 7"],
+        steps: ["Monta 11 puntos.", "Teje 3 vueltas en punto bobo.", "En la 4a vuelta: *2 derecho, lazada, K2tog*, repite.", "Teje 3 vueltas en punto bobo.", "Cierra los puntos."],
+        tips: "Cada lazada crea un agujero bonito: es magia del tejido."
+      },
+      {
+        level: "básico",
+        title: "Paño con borde de calado",
+        materials: ["Lana de algodón media", "Palillos nº 4"],
+        steps: ["Monta 25 puntos.", "Teje 4 vueltas en punto bobo.", "Teje 4 vueltas con patrón: K2tog, lazada, repite.", "Teje 10 vueltas en punto bobo.", "Repite el patrón de calado 4 vueltas.", "Teje 4 vueltas de punto bobo.", "Cierra los puntos."],
+        tips: "Cuenta los puntos al terminar cada vuelta de calado para verificar el conteo."
+      },
+      {
+        level: "intermedio",
+        title: "Pañuelo calado en zigzag",
+        materials: ["1 ovillo de lana fina", "Palillos nº 3.5", "Alfileres de bloqueo"],
+        steps: ["Monta 31 puntos.", "Teje 4 vueltas en punto bobo.", "Repite este patrón: vuelta derecho con calado en zigzag, vuelta revés liso.", "Continúa el patrón hasta 50 cm.", "Teje 4 vueltas en punto bobo.", "Cierra los puntos.", "Bloquea húmedo con alfileres.", "Deja secar completamente."],
+        tips: "El bloqueo transforma el calado: siempre bloquea antes de dar por terminado el proyecto."
+      },
+      {
+        level: "avanzado",
+        title: "Chal de encaje triangular",
+        materials: ["2 ovillos de lana fina tipo mohair", "Palillos circulares nº 4", "Alfileres de bloqueo"],
+        steps: ["Monta 3 puntos.", "Aumenta con lazadas a cada lado del punto central.", "Incorpora patrón de encaje con repetición de 8 puntos desde la vuelta 20.", "Alterna secciones de encaje con secciones de jersey.", "Al llegar al ancho deseado teje un borde de calado más denso.", "Cierra muy elásticamente.", "Remoja en agua fría 20 min.", "Bloquea con alfileres marcando cada punto del borde.", "Deja secar 24 horas."],
+        tips: "El mohair mohair abre el encaje de forma espectacular: no lo saltes por un hilo más económico."
+      }
     ],
     image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/HandKnittedWhiteLaceSock.jpg/400px-HandKnittedWhiteLaceSock.jpg"
   },
@@ -447,9 +722,34 @@ export const STITCHES = [
       "Usa una aguja auxiliar con curva que evite que los puntos se caigan."
     ],
     projects: [
-      { name: "Muestra de trenza simple", level: "simple", materials: ["Lana gruesa", "Palillos nº 6", "Aguja auxiliar"], time: "2-3 horas", steps: ["Montar 20 puntos.", "Hacer bordes en revés y centro con trenza de 6 puntos.", "Practicar 3-4 cruces.", "Cerrar."], checklist: ["Montar", "Primer cruce", "Segundo cruce", "Tercer cruce", "Cerrar"] },
-      { name: "Banda para el pelo con trenza", level: "intermedio", materials: ["Lana media", "Palillos nº 5", "Aguja auxiliar"], time: "3-4 horas", steps: ["Montar 16 puntos.", "Tejer con trenza central.", "Continuar hasta 50 cm.", "Cerrar y coser extremos."], checklist: ["Montar", "Patrón de trenza", "Largo completo", "Cerrar", "Coser"] },
-      { name: "Funda de cojín con trenzas", level: "desafiante", materials: ["3 ovillos de lana gruesa", "Palillos nº 7", "Aguja auxiliar"], time: "15-18 horas", steps: ["Tejer panel frontal con múltiples trenzas.", "Tejer panel trasero liso.", "Coser paneles.", "Insertar cojín."], checklist: ["Panel frontal con trenzas", "Panel trasero", "Coser 3 lados", "Insertar cojín", "Cerrar"] }
+      {
+        level: "niños",
+        title: "Muestra de trenza con hilo",
+        materials: ["Lana gruesa de 1 color", "Palillos nº 8", "Lápiz o palillo auxiliar"],
+        steps: ["Monta 12 puntos.", "Teje 5 vueltas en punto derecho.", "Haz el primer cruce: pasa 3 puntos al lápiz, teje los 3 siguientes, luego teje los del lápiz.", "Teje 5 vueltas normales.", "Repite el cruce.", "Cierra los puntos."],
+        tips: "Un lápiz funciona como aguja auxiliar cuando eres principiante."
+      },
+      {
+        level: "básico",
+        title: "Banda para el pelo con trenza",
+        materials: ["Lana media suave", "Palillos nº 5", "Aguja auxiliar", "Aguja lanera"],
+        steps: ["Monta 14 puntos.", "Teje 2 puntos revés en cada lado y 10 puntos derecho en el centro.", "Cada 6 vueltas cruza los 10 puntos centrales en dos grupos de 5.", "Continúa hasta 50 cm.", "Cierra los puntos.", "Cose los extremos para formar un aro."],
+        tips: "El tejido de revés en los bordes resalta la trenza central haciéndola más visible."
+      },
+      {
+        level: "intermedio",
+        title: "Bufanda tubo con trenza lateral",
+        materials: ["2 ovillos de lana gruesa", "Palillos nº 7", "Aguja auxiliar", "Aguja lanera"],
+        steps: ["Monta 30 puntos.", "Distribuye: 10 puntos revés, 10 puntos trenza, 10 puntos revés.", "Teje 100 cm manteniendo el patrón.", "Cruza la trenza cada 8 vueltas.", "Cierra los puntos.", "Cose los extremos cortos formando un tubo.", "Remata las hebras."],
+        tips: "Las secciones de revés a cada lado de la trenza la hacen destacar en relieve."
+      },
+      {
+        level: "avanzado",
+        title: "Cojín aran con múltiples trenzas",
+        materials: ["4 ovillos de lana gruesa", "Palillos nº 6", "Aguja auxiliar", "Relleno 45x45 cm"],
+        steps: ["Diseña la distribución de trenzas en papel (ej: 3 trenzas de diferente anchura).", "Monta 80 puntos.", "Teje el panel frontal con el diseño de trenzas intercaladas.", "Cada trenza tiene su frecuencia de cruce diferente.", "Teje el panel trasero en punto jersey.", "Bloquea el panel frontal en húmedo.", "Cose 3 lados con costura invisible.", "Introduce el relleno.", "Cierra el cuarto lado."],
+        tips: "Las trenzas con cruces más frecuentes quedan más apretadas: úsalas para crear contraste visual."
+      }
     ],
     image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Fl%C3%A4tstickning.jpg/400px-Fl%C3%A4tstickning.jpg"
   },
@@ -484,9 +784,34 @@ export const STITCHES = [
       "Marca la dirección de lectura en el gráfico."
     ],
     projects: [
-      { name: "Muestra de 2 colores", level: "simple", materials: ["2 colores de lana", "Palillos nº 5"], time: "2-3 horas", steps: ["Montar 30 puntos.", "Seguir un gráfico simple de rayas/cuadros.", "Practicar cambios de color.", "Cerrar."], checklist: ["Montar", "Patrón de cuadros", "Cambios de color fluidos", "Cerrar"] },
-      { name: "Gorro Fair Isle", level: "intermedio", materials: ["2 colores de lana", "Palillos circulares nº 5"], time: "8-10 horas", steps: ["Montar en circular.", "Tejer borde de elástico en color principal.", "Seguir gráfico de Fair Isle.", "Disminuir para corona.", "Cerrar."], checklist: ["Borde", "Patrón Fair Isle 50%", "Patrón completo", "Disminuciones", "Cerrar"] },
-      { name: "Manoplas con patrón", level: "desafiante", materials: ["2-3 colores de lana", "Palillos doble punta nº 4"], time: "12-15 horas", steps: ["Montar para puño.", "Tejer puño en elástico.", "Seguir gráfico con patrón noruego.", "Formar pulgar.", "Cerrar punta."], checklist: ["Puño manopla 1", "Patrón manopla 1", "Pulgar manopla 1", "Puño manopla 2", "Patrón manopla 2", "Pulgar manopla 2"] }
+      {
+        level: "niños",
+        title: "Muestra de rayas de colores",
+        materials: ["Lana gruesa en 2 colores", "Palillos nº 8"],
+        steps: ["Monta 15 puntos con color A.", "Teje 3 vueltas.", "Cambia al color B y teje 3 vueltas.", "Alterna los colores 4 veces más.", "Cierra los puntos."],
+        tips: "Lleva la hebra del otro color por el lateral para no cortar y volver a anudar."
+      },
+      {
+        level: "básico",
+        title: "Posavasos a cuadros",
+        materials: ["Lana media en 2 colores contrastantes", "Palillos nº 5"],
+        steps: ["Diseña un gráfico de 20x20 cuadros en papel cuadriculado.", "Monta 20 puntos con el color A.", "Sigue el gráfico: cambia de color punto a punto.", "Continúa hasta completar el gráfico.", "Cierra los puntos.", "Remata todas las hebras por detrás."],
+        tips: "Las flotantes no deben superar 5 puntos sin atraparlas o tirarán el tejido."
+      },
+      {
+        level: "intermedio",
+        title: "Gorro Fair Isle con motivo geométrico",
+        materials: ["2 ovillos de lana media en 2 colores", "Palillos circulares nº 5"],
+        steps: ["Monta 80 puntos en circular.", "Teje 4 cm de elástico 1x1 en color principal.", "Sigue un gráfico geométrico de 8 puntos de repetición.", "Continúa hasta completar el patrón.", "Teje 3 cm de jersey.", "Disminuye para la corona cada 8 puntos.", "Cierra y remata."],
+        tips: "En circular nunca hay vuelta de revés: lee el gráfico siempre de derecha a izquierda."
+      },
+      {
+        level: "avanzado",
+        title: "Manoplas noruegas con patrón completo",
+        materials: ["2 ovillos en colores contrastantes", "Palillos de doble punta nº 4", "Retazo para el pulgar"],
+        steps: ["Monta 44 puntos en 4 agujas.", "Teje 5 cm de elástico en color principal.", "Sigue el gráfico noruego de 11 puntos de repetición.", "Marca los puntos del pulgar y colócalos en aguja de espera.", "Cierra los puntos del pulgar provisoriamente.", "Completa la manopla hasta la punta.", "Disminuye simétricamente hasta cerrar.", "Recupera puntos del pulgar y téjelo.", "Repite para la segunda manopla."],
+        tips: "Haz las dos manoplas en paralelo (una vuelta de cada) para que queden simétricas."
+      }
     ],
     image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Jacquardbreien_voorzijde.jpg/400px-Jacquardbreien_voorzijde.jpg"
   },
@@ -520,9 +845,34 @@ export const STITCHES = [
       "Numera las vueltas o usa un contador."
     ],
     projects: [
-      { name: "Muestra brioche", level: "simple", materials: ["Lana gruesa clara", "Palillos nº 7"], time: "2-3 horas", steps: ["Montar 15 puntos.", "Vuelta preparatoria.", "Practicar el patrón por 10 cm.", "Cerrar."], checklist: ["Montar", "Vuelta preparatoria", "5 cm de patrón", "10 cm completos", "Cerrar"] },
-      { name: "Bufanda brioche bicolor", level: "intermedio", materials: ["2 ovillos de colores contrastantes", "Palillos nº 7"], time: "12-15 horas", steps: ["Montar con color A.", "Tejer brioche alternando colores.", "Cada lado mostrará un color principal.", "Cerrar.", "Rematar hebras."], checklist: ["Montar", "Inicio bicolor", "Tejer 50 cm", "Tejer 120 cm", "Cerrar", "Rematar"] },
-      { name: "Cojín brioche", level: "desafiante", materials: ["3 ovillos de lana gruesa", "Palillos nº 8", "Relleno"], time: "18-22 horas", steps: ["Tejer dos paneles en brioche.", "Bloquear los paneles.", "Coser tres lados.", "Insertar relleno.", "Cerrar."], checklist: ["Panel 1", "Panel 2", "Bloquear", "Coser", "Rellenar", "Cerrar"] }
+      {
+        level: "niños",
+        title: "Muestra esponjosa de brioche",
+        materials: ["Lana gruesa y suave de color claro", "Palillos nº 8"],
+        steps: ["Monta 11 puntos.", "Vuelta preparatoria: alterna derecho y desliza-con-lazada.", "Practica 10 cm de patrón brioche.", "Cierra los puntos.", "Toca la diferencia con tu tejido anterior."],
+        tips: "El brioche es muy grueso y suave: ¡parece una esponja!"
+      },
+      {
+        level: "básico",
+        title: "Bufanda corta brioche",
+        materials: ["1 ovillo de lana gruesa", "Palillos nº 7"],
+        steps: ["Monta 15 puntos.", "Teje la vuelta preparatoria.", "Continúa en brioche hasta 60 cm.", "Cierra los puntos de forma relajada.", "Remata las hebras."],
+        tips: "El brioche usa más lana de lo habitual: parte con al menos un ovillo completo."
+      },
+      {
+        level: "intermedio",
+        title: "Bufanda bicolor reversible",
+        materials: ["2 ovillos en colores contrastantes", "Palillos nº 7", "Aguja lanera"],
+        steps: ["Monta con color A.", "Vuelta preparatoria con color A.", "Alterna: vuelta con color A (deslizados), vuelta con color B (tejidos juntos).", "Cada lado mostrará un color dominante diferente.", "Continúa hasta 140 cm.", "Cierra con color A.", "Remata todas las hebras."],
+        tips: "El truco bicolor es que un color siempre 'desliza' y el otro siempre 'teje junto'."
+      },
+      {
+        level: "avanzado",
+        title: "Cojín brioche bicolor con diseño de rombos",
+        materials: ["3 ovillos en 2 colores", "Palillos nº 6", "Relleno 45x45 cm"],
+        steps: ["Monta 80 puntos en brioche bicolor.", "Sigue un gráfico de rombos alternando los papeles de cada color.", "Al llegar a la mitad del gráfico, el diseño se invierte.", "Teje hasta 45 cm.", "Bloquea el panel húmedo.", "Teje el panel trasero en brioche liso.", "Cose 3 lados con costura invisible.", "Introduce el relleno.", "Cierra el cuarto lado."],
+        tips: "El gráfico de rombos se logra cambiando qué color 'lidera' cada sección."
+      }
     ],
     image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Doublebrioche.jpg/400px-Doublebrioche.jpg"
   },
@@ -557,9 +907,34 @@ export const STITCHES = [
       "Practica mantener tensión constante en los puntos de unión."
     ],
     projects: [
-      { name: "Muestra con bloques de color", level: "simple", materials: ["3 colores de lana", "Palillos nº 5"], time: "2-3 horas", steps: ["Montar 30 puntos.", "Dividir en 3 secciones de 10.", "Tejer cada sección con un color.", "Practicar los cruces.", "Cerrar."], checklist: ["Montar", "Sección 1", "Sección 2", "Sección 3", "Cerrar"] },
-      { name: "Paño con diseño geométrico", level: "intermedio", materials: ["2-3 colores de lana de algodón", "Palillos nº 5"], time: "5-7 horas", steps: ["Montar 35 puntos.", "Seguir gráfico con formas geométricas.", "Cruzar hebras en cada cambio.", "Cerrar.", "Rematar todas las hebras."], checklist: ["Montar", "Gráfico 25%", "Gráfico 50%", "Gráfico 75%", "Cerrar", "Rematar hebras"] },
-      { name: "Cojín con inicial", level: "desafiante", materials: ["2 colores de lana gruesa", "Palillos nº 7", "Gráfico con letra"], time: "12-15 horas", steps: ["Diseñar gráfico con la inicial.", "Tejer panel frontal siguiendo el gráfico.", "Tejer panel trasero liso.", "Coser y rellenar."], checklist: ["Gráfico diseñado", "Panel frontal inicio", "Letra completa", "Panel trasero", "Coser y rellenar"] }
+      {
+        level: "niños",
+        title: "Bandera tricolor de práctica",
+        materials: ["Lana gruesa en 3 colores", "Palillos nº 8", "Bobinas pequeñas"],
+        steps: ["Monta 24 puntos.", "Divide en 3 secciones de 8: cada una con una bobina de color.", "Teje 12 cm cruzando las hebras en cada cambio.", "Cierra los puntos.", "Observa cómo los colores no se mezclan."],
+        tips: "Cada color va en su propia mini bobina para que no se enrede todo."
+      },
+      {
+        level: "básico",
+        title: "Paño con corazón de color",
+        materials: ["Lana de algodón en 2 colores", "Palillos nº 5", "Gráfico de corazón simple"],
+        steps: ["Dibuja un corazón de 15x12 puntos en papel cuadriculado.", "Monta 25 puntos con el color de fondo.", "Cuando llegues al gráfico, introduce la bobina del color del corazón.", "Cruza las hebras en cada cambio de color.", "Continúa hasta completar el corazón.", "Cierra y remata todas las hebras."],
+        tips: "Cruzar la hebra nueva por debajo de la anterior es lo que evita los agujeros."
+      },
+      {
+        level: "intermedio",
+        title: "Paño con diseño geométrico de 3 colores",
+        materials: ["Lana de algodón en 3 colores", "Palillos nº 5", "Bobinas", "Gráfico geométrico"],
+        steps: ["Diseña un gráfico de 35x35 puntos con triángulos o rombos.", "Monta 35 puntos.", "Prepara bobinas para cada sección de color del gráfico.", "Teje siguiendo el gráfico cruzando hebras en cada cambio.", "Mantén tensión uniforme en las uniones.", "Cierra los puntos.", "Remata todas las hebras por el revés.", "Bloquea suavemente."],
+        tips: "Cuantos menos colores simultáneos, más manejable será el proyecto."
+      },
+      {
+        level: "avanzado",
+        title: "Cojín con inicial en intarsia",
+        materials: ["2 ovillos de lana gruesa en 2 colores", "Palillos nº 7", "Bobinas", "Relleno 40x40 cm"],
+        steps: ["Diseña un gráfico de tu inicial en letras grandes (al menos 30x30 puntos).", "Monta 60 puntos con el color de fondo.", "Teje el panel frontal siguiendo el gráfico de la letra.", "Cruza siempre las hebras en los cambios para evitar agujeros.", "Teje el panel trasero en punto jersey liso.", "Bloquea el panel frontal.", "Cose 3 lados con costura invisible.", "Introduce el relleno.", "Cierra el cuarto lado."],
+        tips: "En intarsia no hay flotantes: cada zona de color tiene su propia bobina independiente."
+      }
     ],
     image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Argyle-sock.jpg/400px-Argyle-sock.jpg"
   }
