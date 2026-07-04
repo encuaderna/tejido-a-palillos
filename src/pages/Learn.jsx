@@ -30,7 +30,7 @@ export default function Learn() {
       <div className="max-w-2xl mx-auto px-4 py-5 space-y-8">
         {/* Overall mini bar */}
         {totalDone > 0 && (
-          <div className="bg-white rounded-xl px-4 py-3 border border-stone-100">
+          <div className="bg-card rounded-xl px-4 py-3 border border-border">
             <ProgressBar value={totalDone} max={total} label={`Progreso total: ${totalDone} de ${total} puntos`} />
           </div>
         )}
@@ -46,10 +46,10 @@ export default function Learn() {
               <div className="mb-3">
                 <div className="flex items-center gap-2 mb-1">
                   <span className="text-lg">{level.icon}</span>
-                  <h2 className="text-base font-bold text-stone-800">{level.label}</h2>
-                  <span className="text-xs text-stone-400 ml-auto font-medium">{done}/{stitches.length}</span>
+                  <h2 className="text-base font-bold text-foreground font-heading">{level.label}</h2>
+                  <span className="text-xs text-muted-foreground ml-auto font-medium">{done}/{stitches.length}</span>
                 </div>
-                <p className="text-xs text-stone-400 mb-2 ml-7">{LEVEL_DESCRIPTIONS[levelKey]}</p>
+                <p className="text-xs text-muted-foreground mb-2 ml-7">{LEVEL_DESCRIPTIONS[levelKey]}</p>
                 <div className="ml-7">
                   <ProgressBar value={done} max={stitches.length} />
                 </div>

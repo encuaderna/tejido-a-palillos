@@ -7,12 +7,12 @@ import StitchCard from "@/components/StitchCard";
 import ProgressBar from "@/components/ProgressBar";
 
 const QUICK_LINKS = [
-  { path: "/aprende", label: "Aprende", icon: BookOpen, color: "bg-amber-100 text-amber-700" },
-  { path: "/biblioteca", label: "Biblioteca", icon: Library, color: "bg-rose-100 text-rose-700" },
-  { path: "/proyectos", label: "Proyectos", icon: FolderKanban, color: "bg-emerald-100 text-emerald-700" },
-  { path: "/progreso", label: "Progreso", icon: TrendingUp, color: "bg-blue-100 text-blue-700" },
-  { path: "/fotos", label: "Mis Fotos", icon: Camera, color: "bg-purple-100 text-purple-700" },
-  { path: "/ayuda", label: "Ayuda", icon: HelpCircle, color: "bg-stone-100 text-stone-600" },
+  { path: "/aprende", label: "Aprende", icon: BookOpen, color: "bg-primary/10 text-primary" },
+  { path: "/biblioteca", label: "Biblioteca", icon: Library, color: "bg-primary/20 text-primary" },
+  { path: "/proyectos", label: "Proyectos", icon: FolderKanban, color: "bg-secondary text-secondary-foreground" },
+  { path: "/progreso", label: "Progreso", icon: TrendingUp, color: "bg-primary/15 text-primary" },
+  { path: "/fotos", label: "Mis Fotos", icon: Camera, color: "bg-muted text-muted-foreground" },
+  { path: "/ayuda", label: "Ayuda", icon: HelpCircle, color: "bg-secondary text-secondary-foreground" },
 ];
 
 const DAILY_TIPS = [
@@ -39,21 +39,21 @@ export default function Home() {
   const activeProjects = projects.filter((p) => p.status !== "completed");
 
   return (
-    <div className="min-h-screen bg-stone-50">
+    <div className="min-h-screen bg-background">
       {/* Hero */}
-      <div className="bg-gradient-to-br from-amber-50 via-orange-50 to-rose-50 px-4 pt-8 pb-6 border-b border-amber-100/50">
+      <div className="bg-gradient-to-br from-secondary via-background to-muted px-4 pt-8 pb-6 border-b border-border">
         <div className="max-w-2xl mx-auto">
-          <p className="text-xs text-amber-600 font-semibold tracking-wide uppercase mb-1">🧶 Tejido a Palillos</p>
-          <h1 className="text-2xl font-bold text-stone-800 font-heading leading-tight">
+          <p className="text-xs text-primary font-semibold tracking-wide uppercase mb-1">🧶 Tejido a Palillos</p>
+          <h1 className="text-2xl font-bold text-foreground font-heading leading-tight">
             {completedCount === 0 ? "¡Comienza a tejer!" : `¡Hola! Sigues avanzando 💪`}
           </h1>
-          <p className="text-stone-500 mt-1 text-sm">
+          <p className="text-muted-foreground mt-1 text-sm">
             {completedCount === 0
               ? "Aprende puntos paso a paso, lleva proyectos y mejora tu técnica."
               : `${completedCount} de ${totalStitches} puntos aprendidos · ${activeProjects.length} proyecto${activeProjects.length !== 1 ? "s" : ""} activo${activeProjects.length !== 1 ? "s" : ""}`}
           </p>
           {completedCount > 0 && (
-            <div className="mt-4 bg-white/70 backdrop-blur rounded-xl p-3 border border-amber-100">
+            <div className="mt-4 bg-card/70 backdrop-blur rounded-xl p-3 border border-border">
               <ProgressBar value={completedCount} max={totalStitches} label="Progreso total" />
             </div>
           )}
@@ -68,12 +68,12 @@ export default function Home() {
               <Link
                 key={link.path}
                 to={link.path}
-                className="flex flex-col items-center gap-1.5 py-3 px-2 rounded-2xl bg-white border border-stone-100 shadow-sm hover:shadow-md active:scale-95 transition-all"
+                className="flex flex-col items-center gap-1.5 py-3 px-2 rounded-2xl bg-card border border-border shadow-sm hover:shadow-md active:scale-95 transition-all"
               >
                 <div className={`w-9 h-9 rounded-xl flex items-center justify-center ${link.color}`}>
                   <link.icon className="w-5 h-5" />
                 </div>
-                <span className="text-[10px] font-medium text-stone-600 text-center leading-tight">{link.label}</span>
+                <span className="text-[10px] font-medium text-muted-foreground text-center leading-tight">{link.label}</span>
               </Link>
             ))}
           </div>
@@ -83,10 +83,10 @@ export default function Home() {
         {suggested.length > 0 && (
           <section>
             <div className="flex justify-between items-center mb-3">
-              <h2 className="text-base font-bold text-stone-800">
+              <h2 className="text-base font-bold text-foreground font-heading">
                 {completedCount === 0 ? "Por dónde empezar" : "Próximos puntos"}
               </h2>
-              <Link to="/biblioteca" className="text-xs text-amber-600 font-semibold">Ver todos →</Link>
+              <Link to="/biblioteca" className="text-xs text-primary font-semibold">Ver todos →</Link>
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
               {suggested.map((s) => (
@@ -100,8 +100,8 @@ export default function Home() {
         {activeProjects.length > 0 && (
           <section>
             <div className="flex justify-between items-center mb-3">
-              <h2 className="text-base font-bold text-stone-800">Proyectos activos</h2>
-              <Link to="/proyectos" className="text-xs text-amber-600 font-semibold">Ver todos →</Link>
+              <h2 className="text-base font-bold text-foreground font-heading">Proyectos activos</h2>
+              <Link to="/proyectos" className="text-xs text-primary font-semibold">Ver todos →</Link>
             </div>
             <div className="space-y-2">
               {activeProjects.slice(0, 3).map((p) => {
@@ -111,18 +111,18 @@ export default function Home() {
                   <Link
                     key={p.id}
                     to="/proyectos"
-                    className="flex items-center gap-3 bg-white rounded-xl p-3 border border-stone-100 hover:border-amber-200 transition-colors"
+                    className="flex items-center gap-3 bg-card rounded-xl p-3 border border-border hover:border-primary/40 transition-colors"
                   >
-                    <div className="w-9 h-9 bg-amber-100 rounded-lg flex items-center justify-center text-amber-700 flex-shrink-0">
+                    <div className="w-9 h-9 bg-primary/10 rounded-lg flex items-center justify-center text-primary flex-shrink-0">
                       <FolderKanban className="w-4 h-4" />
                     </div>
                     <div className="flex-1 min-w-0">
-                      <p className="text-sm font-medium text-stone-800 truncate">{p.name}</p>
+                      <p className="text-sm font-medium text-card-foreground truncate">{p.name}</p>
                       {total > 0 ? (
                         <div className="mt-1">
                           <div className="w-full h-1.5 bg-stone-100 rounded-full overflow-hidden">
                             <div
-                              className="h-full bg-amber-500 rounded-full transition-all"
+                              className="h-full bg-primary rounded-full transition-all"
                               style={{ width: `${Math.round((done / total) * 100)}%` }}
                             />
                           </div>
@@ -140,9 +140,9 @@ export default function Home() {
         )}
 
         {/* Tip */}
-        <div className="bg-gradient-to-r from-amber-50 to-orange-50 rounded-2xl p-4 border border-amber-100">
-          <p className="text-xs font-bold text-amber-700 mb-1.5 uppercase tracking-wide">💡 Consejo del día</p>
-          <p className="text-sm text-stone-700 leading-relaxed">{DAILY_TIPS[tipIndex]}</p>
+        <div className="bg-secondary rounded-2xl p-4 border border-border">
+          <p className="text-xs font-bold text-primary mb-1.5 uppercase tracking-wide">💡 Consejo del día</p>
+          <p className="text-sm text-foreground leading-relaxed">{DAILY_TIPS[tipIndex]}</p>
         </div>
       </div>
     </div>

@@ -42,7 +42,7 @@ export default function StitchDetail() {
       <PageHeader title={stitch.name} back />
 
       {/* Hero image */}
-      <div className="relative h-44 sm:h-60 overflow-hidden bg-stone-200">
+      <div className="relative h-44 sm:h-60 overflow-hidden bg-secondary">
         <div className="absolute inset-0 flex items-center justify-center text-6xl text-stone-300 select-none">🧶</div>
         <img
           src={stitch.image}
@@ -60,8 +60,8 @@ export default function StitchDetail() {
           onClick={handleToggle}
           className={`absolute bottom-3 right-4 flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold shadow transition-all ${
             isCompleted
-              ? "bg-emerald-500 text-white"
-              : "bg-white/90 text-stone-700 hover:bg-emerald-50 hover:text-emerald-700"
+              ? "bg-primary text-primary-foreground"
+              : "bg-card/90 text-foreground hover:bg-primary/10 hover:text-primary"
           }`}
         >
           {isCompleted ? <CheckCircle2 className="w-3.5 h-3.5" /> : <Circle className="w-3.5 h-3.5" />}
@@ -72,15 +72,15 @@ export default function StitchDetail() {
       <div className="max-w-2xl mx-auto px-4 py-5 space-y-6">
 
         {/* Description */}
-        <p className="text-sm text-stone-600 leading-relaxed">{stitch.description}</p>
+        <p className="text-sm text-muted-foreground leading-relaxed">{stitch.description}</p>
 
         {/* Materials */}
         <section>
           <SectionTitle icon={<Package className="w-4 h-4" />} title="Materiales necesarios" />
           <ul className="mt-3 space-y-1.5">
             {stitch.materials.map((m, i) => (
-              <li key={i} className="flex items-start gap-2 text-sm text-stone-700">
-                <span className="w-1.5 h-1.5 rounded-full bg-amber-400 flex-shrink-0 mt-2" />
+              <li key={i} className="flex items-start gap-2 text-sm text-foreground">
+                <span className="w-1.5 h-1.5 rounded-full bg-primary flex-shrink-0 mt-2" />
                 {m}
               </li>
             ))}
@@ -93,21 +93,21 @@ export default function StitchDetail() {
           <ol className="mt-3 space-y-3">
             {stitch.steps.map((step, i) => (
               <li key={i} className="flex gap-3">
-                <span className="flex-shrink-0 w-6 h-6 rounded-full bg-amber-100 text-amber-700 text-xs font-bold flex items-center justify-center">
+                <span className="flex-shrink-0 w-6 h-6 rounded-full bg-primary/10 text-primary text-xs font-bold flex items-center justify-center">
                   {i + 1}
                 </span>
-                <p className="text-sm text-stone-700 leading-relaxed pt-0.5">{step}</p>
+                <p className="text-sm text-foreground leading-relaxed pt-0.5">{step}</p>
               </li>
             ))}
           </ol>
         </section>
 
         {/* Tips */}
-        <section className="bg-amber-50 rounded-2xl p-4 border border-amber-100">
+        <section className="bg-secondary rounded-2xl p-4 border border-border">
           <SectionTitle icon={<Lightbulb className="w-4 h-4 text-amber-600" />} title="Consejos" amber />
           <ul className="mt-3 space-y-2">
             {stitch.tips.map((t, i) => (
-              <li key={i} className="text-sm text-amber-900/80 flex items-start gap-2 leading-relaxed">
+              <li key={i} className="text-sm text-foreground flex items-start gap-2 leading-relaxed">
                 <span className="flex-shrink-0 mt-0.5">💡</span> {t}
               </li>
             ))}
@@ -118,19 +118,19 @@ export default function StitchDetail() {
         <section>
           <button
             onClick={() => setShowErrors(!showErrors)}
-            className="flex items-center justify-between w-full bg-rose-50 rounded-2xl p-3.5 border border-rose-100 text-left"
+            className="flex items-center justify-between w-full bg-muted rounded-2xl p-3.5 border border-border text-left"
           >
-            <span className="flex items-center gap-2 font-semibold text-rose-800 text-sm">
+            <span className="flex items-center gap-2 font-semibold text-foreground text-sm font-heading">
               <AlertTriangle className="w-4 h-4" />
               Errores comunes y cómo corregirlos
             </span>
-            {showErrors ? <ChevronUp className="w-4 h-4 text-rose-400" /> : <ChevronDown className="w-4 h-4 text-rose-400" />}
+            {showErrors ? <ChevronUp className="w-4 h-4 text-muted-foreground" /> : <ChevronDown className="w-4 h-4 text-muted-foreground" />}
           </button>
           {showErrors && (
             <div className="mt-2 space-y-2">
               {stitch.commonErrors.map((err, i) => (
-                <div key={i} className="bg-white rounded-xl p-3.5 border border-stone-100">
-                  <p className="text-sm font-medium text-rose-700 mb-2 flex items-start gap-2">
+                <div key={i} className="bg-card rounded-xl p-3.5 border border-border">
+                  <p className="text-sm font-medium text-destructive mb-2 flex items-start gap-2">
                     <span className="flex-shrink-0">❌</span> {err}
                   </p>
                   {stitch.solutions?.[i] && (
@@ -153,8 +153,8 @@ export default function StitchDetail() {
 
 function SectionTitle({ icon, title, amber = false }) {
   return (
-    <div className={`flex items-center gap-2 font-semibold text-sm ${amber ? "text-amber-800" : "text-stone-800"}`}>
-      <span className="text-amber-600">{icon}</span>
+    <div className={`flex items-center gap-2 font-semibold text-sm font-heading ${amber ? "text-foreground" : "text-foreground"}`}>
+      <span className="text-primary">{icon}</span>
       {title}
     </div>
   );

@@ -51,8 +51,8 @@ export default function StitchProjects({ projects, stitchName }) {
 
   return (
     <section>
-      <div className="flex items-center gap-2 font-semibold text-sm text-stone-800 mb-3">
-        <span className="text-amber-600">📁</span>
+      <div className="flex items-center gap-2 font-semibold text-sm text-foreground font-heading mb-3">
+        <span className="text-primary">📁</span>
         Proyectos por nivel
       </div>
 
@@ -66,7 +66,7 @@ export default function StitchProjects({ projects, stitchName }) {
               key={p.level}
               onClick={() => setActiveTab(p.level)}
               className={`flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-semibold border transition-all ${
-                isActive ? c.tab + " border-transparent shadow-sm" : "bg-white border-stone-200 " + c.tabInactive
+                isActive ? c.tab + " border-transparent shadow-sm" : "bg-card border-border " + c.tabInactive
               }`}
             >
               <span>{c.icon}</span>
@@ -85,7 +85,7 @@ export default function StitchProjects({ projects, stitchName }) {
           {/* Header */}
           <div className="flex items-start justify-between gap-2 mb-3">
             <div>
-              <h4 className="font-semibold text-stone-800 text-sm leading-tight">{activeProject.title}</h4>
+              <h4 className="font-semibold text-foreground font-heading text-sm leading-tight">{activeProject.title}</h4>
               <span className={`inline-flex items-center gap-1 mt-1 text-[10px] font-semibold px-2 py-0.5 rounded-full border ${cfg.badge}`}>
                 {cfg.icon} {cfg.label}
                 {activeProject.level === "niños" && <span className="font-bold">· Apto para niños</span>}
@@ -95,10 +95,10 @@ export default function StitchProjects({ projects, stitchName }) {
 
           {/* Materials */}
           <div className="mb-3">
-            <p className="text-[11px] font-semibold text-stone-500 uppercase tracking-wide mb-1.5">Materiales</p>
+            <p className="text-[11px] font-semibold text-muted-foreground uppercase tracking-wide mb-1.5">Materiales</p>
             <div className="flex flex-wrap gap-1.5">
               {activeProject.materials.map((m, i) => (
-                <span key={i} className="text-xs bg-white border border-stone-200 text-stone-600 px-2 py-0.5 rounded-full">
+                <span key={i} className="text-xs bg-background border border-border text-foreground px-2 py-0.5 rounded-full">
                   {m}
                 </span>
               ))}
@@ -107,12 +107,12 @@ export default function StitchProjects({ projects, stitchName }) {
 
           {/* Steps */}
           <div className="mb-3">
-            <p className="text-[11px] font-semibold text-stone-500 uppercase tracking-wide mb-1.5">Pasos</p>
+            <p className="text-[11px] font-semibold text-muted-foreground uppercase tracking-wide mb-1.5">Pasos</p>
             <ol className="space-y-1.5">
               {activeProject.steps.map((step, i) => (
                 <li key={i} className="flex gap-2 text-xs text-stone-700">
                   <span className={`font-bold flex-shrink-0 ${cfg.stepColor}`}>{i + 1}.</span>
-                  <span className="leading-relaxed">{step}</span>
+                  <span className="leading-relaxed text-foreground">{step}</span>
                 </li>
               ))}
             </ol>
@@ -120,7 +120,7 @@ export default function StitchProjects({ projects, stitchName }) {
 
           {/* Tip */}
           {activeProject.tips && (
-            <div className="bg-white/70 rounded-xl px-3 py-2 border border-stone-100 mb-3">
+            <div className="bg-card/70 rounded-xl px-3 py-2 border border-border mb-3">
               <p className="text-xs text-stone-600 flex gap-1.5 items-start">
                 <span className="flex-shrink-0">💡</span>
                 <span className="italic">{activeProject.tips}</span>
@@ -131,7 +131,7 @@ export default function StitchProjects({ projects, stitchName }) {
           {/* CTA */}
           <Link
             to={`/proyectos?add=${encodeURIComponent(activeProject.title)}&stitch=${encodeURIComponent(stitchName)}`}
-            className="inline-flex items-center gap-1 text-xs font-semibold hover:opacity-80 bg-white border border-stone-200 text-stone-700 px-3 py-1.5 rounded-lg transition-opacity"
+            className="inline-flex items-center gap-1 text-xs font-semibold hover:opacity-80 bg-primary text-primary-foreground border border-primary px-3 py-1.5 rounded-lg transition-opacity"
           >
             <Plus className="w-3 h-3" /> Agregar a mis proyectos
           </Link>

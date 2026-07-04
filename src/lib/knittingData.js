@@ -1,9 +1,9 @@
 // Complete knitting data: stitches, projects, difficulties
 
 export const LEVELS = {
-  basic: { label: "Básico", color: "bg-emerald-100 text-emerald-800", icon: "🧶" },
-  intermediate: { label: "Intermedio", color: "bg-amber-100 text-amber-800", icon: "🪡" },
-  advanced: { label: "Avanzado", color: "bg-rose-100 text-rose-800", icon: "⭐" }
+  basic: { label: "Básico", color: "bg-primary/10 text-primary", icon: "🧶" },
+  intermediate: { label: "Intermedio", color: "bg-secondary text-secondary-foreground", icon: "🪡" },
+  advanced: { label: "Avanzado", color: "bg-foreground/10 text-foreground", icon: "⭐" }
 };
 
 export const STITCHES = [

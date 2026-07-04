@@ -9,7 +9,7 @@ export default function StitchCard({ stitch, completed = false }) {
   return (
     <Link
       to={`/punto/${stitch.id}`}
-      className="group block bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all border border-stone-100 active:scale-[0.98]"
+      className="group block bg-card rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all border border-border active:scale-[0.98]"
     >
       <div className="relative h-32 sm:h-36 overflow-hidden bg-stone-100">
         <div className="absolute inset-0 flex items-center justify-center text-3xl text-stone-200 select-none">🧶</div>
@@ -33,8 +33,8 @@ export default function StitchCard({ stitch, completed = false }) {
         </div>
       </div>
       <div className="p-3">
-        <h3 className="font-semibold text-stone-800 text-sm leading-snug">{stitch.name}</h3>
-        <p className="text-[11px] text-stone-400 mt-0.5 line-clamp-2 leading-snug">{stitch.description}</p>
+        <h3 className="font-semibold text-card-foreground font-heading text-sm leading-snug">{stitch.name}</h3>
+        <p className="text-[11px] text-muted-foreground mt-0.5 line-clamp-2 leading-snug">{stitch.description}</p>
       </div>
     </Link>
   );
