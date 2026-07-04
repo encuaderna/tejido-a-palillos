@@ -50,7 +50,7 @@ export default function Projects() {
   function handleChecklistToggle(projectId, idx) {
     const proj = projects.find((p) => p.id === projectId);
     if (!proj) return;
-    const cl = proj.checklist.map((item, i) => i === idx ? { ...item, done: !item.done } : item);
+    const cl = (proj.checklist || []).map((item, i) => i === idx ? { ...item, done: !item.done } : item);
     setProjects(saveProject({ ...proj, checklist: cl }));
   }
 

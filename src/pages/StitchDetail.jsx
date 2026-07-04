@@ -133,9 +133,11 @@ export default function StitchDetail() {
                   <p className="text-sm font-medium text-rose-700 mb-2 flex items-start gap-2">
                     <span className="flex-shrink-0">❌</span> {err}
                   </p>
-                  <p className="text-sm text-emerald-700 flex items-start gap-2 leading-relaxed">
-                    <span className="flex-shrink-0">✅</span> {stitch.solutions[i]}
-                  </p>
+                  {stitch.solutions?.[i] && (
+                    <p className="text-sm text-emerald-700 flex items-start gap-2 leading-relaxed">
+                      <span className="flex-shrink-0">✅</span> {stitch.solutions[i]}
+                    </p>
+                  )}
                 </div>
               ))}
             </div>

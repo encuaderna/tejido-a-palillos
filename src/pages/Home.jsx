@@ -71,7 +71,7 @@ export default function Home() {
                 className="flex flex-col items-center gap-1.5 py-3 px-2 rounded-2xl bg-white border border-stone-100 shadow-sm hover:shadow-md active:scale-95 transition-all"
               >
                 <div className={`w-9 h-9 rounded-xl flex items-center justify-center ${link.color}`}>
-                  <link.icon className="w-4.5 h-4.5" />
+                  <link.icon className="w-5 h-5" />
                 </div>
                 <span className="text-[10px] font-medium text-stone-600 text-center leading-tight">{link.label}</span>
               </Link>
