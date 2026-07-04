@@ -4,7 +4,7 @@ import BottomNav from "@/components/BottomNav";
 
 export default function AppLayout() {
   return (
-    <div className="min-h-screen bg-stone-50">
+    <div className="min-h-screen bg-background">
       <main className="pb-20">
         <Outlet />
       </main>

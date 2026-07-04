@@ -1,6 +1,7 @@
 import React from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Home, BookOpen, Library, FolderKanban, TrendingUp } from "lucide-react";
+import { Home, BookOpen, Library, FolderKanban, TrendingUp, Sun, Moon } from "lucide-react";
+import { useTheme } from "@/lib/ThemeContext";
 
 const NAV_ITEMS = [
   { path: "/", label: "Inicio", icon: Home },
@@ -12,9 +13,10 @@ const NAV_ITEMS = [
 
 export default function BottomNav() {
   const location = useLocation();
+  const { dark, toggle } = useTheme();
 
   return (
-    <nav className="fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur border-t border-stone-200 z-50 pb-[env(safe-area-inset-bottom)]">
+    <nav className="fixed bottom-0 left-0 right-0 bg-white/95 dark:bg-stone-900/95 backdrop-blur border-t border-stone-200 dark:border-stone-700 z-50 pb-[env(safe-area-inset-bottom)]">
       <div className="flex justify-around items-center h-14 max-w-lg mx-auto px-1">
         {NAV_ITEMS.map((item) => {
           const isActive = item.path === "/" ? location.pathname === "/" : location.pathname.startsWith(item.path);
@@ -23,16 +25,27 @@ export default function BottomNav() {
               key={item.path}
               to={item.path}
               className={`flex flex-col items-center gap-0.5 flex-1 py-2 rounded-xl transition-all ${
-                isActive ? "text-amber-700" : "text-stone-400 hover:text-stone-600"
+                isActive ? "text-amber-600 dark:text-amber-400" : "text-stone-400 hover:text-stone-600 dark:hover:text-stone-300"
               }`}
             >
-              <div className={`w-7 h-7 rounded-lg flex items-center justify-center transition-colors ${isActive ? "bg-amber-50" : ""}`}>
+              <div className={`w-7 h-7 rounded-lg flex items-center justify-center transition-colors ${isActive ? "bg-amber-50 dark:bg-amber-900/40" : ""}`}>
                 <item.icon className={`w-5 h-5 ${isActive ? "stroke-[2.2]" : "stroke-[1.8]"}`} />
               </div>
               <span className={`text-[10px] font-medium ${isActive ? "font-semibold" : ""}`}>{item.label}</span>
             </Link>
           );
         })}
+        {/* Dark mode toggle */}
+        <button
+          onClick={toggle}
+          className="flex flex-col items-center gap-0.5 flex-1 py-2 rounded-xl transition-all text-stone-400 hover:text-stone-600 dark:hover:text-stone-300"
+          aria-label="Cambiar modo"
+        >
+          <div className="w-7 h-7 rounded-lg flex items-center justify-center">
+            {dark ? <Sun className="w-5 h-5 stroke-[1.8]" /> : <Moon className="w-5 h-5 stroke-[1.8]" />}
+          </div>
+          <span className="text-[10px] font-medium">{dark ? "Claro" : "Oscuro"}</span>
+        </button>
       </div>
     </nav>
   );

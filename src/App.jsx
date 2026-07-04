@@ -6,6 +6,7 @@ import PageNotFound from './lib/PageNotFound';
 import { AuthProvider, useAuth } from '@/lib/AuthContext';
 import UserNotRegisteredError from '@/components/UserNotRegisteredError';
 import ScrollToTop from './components/ScrollToTop';
+import { ThemeProvider } from '@/lib/ThemeContext';
 
 import AppLayout from '@/components/AppLayout';
 import Home from '@/pages/Home';
@@ -59,6 +60,7 @@ const AuthenticatedApp = () => {
 function App() {
   return (
     <AuthProvider>
+      <ThemeProvider>
       <QueryClientProvider client={queryClientInstance}>
         <Router>
           <ScrollToTop />
@@ -66,6 +68,7 @@ function App() {
         </Router>
         <Toaster />
       </QueryClientProvider>
+      </ThemeProvider>
     </AuthProvider>
   )
 }

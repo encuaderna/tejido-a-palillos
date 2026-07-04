@@ -5,6 +5,28 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap');
 
 @layer base {
+  .dark {
+    --background: 20 10% 8%;
+    --foreground: 30 15% 92%;
+    --card: 20 10% 11%;
+    --card-foreground: 30 15% 92%;
+    --popover: 20 10% 11%;
+    --popover-foreground: 30 15% 92%;
+    --primary: 28 80% 55%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 20 10% 16%;
+    --secondary-foreground: 30 15% 85%;
+    --muted: 20 10% 14%;
+    --muted-foreground: 20 5% 55%;
+    --accent: 20 10% 16%;
+    --accent-foreground: 30 15% 85%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 20 10% 18%;
+    --input: 20 10% 18%;
+    --ring: 28 80% 55%;
+  }
+
   :root {
     --background: 30 20% 98%;
     --foreground: 20 10% 10%;
