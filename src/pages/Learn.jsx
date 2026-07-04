@@ -7,6 +7,12 @@ import PageHeader from "@/components/PageHeader";
 
 const LEVEL_ORDER = ["basic", "intermediate", "advanced"];
 
+const LEVEL_DESCRIPTIONS = {
+  basic: "Domina los fundamentos: montaje, punto derecho, revés y cierre.",
+  intermediate: "Combina puntos, da forma al tejido y crea texturas variadas.",
+  advanced: "Técnicas complejas: calados, trenzas, jacquard y más.",
+};
+
 export default function Learn() {
   const [completed, setCompleted] = useState([]);
 
@@ -14,24 +20,40 @@ export default function Learn() {
     setCompleted(getCompletedStitches());
   }, []);
 
+  const totalDone = completed.length;
+  const total = STITCHES.length;
+
   return (
     <div>
       <PageHeader title="Aprende por Niveles" subtitle="Avanza de básico a avanzado, paso a paso" />
 
-      <div className="max-w-2xl mx-auto px-4 py-6 space-y-8">
+      <div className="max-w-2xl mx-auto px-4 py-5 space-y-8">
+        {/* Overall mini bar */}
+        {totalDone > 0 && (
+          <div className="bg-white rounded-xl px-4 py-3 border border-stone-100">
+            <ProgressBar value={totalDone} max={total} label={`Progreso total: ${totalDone} de ${total} puntos`} />
+          </div>
+        )}
+
         {LEVEL_ORDER.map((levelKey) => {
           const level = LEVELS[levelKey];
           const stitches = STITCHES.filter((s) => s.level === levelKey);
           const done = stitches.filter((s) => completed.includes(s.id)).length;
+          const isUnlocked = levelKey === "basic" || STITCHES.filter((s) => s.level === "basic").every((s) => completed.includes(s.id)) || levelKey !== "advanced";
 
           return (
             <section key={levelKey}>
-              <div className="flex items-center gap-2 mb-2">
-                <span className="text-xl">{level.icon}</span>
-                <h2 className="text-lg font-bold text-stone-800">{level.label}</h2>
-                <span className="text-xs text-stone-500 ml-auto">{done}/{stitches.length} completados</span>
+              <div className="mb-3">
+                <div className="flex items-center gap-2 mb-1">
+                  <span className="text-lg">{level.icon}</span>
+                  <h2 className="text-base font-bold text-stone-800">{level.label}</h2>
+                  <span className="text-xs text-stone-400 ml-auto font-medium">{done}/{stitches.length}</span>
+                </div>
+                <p className="text-xs text-stone-400 mb-2 ml-7">{LEVEL_DESCRIPTIONS[levelKey]}</p>
+                <div className="ml-7">
+                  <ProgressBar value={done} max={stitches.length} />
+                </div>
               </div>
-              <ProgressBar value={done} max={stitches.length} className="mb-4" />
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
                 {stitches.map((s) => (
                   <StitchCard key={s.id} stitch={s} completed={completed.includes(s.id)} />
