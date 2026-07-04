@@ -6,43 +6,57 @@ import PageNotFound from './lib/PageNotFound';
 import { AuthProvider, useAuth } from '@/lib/AuthContext';
 import UserNotRegisteredError from '@/components/UserNotRegisteredError';
 import ScrollToTop from './components/ScrollToTop';
-// Add page imports here
+
+import AppLayout from '@/components/AppLayout';
+import Home from '@/pages/Home';
+import Learn from '@/pages/Learn';
+import StitchLibrary from '@/pages/StitchLibrary';
+import StitchDetail from '@/pages/StitchDetail';
+import Projects from '@/pages/Projects';
+import Progress from '@/pages/Progress';
+import Photos from '@/pages/Photos';
+import SharePage from '@/pages/SharePage';
+import Help from '@/pages/Help';
 
 const AuthenticatedApp = () => {
-  const { isLoadingAuth, isLoadingPublicSettings, authError, navigateToLogin } = useAuth();
+  const { isLoadingAuth, isLoadingPublicSettings, authError } = useAuth();
 
-  // Show loading spinner while checking app public settings or auth
   if (isLoadingPublicSettings || isLoadingAuth) {
     return (
-      <div className="fixed inset-0 flex items-center justify-center">
-        <div className="w-8 h-8 border-4 border-slate-200 border-t-slate-800 rounded-full animate-spin"></div>
+      <div className="fixed inset-0 flex items-center justify-center bg-stone-50">
+        <div className="flex flex-col items-center gap-3">
+          <span className="text-4xl">🧶</span>
+          <div className="w-8 h-8 border-4 border-amber-200 border-t-amber-600 rounded-full animate-spin"></div>
+        </div>
       </div>
     );
   }
 
-  // Handle authentication errors
   if (authError) {
     if (authError.type === 'user_not_registered') {
       return <UserNotRegisteredError />;
-    } else if (authError.type === 'auth_required') {
-      // Redirect to login automatically
-      navigateToLogin();
-      return null;
     }
   }
 
-  // Render the main app
   return (
     <Routes>
-      {/* Add your page Route elements here */}
+      <Route element={<AppLayout />}>
+        <Route path="/" element={<Home />} />
+        <Route path="/aprende" element={<Learn />} />
+        <Route path="/biblioteca" element={<StitchLibrary />} />
+        <Route path="/punto/:id" element={<StitchDetail />} />
+        <Route path="/proyectos" element={<Projects />} />
+        <Route path="/progreso" element={<Progress />} />
+        <Route path="/fotos" element={<Photos />} />
+        <Route path="/compartir" element={<SharePage />} />
+        <Route path="/ayuda" element={<Help />} />
+      </Route>
       <Route path="*" element={<PageNotFound />} />
     </Routes>
   );
 };
 
-
 function App() {
-
   return (
     <AuthProvider>
       <QueryClientProvider client={queryClientInstance}>
