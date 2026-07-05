@@ -137,7 +137,7 @@ export const STITCHES = [
     id: "punto-bobo",
     name: "Punto Bobo (Santa Clara)",
     level: "basic",
-    description: "Tejido donde todas las vueltas se hacen en punto derecho. Crea una textura con crestas horizontales, idéntica por ambos lados.",
+    description: "Tejido donde todas las vueltas se hacen en punto derecho. Crea una textura con crestas horizontales idénticas en ambas caras, a diferencia del punto derecho que tiene un lado liso y uno de nudos.",
     materials: ["Palillos nº 5 o 6", "Lana gruesa", "Tijeras", "Aguja lanera"],
     steps: [
       "Monta la cantidad de puntos deseada.",
@@ -150,7 +150,8 @@ export const STITCHES = [
     tips: [
       "Es el punto más fácil para principiantes porque solo usas un tipo de punto.",
       "No se enrosca como el punto jersey, ideal para bordes.",
-      "Dos crestas = 4 vueltas tejidas."
+      "Dos crestas = 4 vueltas tejidas.",
+      "Truco visual: si ves crestas horizontales en ambas caras de la muestra, es Punto Bobo. Si una cara es lisa y la otra tiene nudos, es Punto Derecho (jersey sin alternar)."
     ],
     commonErrors: [
       "Agregar puntos accidentales al inicio de la vuelta.",
@@ -192,7 +193,7 @@ export const STITCHES = [
         tips: "Al cambiar de color, lleva la hebra suelta por el lateral con movimientos sueltos."
       }
     ],
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/R%C3%A4tstickning.jpg/400px-R%C3%A4tstickning.jpg",
+    image: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'><rect width='300' height='200' fill='%23f5ede0'/><pattern id='bobo' x='0' y='0' width='300' height='22' patternUnits='userSpaceOnUse'><rect x='0' y='4' width='300' height='10' rx='3' fill='%23d4b896'/><rect x='0' y='5' width='300' height='4' rx='2' fill='%23c9a87e' opacity='0.5'/></pattern><rect width='300' height='200' fill='url(%23bobo)'/></svg>",
     spriteCol: 0, spriteRow: 1
   },
   {
