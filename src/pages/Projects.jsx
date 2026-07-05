@@ -6,6 +6,7 @@ import ProgressBar from "@/components/ProgressBar";
 import { Plus, Trash2, CheckSquare, Square, ChevronDown, ChevronUp, StickyNote, X } from "lucide-react";
 import ShoppingList from "@/components/ShoppingList";
 import YarnCalculator from "@/components/YarnCalculator";
+import ProjectExport from "@/components/ProjectExport";
 
 const STATUS_OPTIONS = [
   { value: "pending", label: "Pendiente", color: "bg-stone-100 text-stone-600", dot: "bg-stone-400" },
@@ -285,6 +286,9 @@ export default function Projects() {
                         </button>
                       </div>
                     </div>
+
+                    {/* Export */}
+                    <ProjectExport project={proj} />
 
                     {/* Delete */}
                     <button
