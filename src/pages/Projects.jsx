@@ -4,6 +4,7 @@ import { getProjects, saveProject, deleteProject, getNotes, saveNote, deleteNote
 import PageHeader from "@/components/PageHeader";
 import ProgressBar from "@/components/ProgressBar";
 import { Plus, Trash2, CheckSquare, Square, ChevronDown, ChevronUp, StickyNote, X } from "lucide-react";
+import ShoppingList from "@/components/ShoppingList";
 
 const STATUS_OPTIONS = [
   { value: "pending", label: "Pendiente", color: "bg-stone-100 text-stone-600", dot: "bg-stone-400" },
@@ -244,6 +245,9 @@ export default function Projects() {
                         </div>
                       </div>
                     )}
+
+                    {/* Shopping List */}
+                    {proj.stitch && <ShoppingList project={proj} />}
 
                     {/* Notes */}
                     <div>
