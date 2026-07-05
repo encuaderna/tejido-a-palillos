@@ -256,7 +256,7 @@ export const STITCHES = [
         tips: "El montaje elástico es clave para que el borde inicial tenga la misma elasticidad que el cierre."
       }
     ],
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Cabel-caston-slip-new-stitch-on-needle.jpg/400px-Cabel-caston-slip-new-stitch-on-needle.jpg"
+    image: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'><rect width='300' height='200' fill='%23eef4f0'/><line x1='10' y1='80' x2='290' y2='80' stroke='%237a9e87' stroke-width='4' stroke-linecap='round'/><line x1='10' y1='84' x2='290' y2='84' stroke='%237a9e87' stroke-width='2' opacity='0.4'/><g fill='none' stroke='%237a9e87' stroke-width='2.5'><ellipse cx='35' cy='110' rx='10' ry='16'/><ellipse cx='75' cy='110' rx='10' ry='16'/><ellipse cx='115' cy='110' rx='10' ry='16'/><ellipse cx='155' cy='110' rx='10' ry='16'/><ellipse cx='195' cy='110' rx='10' ry='16'/><ellipse cx='235' cy='110' rx='10' ry='16'/><ellipse cx='275' cy='110' rx='10' ry='16'/></g><g fill='%237a9e87' opacity='0.5'><circle cx='35' cy='80' r='4'/><circle cx='75' cy='80' r='4'/><circle cx='115' cy='80' r='4'/><circle cx='155' cy='80' r='4'/><circle cx='195' cy='80' r='4'/><circle cx='235' cy='80' r='4'/><circle cx='275' cy='80' r='4'/></g></svg>"
   },
   {
     id: "cerrar-puntos",
@@ -319,7 +319,7 @@ export const STITCHES = [
         tips: "Una costura invisible en los laterales da un acabado limpio y profesional."
       }
     ],
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Grafting_knitting.jpg/400px-Grafting_knitting.jpg"
+    image: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'><rect width='300' height='200' fill='%23f0ecf8'/><g fill='none' stroke='%238e7bb5' stroke-width='2.5' stroke-linecap='round'><path d='M20,120 Q35,105 50,120 Q65,135 80,120 Q95,105 110,120 Q125,135 140,120 Q155,105 170,120 Q185,135 200,120 Q215,105 230,120 Q245,135 260,120 Q275,105 290,120'/><path d='M20,100 Q35,85 50,100 Q65,115 80,100 Q95,85 110,100 Q125,115 140,100 Q155,85 170,100 Q185,115 200,100 Q215,85 230,100 Q245,115 260,100 Q275,85 290,100'/></g><g fill='%238e7bb5' opacity='0.7'><circle cx='50' cy='120' r='5'/><circle cx='110' cy='120' r='5'/><circle cx='170' cy='120' r='5'/><circle cx='230' cy='120' r='5'/></g><path d='M60,90 Q100,60 140,90' fill='none' stroke='%238e7bb5' stroke-width='2' stroke-dasharray='5,4' marker-end='url(%23arr)'/><defs><marker id='arr' markerWidth='6' markerHeight='6' refX='3' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6 Z' fill='%238e7bb5'/></marker></defs></svg>"
   },
 
   // INTERMEDIATE (5)
@@ -382,7 +382,7 @@ export const STITCHES = [
         tips: "Las disminuciones en sisa deben ser simétricas: usa marcadores para ambos lados a la vez."
       }
     ],
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Stockinette_example_front.JPG/400px-Stockinette_example_front.JPG",
+    image: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'><rect width='300' height='200' fill='%23f0e6d3'/><pattern id='jersey' x='0' y='0' width='20' height='20' patternUnits='userSpaceOnUse'><polyline points='0,10 5,4 10,10 15,4 20,10' fill='none' stroke='%23c8a882' stroke-width='2' stroke-linejoin='round'/><polyline points='0,20 5,14 10,20 15,14 20,20' fill='none' stroke='%23c8a882' stroke-width='2' stroke-linejoin='round'/></pattern><rect width='300' height='200' fill='url(%23jersey)'/></svg>",
     spriteCol: 1, spriteRow: 0
   },
   {
@@ -696,7 +696,7 @@ export const STITCHES = [
         tips: "El mohair mohair abre el encaje de forma espectacular: no lo saltes por un hilo más económico."
       }
     ],
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/HandKnittedWhiteLaceSock.jpg/400px-HandKnittedWhiteLaceSock.jpg"
+    image: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'><rect width='300' height='200' fill='%23fdf5ee'/><pattern id='lace' x='0' y='0' width='40' height='40' patternUnits='userSpaceOnUse'><rect width='40' height='40' fill='none' stroke='%23b5896a' stroke-width='1' opacity='0.3'/><circle cx='20' cy='20' r='7' fill='none' stroke='%23b5896a' stroke-width='2'/><line x1='0' y1='0' x2='40' y2='40' stroke='%23b5896a' stroke-width='1' opacity='0.4'/><line x1='40' y1='0' x2='0' y2='40' stroke='%23b5896a' stroke-width='1' opacity='0.4'/></pattern><rect width='300' height='200' fill='url(%23lace)'/><pattern id='lace2' x='20' y='20' width='40' height='40' patternUnits='userSpaceOnUse'><circle cx='20' cy='20' r='5' fill='none' stroke='%23b5896a' stroke-width='1.5' opacity='0.6'/></pattern><rect width='300' height='200' fill='url(%23lace2)'/></svg>"
   },
   {
     id: "trenzas",
@@ -883,7 +883,7 @@ export const STITCHES = [
         tips: "El gráfico de rombos se logra cambiando qué color 'lidera' cada sección."
       }
     ],
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Doublebrioche.jpg/400px-Doublebrioche.jpg"
+    image: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'><rect width='300' height='200' fill='%23fdf0eb'/><pattern id='brioche' x='0' y='0' width='30' height='28' patternUnits='userSpaceOnUse'><ellipse cx='15' cy='10' rx='9' ry='7' fill='%23c47a5a' opacity='0.85'/><ellipse cx='15' cy='10' rx='6' ry='4' fill='%23e8a98a' opacity='0.7'/><rect x='13' y='17' width='4' height='4' fill='%23c47a5a' opacity='0.3'/></pattern><rect width='300' height='200' fill='url(%23brioche)'/><pattern id='brioche2' x='15' y='14' width='30' height='28' patternUnits='userSpaceOnUse'><ellipse cx='15' cy='10' rx='9' ry='7' fill='%23c47a5a' opacity='0.6'/><ellipse cx='15' cy='10' rx='6' ry='4' fill='%23e8a98a' opacity='0.5'/></pattern><rect width='300' height='200' fill='url(%23brioche2)'/></svg>"
   },
   {
     id: "intarsia",
