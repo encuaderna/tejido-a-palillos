@@ -69,7 +69,8 @@ export const STITCHES = [
         tips: "El punto derecho sobre el revés crea un relieve sutil muy elegante."
       }
     ],
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/R%C3%A4tstickning.jpg/400px-R%C3%A4tstickning.jpg"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/R%C3%A4tstickning.jpg/400px-R%C3%A4tstickning.jpg",
+    spriteCol: 0, spriteRow: 0
   },
   {
     id: "punto-reves",
@@ -191,7 +192,8 @@ export const STITCHES = [
         tips: "Al cambiar de color, lleva la hebra suelta por el lateral con movimientos sueltos."
       }
     ],
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/R%C3%A4tstickning.jpg/400px-R%C3%A4tstickning.jpg"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/R%C3%A4tstickning.jpg/400px-R%C3%A4tstickning.jpg",
+    spriteCol: 0, spriteRow: 1
   },
   {
     id: "montaje-puntos",
@@ -380,7 +382,8 @@ export const STITCHES = [
         tips: "Las disminuciones en sisa deben ser simétricas: usa marcadores para ambos lados a la vez."
       }
     ],
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Stockinette_example_front.JPG/400px-Stockinette_example_front.JPG"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Stockinette_example_front.JPG/400px-Stockinette_example_front.JPG",
+    spriteCol: 1, spriteRow: 0
   },
   {
     id: "punto-elastico",
@@ -441,7 +444,8 @@ export const STITCHES = [
         tips: "Usa marcadores de inicio de vuelta para no perderte en las agujas de doble punta."
       }
     ],
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Ribbstickning.jpg/400px-Ribbstickning.jpg"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Ribbstickning.jpg/400px-Ribbstickning.jpg",
+    spriteCol: 2, spriteRow: 0
   },
   {
     id: "punto-arroz",
@@ -502,7 +506,8 @@ export const STITCHES = [
         tips: "La transición gradual entre texturas se ve más suave si los colores también cambian progresivamente."
       }
     ],
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Mosstickning.jpg/400px-Mosstickning.jpg"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Mosstickning.jpg/400px-Mosstickning.jpg",
+    spriteCol: 1, spriteRow: 1
   },
   {
     id: "aumentos",
@@ -564,7 +569,8 @@ export const STITCHES = [
         tips: "Los aumentos M1 (levantar hebra) son más invisibles que el Kfb en proyectos delicados."
       }
     ],
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Howtoknit.jpg/400px-Howtoknit.jpg"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Howtoknit.jpg/400px-Howtoknit.jpg",
+    spriteCol: 1, spriteRow: 2
   },
   {
     id: "disminuciones",
@@ -626,7 +632,8 @@ export const STITCHES = [
         tips: "El talón alemán es el más fácil de alinear: cuenta siempre desde la marca central."
       }
     ],
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/K2tog_decrease.jpg/400px-K2tog_decrease.jpg"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/K2tog_decrease.jpg/400px-K2tog_decrease.jpg",
+    spriteCol: 2, spriteRow: 2
   },
 
   // ADVANCED (5)
@@ -751,7 +758,8 @@ export const STITCHES = [
         tips: "Las trenzas con cruces más frecuentes quedan más apretadas: úsalas para crear contraste visual."
       }
     ],
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Fl%C3%A4tstickning.jpg/400px-Fl%C3%A4tstickning.jpg"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Fl%C3%A4tstickning.jpg/400px-Fl%C3%A4tstickning.jpg",
+    spriteCol: 3, spriteRow: 1
   },
   {
     id: "jacquard",
@@ -813,7 +821,8 @@ export const STITCHES = [
         tips: "Haz las dos manoplas en paralelo (una vuelta de cada) para que queden simétricas."
       }
     ],
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Jacquardbreien_voorzijde.jpg/400px-Jacquardbreien_voorzijde.jpg"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Jacquardbreien_voorzijde.jpg/400px-Jacquardbreien_voorzijde.jpg",
+    spriteCol: 4, spriteRow: 1
   },
   {
     id: "punto-brioche",
@@ -936,7 +945,8 @@ export const STITCHES = [
         tips: "En intarsia no hay flotantes: cada zona de color tiene su propia bobina independiente."
       }
     ],
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Argyle-sock.jpg/400px-Argyle-sock.jpg"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Argyle-sock.jpg/400px-Argyle-sock.jpg",
+    spriteCol: 0, spriteRow: 2
   }
 ];
 

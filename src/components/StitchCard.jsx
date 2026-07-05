@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { LEVELS } from "@/lib/knittingData";
 import { CheckCircle2 } from "lucide-react";
+import StitchImage from "@/components/StitchImage";
 
 export default function StitchCard({ stitch, completed = false }) {
   const level = LEVELS[stitch.level];
@@ -12,14 +13,14 @@ export default function StitchCard({ stitch, completed = false }) {
       className="group block bg-card rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all border border-border active:scale-[0.98]"
     >
       <div className="relative h-32 sm:h-36 overflow-hidden bg-stone-100">
-        <div className="absolute inset-0 flex items-center justify-center text-3xl text-stone-200 select-none">🧶</div>
-        <img
-          src={stitch.image}
-          alt={stitch.name}
-          loading="lazy"
-          className="relative w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-          onError={(e) => { e.target.style.display = 'none'; }}
-        />
+        <div className="absolute inset-0 group-hover:scale-105 transition-transform duration-500">
+          <StitchImage
+            spriteCol={stitch.spriteCol}
+            spriteRow={stitch.spriteRow}
+            fallbackSrc={stitch.image}
+            alt={stitch.name}
+          />
+        </div>
         {completed && (
           <div className="absolute top-2 right-2 bg-emerald-500 text-white rounded-full p-1 shadow">
             <CheckCircle2 className="w-3.5 h-3.5" />
