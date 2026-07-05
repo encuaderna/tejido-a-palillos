@@ -28,7 +28,10 @@ export default function Projects() {
     const addName = searchParams.get("add");
     const stitchName = searchParams.get("stitch");
     if (addName) {
-      setForm({ name: addName, stitch: stitchName || "", status: "pending", checklist: "" });
+      // Sanitize URL params: strip tags and limit length
+      const safeName = addName.replace(/<[^>]*>/g, "").slice(0, 100);
+      const safeStitch = (stitchName || "").replace(/<[^>]*>/g, "").slice(0, 100);
+      setForm({ name: safeName, stitch: safeStitch, status: "pending", checklist: "" });
       setShowForm(true);
     }
   }, []);

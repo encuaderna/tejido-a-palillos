@@ -22,7 +22,15 @@ function setItem(key, value) {
   try {
     localStorage.setItem(key, JSON.stringify(value));
   } catch {
-    // storage full
+    // storage full or private mode
+  }
+}
+
+function generateId() {
+  try {
+    return crypto.randomUUID();
+  } catch {
+    return Date.now().toString(36) + Math.random().toString(36).slice(2);
   }
 }
 
@@ -37,7 +45,7 @@ export function saveProject(project) {
   if (idx >= 0) {
     projects[idx] = { ...projects[idx], ...project, updatedAt: Date.now() };
   } else {
-    projects.push({ ...project, id: Date.now().toString(), createdAt: Date.now(), updatedAt: Date.now() });
+    projects.push({ ...project, id: generateId(), createdAt: Date.now(), updatedAt: Date.now() });
   }
   setItem(STORAGE_KEYS.PROJECTS, projects);
   return projects;
@@ -46,6 +54,11 @@ export function saveProject(project) {
 export function deleteProject(id) {
   const projects = getProjects().filter((p) => p.id !== id);
   setItem(STORAGE_KEYS.PROJECTS, projects);
+  // Clean up orphaned notes for the deleted project
+  const notes = getNotes().filter((n) => n.projectId !== id);
+  setItem(STORAGE_KEYS.NOTES, notes);
+  // Clean up orphaned shopping list state
+  try { localStorage.removeItem(`tp_shopping_${id}`); } catch {}
   return projects;
 }
 
@@ -72,7 +85,7 @@ export function saveNote(note) {
   if (idx >= 0) {
     notes[idx] = { ...notes[idx], ...note, updatedAt: Date.now() };
   } else {
-    notes.push({ ...note, id: Date.now().toString(), createdAt: Date.now(), updatedAt: Date.now() });
+    notes.push({ ...note, id: generateId(), createdAt: Date.now(), updatedAt: Date.now() });
   }
   setItem(STORAGE_KEYS.NOTES, notes);
   return notes;
@@ -91,7 +104,7 @@ export function getPhotos() {
 
 export function savePhoto(photo) {
   const photos = getPhotos();
-  photos.push({ ...photo, id: Date.now().toString(), createdAt: Date.now() });
+  photos.push({ ...photo, id: generateId(), createdAt: Date.now() });
   setItem(STORAGE_KEYS.PHOTOS, photos);
   return photos;
 }

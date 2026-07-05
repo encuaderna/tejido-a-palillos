@@ -32,8 +32,12 @@ export default function ShoppingList({ project }) {
   const materials = stitch?.materials || [];
 
   useEffect(() => {
+    setChecked(loadChecked(project.id));
+  }, [project.id]);
+
+  useEffect(() => {
     if (open) setChecked(loadChecked(project.id));
-  }, [open, project.id]);
+  }, [open]);
 
   if (materials.length === 0) return null;
 
