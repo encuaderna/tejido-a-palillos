@@ -45,10 +45,10 @@ export default function YarnCalculator() {
     <div className="border border-border rounded-xl overflow-hidden">
       <button
         onClick={() => setOpen(!open)}
-        className="w-full flex items-center gap-2 px-4 py-3 bg-primary/5 hover:bg-primary/10 transition-colors text-left"
+        className="w-full flex items-center gap-2 px-4 py-3 bg-amber-50 dark:bg-amber-950/30 hover:bg-amber-100 dark:hover:bg-amber-950/50 transition-colors text-left"
       >
-        <Calculator className="w-4 h-4 text-primary flex-shrink-0" />
-        <span className="text-sm font-semibold text-foreground">Calculadora de lana</span>
+        <Calculator className="w-4 h-4 text-amber-600 flex-shrink-0" />
+        <span className="text-sm font-semibold text-amber-800 dark:text-amber-300">Calculadora ovillos</span>
         <span className="ml-auto text-xs text-muted-foreground">{open ? "▲" : "▼"}</span>
       </button>
 

@@ -55,22 +55,23 @@ export default function ShoppingList({ project }) {
   const doneCount = materials.filter((m) => checked[m]).length;
 
   return (
-    <div>
+    <div className="border border-border rounded-xl overflow-hidden">
       <button
         onClick={() => setOpen(!open)}
-        className="flex items-center justify-between w-full text-left"
+        className="flex items-center justify-between w-full text-left px-4 py-3 bg-emerald-50 dark:bg-emerald-950/30 hover:bg-emerald-100 dark:hover:bg-emerald-950/50 transition-colors"
       >
-        <p className="text-[10px] text-stone-400 font-semibold uppercase tracking-wide flex items-center gap-1.5">
-          <ShoppingCart className="w-3 h-3" /> Lista de compras
+        <div className="flex items-center gap-2">
+          <ShoppingCart className="w-4 h-4 text-emerald-600 flex-shrink-0" />
+          <span className="text-sm font-semibold text-emerald-800 dark:text-emerald-300">Lista tienda</span>
           {doneCount > 0 && (
-            <span className="text-emerald-500">({doneCount}/{materials.length})</span>
+            <span className="text-xs font-medium text-emerald-600 bg-emerald-100 dark:bg-emerald-900 px-1.5 py-0.5 rounded-full">{doneCount}/{materials.length}</span>
           )}
-        </p>
-        {open ? <ChevronUp className="w-3.5 h-3.5 text-stone-300" /> : <ChevronDown className="w-3.5 h-3.5 text-stone-300" />}
+        </div>
+        {open ? <ChevronUp className="w-4 h-4 text-emerald-400" /> : <ChevronDown className="w-4 h-4 text-emerald-400" />}
       </button>
 
       {open && (
-        <div className="mt-2 bg-stone-50 rounded-xl p-3 space-y-2">
+        <div className="p-3 bg-card space-y-2">
           {materials.map((item) => (
             <button
               key={item}
