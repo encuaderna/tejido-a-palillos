@@ -199,14 +199,14 @@ export default function Home() {
         {/* Consejos para problemas de visión */}
         <section>
           <div className="mb-3">
-            <h2 className="text-base font-bold text-foreground font-heading">👓 Consejos para problemas de visión</h2>
-            <p className="text-xs text-muted-foreground mt-0.5">Teje con más comodidad y menos fatiga visual</p>
+            <h2 className="text-lg font-bold text-foreground font-heading">👓 Consejos para problemas de visión</h2>
+            <p className="text-sm text-muted-foreground mt-0.5">Teje con más comodidad y menos fatiga visual</p>
           </div>
-          <div className="space-y-2">
+          <div className="space-y-2.5">
             {VISION_TIPS.map((tip, i) => (
-              <div key={i} className="flex gap-3 bg-card rounded-xl p-3 border border-border">
-                <span className="text-primary font-bold text-sm font-heading flex-shrink-0">{i + 1}</span>
-                <p className="text-sm text-foreground leading-relaxed">{tip}</p>
+              <div key={i} className="flex gap-3 bg-card rounded-xl p-3.5 border border-border">
+                <span className="text-primary font-bold text-base font-heading flex-shrink-0 w-5 text-center">{i + 1}</span>
+                <p className="text-base text-foreground leading-relaxed">{tip}</p>
               </div>
             ))}
           </div>
@@ -215,8 +215,8 @@ export default function Home() {
         {/* Reciclar lana */}
         <section>
           <div className="mb-3">
-            <h2 className="text-base font-bold text-foreground font-heading">♻️ Cómo reciclar y reutilizar lana</h2>
-            <p className="text-xs text-muted-foreground mt-0.5">Aprovecha al máximo cada hebra y cuida el medio ambiente</p>
+            <h2 className="text-lg font-bold text-foreground font-heading">♻️ Cómo reciclar y reutilizar lana</h2>
+            <p className="text-sm text-muted-foreground mt-0.5">Aprovecha al máximo cada hebra y cuida el medio ambiente</p>
           </div>
           {/* Infografías */}
           <div className="space-y-4 mb-4">
@@ -242,11 +242,11 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="space-y-2">
+          <div className="space-y-2.5">
             {RECYCLE_TIPS.map((tip, i) => (
-              <div key={i} className="flex gap-3 bg-card rounded-xl p-3 border border-border">
-                <span className="text-primary font-bold text-sm font-heading flex-shrink-0">{i + 1}</span>
-                <p className="text-sm text-foreground leading-relaxed">{tip}</p>
+              <div key={i} className="flex gap-3 bg-card rounded-xl p-3.5 border border-border">
+                <span className="text-primary font-bold text-base font-heading flex-shrink-0 w-5 text-center">{i + 1}</span>
+                <p className="text-base text-foreground leading-relaxed">{tip}</p>
               </div>
             ))}
           </div>
@@ -255,14 +255,14 @@ export default function Home() {
         {/* Consejos para zurdas */}
         <section>
           <div className="mb-3">
-            <h2 className="text-base font-bold text-foreground font-heading">✋ Consejos para zurdas</h2>
-            <p className="text-xs text-muted-foreground mt-0.5">Adapta las técnicas a tu mano dominante</p>
+            <h2 className="text-lg font-bold text-foreground font-heading">✋ Consejos para zurdas</h2>
+            <p className="text-sm text-muted-foreground mt-0.5">Adapta las técnicas a tu mano dominante</p>
           </div>
-          <div className="space-y-2">
+          <div className="space-y-2.5">
             {LEFTY_TIPS.map((tip, i) => (
-              <div key={i} className="flex gap-3 bg-card rounded-xl p-3 border border-border">
-                <span className="text-primary font-bold text-sm font-heading flex-shrink-0">{i + 1}</span>
-                <p className="text-sm text-foreground leading-relaxed">{tip}</p>
+              <div key={i} className="flex gap-3 bg-card rounded-xl p-3.5 border border-border">
+                <span className="text-primary font-bold text-base font-heading flex-shrink-0 w-5 text-center">{i + 1}</span>
+                <p className="text-base text-foreground leading-relaxed">{tip}</p>
               </div>
             ))}
           </div>
