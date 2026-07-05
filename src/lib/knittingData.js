@@ -69,7 +69,7 @@ export const STITCHES = [
         tips: "El punto derecho sobre el revés crea un relieve sutil muy elegante."
       }
     ],
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Garterstitch.jpg/400px-Garterstitch.jpg"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/R%C3%A4tstickning.jpg/400px-R%C3%A4tstickning.jpg"
   },
   {
     id: "punto-reves",
@@ -130,7 +130,7 @@ export const STITCHES = [
         tips: "Haz siempre una muestra de tensión antes de comenzar para que la talla sea exacta."
       }
     ],
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/RL_-_linke_Seite.jpg/400px-RL_-_linke_Seite.jpg"
+    image: "https://upload.wikimedia.org/wikipedia/commons/8/8b/Knitting_red_courses_reverse_stockinette_garter.png"
   },
   {
     id: "punto-bobo",
