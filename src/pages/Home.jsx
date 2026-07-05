@@ -15,6 +15,14 @@ const QUICK_LINKS = [
   { path: "/ayuda", label: "Ayuda", icon: HelpCircle, color: "bg-secondary text-secondary-foreground" },
 ];
 
+const LEFTY_TIPS = [
+  "Sostén el palillo con puntos en tu mano derecha y el palillo vacío en la izquierda — es el espejo de las instrucciones habituales.",
+  "Al seguir un gráfico de patrón, lee las vueltas del derecho de izquierda a derecha (al revés que una persona diestra).",
+  "Para el montaje inicial, crea el nudo corredizo y trabaja la tensión de la hebra con tu mano dominante izquierda: se sentirá más natural.",
+  "Las disminuciones también se invierten: donde una diestra usa K2tog, tú usas SSK, y viceversa, para lograr la misma inclinación visual.",
+  "Busca tutoriales en vídeo específicos para zurdas o usa un espejo frente a la pantalla para invertir los movimientos.",
+];
+
 const DAILY_TIPS = [
   "Antes de empezar un proyecto, teje una muestra de tensión de 10×10 cm para asegurar el tamaño final.",
   "Cuenta tus puntos al final de cada vuelta. Detectar errores temprano es mucho más fácil que deshacer 20 vueltas.",
@@ -144,6 +152,22 @@ export default function Home() {
           <p className="text-xs font-bold text-primary mb-1.5 uppercase tracking-wide">💡 Consejo del día</p>
           <p className="text-sm text-foreground leading-relaxed">{DAILY_TIPS[tipIndex]}</p>
         </div>
+
+        {/* Consejos para zurdas */}
+        <section>
+          <div className="mb-3">
+            <h2 className="text-base font-bold text-foreground font-heading">✋ Consejos para zurdas</h2>
+            <p className="text-xs text-muted-foreground mt-0.5">Adapta las técnicas a tu mano dominante</p>
+          </div>
+          <div className="space-y-2">
+            {LEFTY_TIPS.map((tip, i) => (
+              <div key={i} className="flex gap-3 bg-card rounded-xl p-3 border border-border">
+                <span className="text-primary font-bold text-sm font-heading flex-shrink-0">{i + 1}</span>
+                <p className="text-sm text-foreground leading-relaxed">{tip}</p>
+              </div>
+            ))}
+          </div>
+        </section>
       </div>
     </div>
   );
