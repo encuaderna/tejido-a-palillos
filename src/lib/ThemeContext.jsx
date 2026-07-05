@@ -5,23 +5,46 @@ const ThemeContext = createContext(null);
 export function ThemeProvider({ children }) {
   const [dark, setDark] = useState(() => {
     const stored = localStorage.getItem("theme");
-    if (stored) return stored === "dark";
+    // "system" o null → seguir el sistema; "dark"/"light" → preferencia manual
+    if (stored === "dark") return true;
+    if (stored === "light") return false;
     return window.matchMedia("(prefers-color-scheme: dark)").matches;
   });
 
+  const [followSystem, setFollowSystem] = useState(() => {
+    const stored = localStorage.getItem("theme");
+    return !stored || stored === "system";
+  });
+
+  // Sincronizar con cambios del sistema cuando followSystem=true
+  useEffect(() => {
+    if (!followSystem) return;
+    const mq = window.matchMedia("(prefers-color-scheme: dark)");
+    const handler = (e) => setDark(e.matches);
+    mq.addEventListener("change", handler);
+    return () => mq.removeEventListener("change", handler);
+  }, [followSystem]);
+
   useEffect(() => {
     const root = document.documentElement;
-    if (dark) {
-      root.classList.add("dark");
-      localStorage.setItem("theme", "dark");
-    } else {
-      root.classList.remove("dark");
-      localStorage.setItem("theme", "light");
-    }
+    if (dark) root.classList.add("dark");
+    else root.classList.remove("dark");
   }, [dark]);
 
+  function toggle() {
+    setFollowSystem(false);
+    localStorage.setItem("theme", dark ? "light" : "dark");
+    setDark((d) => !d);
+  }
+
+  function setSystemTheme() {
+    setFollowSystem(true);
+    localStorage.setItem("theme", "system");
+    setDark(window.matchMedia("(prefers-color-scheme: dark)").matches);
+  }
+
   return (
-    <ThemeContext.Provider value={{ dark, toggle: () => setDark((d) => !d) }}>
+    <ThemeContext.Provider value={{ dark, toggle, followSystem, setSystemTheme }}>
       {children}
     </ThemeContext.Provider>
   );

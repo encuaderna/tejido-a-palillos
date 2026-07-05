@@ -18,6 +18,7 @@ import Progress from '@/pages/Progress';
 import Photos from '@/pages/Photos';
 import SharePage from '@/pages/SharePage';
 import Help from '@/pages/Help';
+import Settings from '@/pages/Settings';
 
 const AuthenticatedApp = () => {
   const { isLoadingAuth, isLoadingPublicSettings, authError } = useAuth();
@@ -51,6 +52,7 @@ const AuthenticatedApp = () => {
         <Route path="/fotos" element={<Photos />} />
         <Route path="/compartir" element={<SharePage />} />
         <Route path="/ayuda" element={<Help />} />
+        <Route path="/ajustes" element={<Settings />} />
       </Route>
       <Route path="*" element={<PageNotFound />} />
     </Routes>

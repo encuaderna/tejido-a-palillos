@@ -1,6 +1,6 @@
 import React from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Home, BookOpen, Library, FolderKanban, TrendingUp, Sun, Moon } from "lucide-react";
+import { Home, BookOpen, Library, FolderKanban, TrendingUp, Sun, Moon, Settings } from "lucide-react";
 import { useTheme } from "@/lib/ThemeContext";
 
 const NAV_ITEMS = [
@@ -35,17 +35,18 @@ export default function BottomNav() {
             </Link>
           );
         })}
-        {/* Dark mode toggle */}
-        <button
-          onClick={toggle}
-          className="flex flex-col items-center gap-0.5 flex-1 py-2 rounded-xl transition-all text-stone-400 hover:text-stone-600 dark:hover:text-stone-300"
-          aria-label="Cambiar modo"
+        {/* Settings link */}
+        <Link
+          to="/ajustes"
+          className={`flex flex-col items-center gap-0.5 flex-1 py-2 rounded-xl transition-all ${
+            location.pathname === "/ajustes" ? "text-amber-600 dark:text-amber-400" : "text-stone-400 hover:text-stone-600 dark:hover:text-stone-300"
+          }`}
         >
-          <div className="w-7 h-7 rounded-lg flex items-center justify-center">
-            {dark ? <Sun className="w-5 h-5 stroke-[1.8]" /> : <Moon className="w-5 h-5 stroke-[1.8]" />}
+          <div className={`w-7 h-7 rounded-lg flex items-center justify-center transition-colors ${location.pathname === "/ajustes" ? "bg-amber-50 dark:bg-amber-900/40" : ""}`}>
+            <Settings className="w-5 h-5 stroke-[1.8]" />
           </div>
-          <span className="text-[10px] font-medium">{dark ? "Claro" : "Oscuro"}</span>
-        </button>
+          <span className="text-[10px] font-medium">Ajustes</span>
+        </Link>
       </div>
     </nav>
   );
