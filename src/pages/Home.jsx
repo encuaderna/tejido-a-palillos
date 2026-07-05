@@ -24,6 +24,15 @@ const VISION_TIPS = [
   "Toma descansos visuales cada 20 minutos: mira un punto lejano por 20 segundos antes de continuar.",
 ];
 
+const RECYCLE_TIPS = [
+  "Deshaz prendas de lana de segunda mano (mercados o tiendas vintage) para recuperar hebra reutilizable: lava el ovillo resultante y déjalo secar tensado.",
+  "Guarda los restos de lana en una bolsa; cuando acumules suficiente, úsalos para proyectos pequeños como posavasos, juguetes rellenos o flecos.",
+  "Si la lana tiene ondas por haber sido tejida, mójala, estírala con suavidad y cuélgala con un pequeño peso para recuperar su forma recta.",
+  "Mezcla restos de distintos colores para crear ovillos degradados: haz nudos de tejedora y corta la cola a ras para que no se noten.",
+  "Dona ovillos que no usarás a grupos de tejido comunitario, escuelas de oficios o residencias de adultos mayores.",
+  "Evita tirar lana sintética a la basura: lleva estos materiales a puntos de reciclaje textil para reducir microplásticos.",
+];
+
 const LEFTY_TIPS = [
   "Sostén el palillo con puntos en tu mano derecha y el palillo vacío en la izquierda — es el espejo de las instrucciones habituales.",
   "Al seguir un gráfico de patrón, lee las vueltas del derecho de izquierda a derecha (al revés que una persona diestra).",
@@ -170,6 +179,22 @@ export default function Home() {
           </div>
           <div className="space-y-2">
             {VISION_TIPS.map((tip, i) => (
+              <div key={i} className="flex gap-3 bg-card rounded-xl p-3 border border-border">
+                <span className="text-primary font-bold text-sm font-heading flex-shrink-0">{i + 1}</span>
+                <p className="text-sm text-foreground leading-relaxed">{tip}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* Reciclar lana */}
+        <section>
+          <div className="mb-3">
+            <h2 className="text-base font-bold text-foreground font-heading">♻️ Cómo reciclar y reutilizar lana</h2>
+            <p className="text-xs text-muted-foreground mt-0.5">Aprovecha al máximo cada hebra y cuida el medio ambiente</p>
+          </div>
+          <div className="space-y-2">
+            {RECYCLE_TIPS.map((tip, i) => (
               <div key={i} className="flex gap-3 bg-card rounded-xl p-3 border border-border">
                 <span className="text-primary font-bold text-sm font-heading flex-shrink-0">{i + 1}</span>
                 <p className="text-sm text-foreground leading-relaxed">{tip}</p>
