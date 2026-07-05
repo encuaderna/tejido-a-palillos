@@ -165,6 +165,31 @@ export default function Home() {
           </section>
         )}
 
+        {/* Camino para principiantes */}
+        {completedCount === 0 && (
+          <section className="bg-gradient-to-br from-primary/10 to-secondary rounded-2xl p-4 border border-primary/20">
+            <p className="text-xs font-bold text-primary uppercase tracking-wide mb-3">🌱 Si eres principiante, sigue estos 3 pasos</p>
+            <div className="space-y-2.5">
+              {[
+                { n: 1, title: "Aprende los 3 puntos básicos", desc: "Punto Derecho, Revés y Bobo — son la base de todo.", path: "/aprende", btn: "Ir a Aprender" },
+                { n: 2, title: "Crea tu primer proyecto", desc: "Agrega un proyecto sencillo y ve marcando cada paso.", path: "/proyectos", btn: "Ir a Proyectos" },
+                { n: 3, title: "Usa la calculadora de lana", desc: "Estima cuántos metros necesitas antes de comprar.", path: "/proyectos", btn: "Ver calculadora" },
+              ].map(({ n, title, desc, path, btn }) => (
+                <div key={n} className="flex items-start gap-3 bg-card/70 rounded-xl p-3 border border-border">
+                  <span className="w-6 h-6 rounded-full bg-primary text-primary-foreground text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">{n}</span>
+                  <div className="flex-1 min-w-0">
+                    <p className="text-sm font-semibold text-foreground leading-snug">{title}</p>
+                    <p className="text-xs text-muted-foreground mt-0.5 leading-relaxed">{desc}</p>
+                  </div>
+                  <Link to={path} className="flex-shrink-0 text-[10px] font-semibold text-primary bg-primary/10 px-2 py-1 rounded-lg hover:bg-primary/20 transition-colors whitespace-nowrap self-center">
+                    {btn}
+                  </Link>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
+
         {/* Tip */}
         <div className="bg-secondary rounded-2xl p-4 border border-border">
           <p className="text-xs font-bold text-primary mb-1.5 uppercase tracking-wide">💡 Consejo del día</p>
