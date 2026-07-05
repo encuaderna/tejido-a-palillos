@@ -15,6 +15,15 @@ const QUICK_LINKS = [
   { path: "/ayuda", label: "Ayuda", icon: HelpCircle, color: "bg-secondary text-secondary-foreground" },
 ];
 
+const VISION_TIPS = [
+  "Usa lanas de colores claros y contrastantes: el blanco, amarillo o crema hacen que los puntos sean mucho más fáciles de contar.",
+  "Elige palillos de color oscuro o con punta de color para que contrasten con la lana y veas mejor el movimiento.",
+  "Trabaja cerca de una fuente de luz directa (lámpara de escritorio) apuntando al tejido, no a tus ojos.",
+  "Usa palillos de bambú o madera: no reflejan la luz como los metálicos y reducen el cansancio visual.",
+  "Agranda los patrones escritos en papel o en pantalla al 150 % o más antes de tejer; evita descifrar letras pequeñas.",
+  "Toma descansos visuales cada 20 minutos: mira un punto lejano por 20 segundos antes de continuar.",
+];
+
 const LEFTY_TIPS = [
   "Sostén el palillo con puntos en tu mano derecha y el palillo vacío en la izquierda — es el espejo de las instrucciones habituales.",
   "Al seguir un gráfico de patrón, lee las vueltas del derecho de izquierda a derecha (al revés que una persona diestra).",
@@ -152,6 +161,22 @@ export default function Home() {
           <p className="text-xs font-bold text-primary mb-1.5 uppercase tracking-wide">💡 Consejo del día</p>
           <p className="text-sm text-foreground leading-relaxed">{DAILY_TIPS[tipIndex]}</p>
         </div>
+
+        {/* Consejos para problemas de visión */}
+        <section>
+          <div className="mb-3">
+            <h2 className="text-base font-bold text-foreground font-heading">👓 Consejos para problemas de visión</h2>
+            <p className="text-xs text-muted-foreground mt-0.5">Teje con más comodidad y menos fatiga visual</p>
+          </div>
+          <div className="space-y-2">
+            {VISION_TIPS.map((tip, i) => (
+              <div key={i} className="flex gap-3 bg-card rounded-xl p-3 border border-border">
+                <span className="text-primary font-bold text-sm font-heading flex-shrink-0">{i + 1}</span>
+                <p className="text-sm text-foreground leading-relaxed">{tip}</p>
+              </div>
+            ))}
+          </div>
+        </section>
 
         {/* Consejos para zurdas */}
         <section>
