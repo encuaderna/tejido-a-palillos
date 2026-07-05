@@ -131,7 +131,7 @@ export const STITCHES = [
         tips: "Haz siempre una muestra de tensión antes de comenzar para que la talla sea exacta."
       }
     ],
-    image: "https://upload.wikimedia.org/wikipedia/commons/8/8b/Knitting_red_courses_reverse_stockinette_garter.png"
+    image: "https://media.base44.com/images/public/6a499333676168de5ddceb6b/94f586b05_chrome-capture-2026-07-04.png"
   },
   {
     id: "punto-bobo",
