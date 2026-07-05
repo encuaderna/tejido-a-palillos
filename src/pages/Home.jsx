@@ -193,6 +193,30 @@ export default function Home() {
             <h2 className="text-base font-bold text-foreground font-heading">♻️ Cómo reciclar y reutilizar lana</h2>
             <p className="text-xs text-muted-foreground mt-0.5">Aprovecha al máximo cada hebra y cuida el medio ambiente</p>
           </div>
+          {/* Infografías */}
+          <div className="space-y-4 mb-4">
+            <div className="bg-card rounded-xl border border-border overflow-hidden">
+              <img
+                src="https://media.base44.com/images/public/6a499333676168de5ddceb6b/4d15f7a47_image.png"
+                alt="Guía técnica: cómo reciclar lana en casa"
+                className="w-full object-contain"
+              />
+              <p className="text-xs text-muted-foreground p-3 leading-relaxed">
+                <strong className="text-foreground">Guía técnica completa:</strong> Proceso casero de bajo impacto en 4 etapas — recolección y clasificación por fibra, desmantelamiento y cardado manual, nueva hilatura con torno casero, y aplicaciones finales como gorros, alfombras o rellenos.
+              </p>
+            </div>
+            <div className="bg-card rounded-xl border border-border overflow-hidden">
+              <img
+                src="https://media.base44.com/images/public/6a499333676168de5ddceb6b/951d3ecb1_image.png"
+                alt="Guía técnica: cómo reciclar lana en casa (segunda parte)"
+                className="w-full object-contain"
+              />
+              <p className="text-xs text-muted-foreground p-3 leading-relaxed">
+                <strong className="text-foreground">Consejo de sostenibilidad:</strong> Reciclar lana acrílica, nylon o natural en casa reduce el desperdicio textil local y fomenta la artesanía sostenible. Las mezclas con nylon son especialmente resistentes para nuevos proyectos.
+              </p>
+            </div>
+          </div>
+
           <div className="space-y-2">
             {RECYCLE_TIPS.map((tip, i) => (
               <div key={i} className="flex gap-3 bg-card rounded-xl p-3 border border-border">
