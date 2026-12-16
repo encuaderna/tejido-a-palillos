@@ -2,7 +2,7 @@
   "name": "Tejido a Palillos",
   "short_name": "Tejido",
   "description": "Aprende tejido a palillos paso a paso",
-  "start_url": "/",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#faf8f5",
   "theme_color": "#92400e",
