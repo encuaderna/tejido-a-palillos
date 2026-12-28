@@ -9,9 +9,9 @@ import YarnCalculator from "@/components/YarnCalculator";
 import ProjectExport from "@/components/ProjectExport";
 
 const STATUS_OPTIONS = [
-  { value: "pending", label: "Pendiente", color: "bg-stone-100 text-stone-600", dot: "bg-stone-400" },
-  { value: "in_progress", label: "En progreso", color: "bg-amber-100 text-amber-700", dot: "bg-amber-500" },
-  { value: "completed", label: "Completado", color: "bg-emerald-100 text-emerald-700", dot: "bg-emerald-500" },
+  { value: "pending", label: "Pendiente", color: "bg-muted text-muted-foreground", dot: "bg-stone-400" },
+  { value: "in_progress", label: "En progreso", color: "bg-amber-100 dark:bg-amber-950/40 text-amber-700 dark:text-amber-300", dot: "bg-amber-500" },
+  { value: "completed", label: "Completado", color: "bg-emerald-100 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300", dot: "bg-emerald-500" },
 ];
 
 export default function Projects() {
@@ -86,42 +86,42 @@ export default function Projects() {
         {/* Add Button */}
         <button
           onClick={() => setShowForm(!showForm)}
-          className="w-full flex items-center justify-center gap-2 bg-amber-600 text-white py-2.5 rounded-xl font-medium text-sm hover:bg-amber-700 transition-colors"
+          className="w-full flex items-center justify-center gap-2 bg-amber-700 text-white py-2.5 rounded-xl font-medium text-sm hover:bg-amber-800 transition-colors"
         >
           <Plus className="w-4 h-4" /> Nuevo Proyecto
         </button>
 
         {/* Form */}
         {showForm && (
-          <div className="bg-white rounded-2xl p-4 border border-stone-200 space-y-3">
-            <h3 className="font-semibold text-stone-800 text-sm">Nuevo proyecto</h3>
+          <div className="bg-card rounded-2xl p-4 border border-border space-y-3">
+            <h3 className="font-semibold text-foreground text-sm">Nuevo proyecto</h3>
             <input
               placeholder="Nombre del proyecto *"
               value={form.name}
               onChange={(e) => setForm({ ...form, name: e.target.value })}
-              className="w-full px-3 py-2 border border-stone-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-amber-200"
+              className="w-full px-3 py-2 border border-border rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-amber-200"
             />
             <input
               placeholder="Punto asociado (ej: Punto Derecho)"
               value={form.stitch}
               onChange={(e) => setForm({ ...form, stitch: e.target.value })}
-              className="w-full px-3 py-2 border border-stone-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-amber-200"
+              className="w-full px-3 py-2 border border-border rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-amber-200"
             />
             <div>
-              <label className="text-xs text-stone-500 mb-1 block">Pasos del proyecto (uno por línea)</label>
+              <label className="text-xs text-muted-foreground mb-1 block">Pasos del proyecto (uno por línea)</label>
               <textarea
                 placeholder={"Montar puntos\nTejer cuerpo\nCerrar puntos\nRematar hebras"}
                 value={form.checklist}
                 onChange={(e) => setForm({ ...form, checklist: e.target.value })}
                 rows={4}
-                className="w-full px-3 py-2 border border-stone-200 rounded-xl text-sm resize-none focus:outline-none focus:ring-2 focus:ring-amber-200"
+                className="w-full px-3 py-2 border border-border rounded-xl text-sm resize-none focus:outline-none focus:ring-2 focus:ring-amber-200"
               />
             </div>
             <div className="flex gap-2">
-              <button onClick={handleAdd} className="px-4 py-2 bg-amber-600 text-white rounded-xl text-sm font-medium">
+              <button onClick={handleAdd} className="px-4 py-2 bg-amber-700 text-white rounded-xl text-sm font-medium">
                 Guardar
               </button>
-              <button onClick={() => setShowForm(false)} className="px-4 py-2 bg-stone-100 text-stone-600 rounded-xl text-sm">
+              <button onClick={() => setShowForm(false)} className="px-4 py-2 bg-muted text-muted-foreground rounded-xl text-sm">
                 Cancelar
               </button>
             </div>
@@ -145,11 +145,11 @@ export default function Projects() {
                 onClick={() => setFilter(tab.key)}
                 className={`flex-shrink-0 text-xs px-3 py-1.5 rounded-full font-medium transition-colors ${
                   filter === tab.key
-                    ? "bg-amber-600 text-white"
-                    : "bg-stone-100 text-stone-500 hover:bg-stone-200"
+                    ? "bg-amber-700 text-white"
+                    : "bg-muted text-muted-foreground hover:bg-muted"
                 }`}
               >
-                {tab.label} {counts[tab.key] > 0 && <span className="ml-0.5 opacity-70">({counts[tab.key]})</span>}
+                {tab.label} {counts[tab.key] > 0 && <span className="ml-0.5">({counts[tab.key]})</span>}
               </button>
             ))}
           </div>
@@ -157,13 +157,13 @@ export default function Projects() {
 
         {/* Empty state */}
         {filteredProjects.length === 0 && (
-          <div className="text-center py-14 text-stone-300">
+          <div className="text-center py-14 text-muted-foreground">
             <p className="text-3xl mb-2">📁</p>
-            <p className="text-sm font-medium text-stone-500">
+            <p className="text-sm font-medium text-muted-foreground">
               {projects.length === 0 ? "Aún no tienes proyectos" : "Sin proyectos en esta categoría"}
             </p>
             {projects.length === 0 && (
-              <p className="text-xs mt-1 text-stone-400">Explora la biblioteca y agrega proyectos sugeridos</p>
+              <p className="text-xs mt-1 text-muted-foreground">Explora la biblioteca y agrega proyectos sugeridos</p>
             )}
           </div>
         )}
@@ -178,7 +178,7 @@ export default function Projects() {
             const statusInfo = STATUS_OPTIONS.find((s) => s.value === proj.status) || STATUS_OPTIONS[0];
 
             return (
-              <div key={proj.id} className="bg-white rounded-2xl border border-stone-100 overflow-hidden shadow-sm">
+              <div key={proj.id} className="bg-card rounded-2xl border border-border overflow-hidden shadow-sm">
                 {/* Card Header */}
                 <button
                   onClick={() => setExpanded(isExpanded ? null : proj.id)}
@@ -188,17 +188,17 @@ export default function Projects() {
                     <div className="flex-1 min-w-0">
                       <div className="flex items-center gap-2 mb-0.5">
                         <div className={`w-2 h-2 rounded-full flex-shrink-0 ${statusInfo.dot}`} />
-                        <h3 className="font-semibold text-stone-800 text-sm truncate">{proj.name}</h3>
+                        <h3 className="font-semibold text-foreground text-sm truncate">{proj.name}</h3>
                       </div>
                       {proj.stitch && (
-                        <p className="text-xs text-stone-400 ml-4">🧶 {proj.stitch}</p>
+                        <p className="text-xs text-muted-foreground ml-4">🧶 {proj.stitch}</p>
                       )}
                     </div>
                     <div className="flex items-center gap-1.5 flex-shrink-0">
-                      <span className={`text-[10px] px-2 py-0.5 rounded-full font-medium ${statusInfo.color}`}>
+                      <span className={`text-xs px-2 py-0.5 rounded-full font-medium ${statusInfo.color}`}>
                         {statusInfo.label}
                       </span>
-                      {isExpanded ? <ChevronUp className="w-4 h-4 text-stone-300" /> : <ChevronDown className="w-4 h-4 text-stone-300" />}
+                      {isExpanded ? <ChevronUp className="w-4 h-4 text-muted-foreground" /> : <ChevronDown className="w-4 h-4 text-muted-foreground" />}
                     </div>
                   </div>
                   {total > 0 && (
@@ -210,17 +210,17 @@ export default function Projects() {
 
                 {/* Expanded Content */}
                 {isExpanded && (
-                  <div className="px-4 pb-4 border-t border-stone-50 pt-3 space-y-4">
+                  <div className="px-4 pb-4 border-t border-border pt-3 space-y-4">
                     {/* Status selector */}
                     <div>
-                      <p className="text-[10px] text-stone-400 font-semibold uppercase mb-1.5 tracking-wide">Estado</p>
+                      <p className="text-xs text-muted-foreground font-semibold uppercase mb-1.5 tracking-wide">Estado</p>
                       <div className="flex gap-1.5">
                         {STATUS_OPTIONS.map((opt) => (
                           <button
                             key={opt.value}
                             onClick={() => handleStatusChange(proj, opt.value)}
                             className={`text-xs px-3 py-1.5 rounded-lg transition-colors font-medium ${
-                              proj.status === opt.value ? opt.color : "bg-stone-50 text-stone-400 hover:bg-stone-100"
+                              proj.status === opt.value ? opt.color : "bg-muted text-muted-foreground hover:bg-muted"
                             }`}
                           >
                             {opt.label}
@@ -232,7 +232,7 @@ export default function Projects() {
                     {/* Checklist */}
                     {total > 0 && (
                       <div>
-                        <p className="text-[10px] text-stone-400 font-semibold uppercase mb-2 tracking-wide">Pasos</p>
+                        <p className="text-xs text-muted-foreground font-semibold uppercase mb-2 tracking-wide">Pasos</p>
                         <div className="space-y-1.5">
                           {proj.checklist.map((item, i) => (
                             <button
@@ -241,11 +241,11 @@ export default function Projects() {
                               className="flex items-start gap-2 w-full text-left group"
                             >
                               {item.done ? (
-                                <CheckSquare className="w-4 h-4 text-emerald-500 flex-shrink-0 mt-0.5" />
+                                <CheckSquare className="w-4 h-4 text-emerald-700 dark:text-emerald-300 flex-shrink-0 mt-0.5" />
                               ) : (
-                                <Square className="w-4 h-4 text-stone-200 flex-shrink-0 mt-0.5 group-hover:text-stone-300" />
+                                <Square className="w-4 h-4 text-muted-foreground/60 flex-shrink-0 mt-0.5 group-hover:text-foreground" />
                               )}
-                              <span className={`text-sm leading-snug ${item.done ? "line-through text-stone-300" : "text-stone-700"}`}>
+                              <span className={`text-sm leading-snug ${item.done ? "line-through text-muted-foreground" : "text-foreground"}`}>
                                 {item.text}
                               </span>
                             </button>
@@ -259,13 +259,13 @@ export default function Projects() {
 
                     {/* Notes */}
                     <div>
-                      <p className="text-[10px] text-stone-400 font-semibold uppercase mb-2 tracking-wide flex items-center gap-1">
+                      <p className="text-xs text-muted-foreground font-semibold uppercase mb-2 tracking-wide flex items-center gap-1">
                         <StickyNote className="w-3 h-3" /> Notas
                       </p>
                       {projNotes.map((n) => (
-                        <div key={n.id} className="flex items-start gap-2 bg-amber-50 rounded-lg p-2.5 mb-1.5">
-                          <p className="text-xs text-stone-700 flex-1 leading-relaxed">{n.text}</p>
-                          <button onClick={() => setNotes(deleteNote(n.id))} className="text-stone-300 hover:text-red-400 transition-colors flex-shrink-0">
+                        <div key={n.id} className="flex items-start gap-2 bg-amber-50 dark:bg-amber-950/40 rounded-lg p-2.5 mb-1.5">
+                          <p className="text-xs text-foreground flex-1 leading-relaxed">{n.text}</p>
+                          <button onClick={() => setNotes(deleteNote(n.id))} className="text-muted-foreground hover:text-red-400 transition-colors flex-shrink-0">
                             <X className="w-3.5 h-3.5" />
                           </button>
                         </div>
@@ -276,11 +276,11 @@ export default function Projects() {
                           value={noteInput[proj.id] || ""}
                           onChange={(e) => setNoteInput((prev) => ({ ...prev, [proj.id]: e.target.value }))}
                           onKeyDown={(e) => e.key === "Enter" && handleAddNote(proj.id)}
-                          className="flex-1 px-3 py-1.5 text-xs border border-stone-200 rounded-lg focus:outline-none focus:ring-1 focus:ring-amber-200"
+                          className="flex-1 px-3 py-1.5 text-xs border border-border rounded-lg focus:outline-none focus:ring-1 focus:ring-amber-200"
                         />
                         <button
                           onClick={() => handleAddNote(proj.id)}
-                          className="px-3 py-1.5 bg-amber-100 text-amber-700 rounded-lg text-xs font-bold hover:bg-amber-200 transition-colors"
+                          className="px-3 py-1.5 bg-amber-100 dark:bg-amber-950/40 text-amber-700 dark:text-amber-300 rounded-lg text-xs font-bold hover:bg-amber-200 transition-colors"
                         >
                           +
                         </button>

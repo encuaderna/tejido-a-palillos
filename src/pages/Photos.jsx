@@ -91,7 +91,7 @@ export default function Photos() {
               <div className="text-center py-16 text-muted-foreground">
                 <ImageIcon className="w-14 h-14 mx-auto mb-3 opacity-30" />
                 <p className="text-sm font-medium">Aún no tienes fotos</p>
-                <p className="text-xs mt-1 opacity-70">Documenta tu proceso de tejido</p>
+                <p className="text-xs mt-1">Documenta tu proceso de tejido</p>
               </div>
             ) : (
               <div className="grid grid-cols-2 gap-3">
@@ -122,7 +122,7 @@ export default function Photos() {
               <div className="text-center py-12 text-muted-foreground">
                 <ImageIcon className="w-12 h-12 mx-auto mb-3 opacity-30" />
                 <p className="text-sm">Este álbum está vacío</p>
-                <p className="text-xs mt-1 opacity-70">Agrega fotos usando el botón de arriba</p>
+                <p className="text-xs mt-1">Agrega fotos usando el botón de arriba</p>
               </div>
             ) : (
               <div className="grid grid-cols-3 gap-1.5">
@@ -139,7 +139,7 @@ export default function Photos() {
                     />
                     {photo.caption && (
                       <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/60 to-transparent p-1.5 opacity-0 group-hover:opacity-100 transition-opacity">
-                        <p className="text-[10px] text-white leading-tight line-clamp-2">{photo.caption}</p>
+                        <p className="text-xs text-white leading-tight line-clamp-2">{photo.caption}</p>
                       </div>
                     )}
                   </button>

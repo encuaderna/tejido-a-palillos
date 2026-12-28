@@ -1,3 +1,4 @@
+import puntoReves from "@/assets/punto-reves.webp";
 // Complete knitting data: stitches, projects, difficulties
 
 export const LEVELS = {
@@ -69,7 +70,6 @@ export const STITCHES = [
         tips: "El punto derecho sobre el revés crea un relieve sutil muy elegante."
       }
     ],
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/R%C3%A4tstickning.jpg/400px-R%C3%A4tstickning.jpg",
     spriteCol: 0, spriteRow: 0
   },
   {
@@ -131,7 +131,7 @@ export const STITCHES = [
         tips: "Haz siempre una muestra de tensión antes de comenzar para que la talla sea exacta."
       }
     ],
-    image: "https://media.base44.com/images/public/6a499333676168de5ddceb6b/94f586b05_chrome-capture-2026-07-04.png"
+    image: puntoReves
   },
   {
     id: "punto-bobo",
@@ -445,7 +445,6 @@ export const STITCHES = [
         tips: "Usa marcadores de inicio de vuelta para no perderte en las agujas de doble punta."
       }
     ],
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Ribbstickning.jpg/400px-Ribbstickning.jpg",
     spriteCol: 2, spriteRow: 0
   },
   {
@@ -507,7 +506,6 @@ export const STITCHES = [
         tips: "La transición gradual entre texturas se ve más suave si los colores también cambian progresivamente."
       }
     ],
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Mosstickning.jpg/400px-Mosstickning.jpg",
     spriteCol: 1, spriteRow: 1
   },
   {
@@ -570,7 +568,6 @@ export const STITCHES = [
         tips: "Los aumentos M1 (levantar hebra) son más invisibles que el Kfb en proyectos delicados."
       }
     ],
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Howtoknit.jpg/400px-Howtoknit.jpg",
     spriteCol: 1, spriteRow: 2
   },
   {
@@ -633,7 +630,6 @@ export const STITCHES = [
         tips: "El talón alemán es el más fácil de alinear: cuenta siempre desde la marca central."
       }
     ],
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/K2tog_decrease.jpg/400px-K2tog_decrease.jpg",
     spriteCol: 2, spriteRow: 2
   },
 
@@ -759,7 +755,6 @@ export const STITCHES = [
         tips: "Las trenzas con cruces más frecuentes quedan más apretadas: úsalas para crear contraste visual."
       }
     ],
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Fl%C3%A4tstickning.jpg/400px-Fl%C3%A4tstickning.jpg",
     spriteCol: 3, spriteRow: 1
   },
   {
@@ -822,7 +817,6 @@ export const STITCHES = [
         tips: "Haz las dos manoplas en paralelo (una vuelta de cada) para que queden simétricas."
       }
     ],
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Jacquardbreien_voorzijde.jpg/400px-Jacquardbreien_voorzijde.jpg",
     spriteCol: 4, spriteRow: 1
   },
   {
@@ -946,7 +940,6 @@ export const STITCHES = [
         tips: "En intarsia no hay flotantes: cada zona de color tiene su propia bobina independiente."
       }
     ],
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Argyle-sock.jpg/400px-Argyle-sock.jpg",
     spriteCol: 0, spriteRow: 2
   }
 ];

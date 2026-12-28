@@ -2,7 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
 
 @layer base {
   /* ── Paleta: #F0F4F8 #D9E3EA #8FB8D1 #4A7C96 #1B2A35 ── */
@@ -13,19 +12,19 @@
     --card-foreground: 205 30% 16%;
     --popover: 0 0% 100%;
     --popover-foreground: 205 30% 16%;
-    --primary: 200 34% 44%;          /* #4A7C96 */
+    --primary: 200 38% 34%;          /* #4A7C96 oscurecido: contraste AA sobre fondos claros */
     --primary-foreground: 0 0% 100%;
     --secondary: 205 22% 88%;        /* #D9E3EA */
     --secondary-foreground: 205 30% 20%;
     --muted: 210 25% 92%;            /* entre #F0F4F8 y #D9E3EA */
-    --muted-foreground: 205 18% 42%;
+    --muted-foreground: 205 20% 34%;
     --accent: 200 34% 44%;
     --accent-foreground: 0 0% 100%;
-    --destructive: 0 72% 51%;
+    --destructive: 0 72% 42%;
     --destructive-foreground: 0 0% 98%;
     --border: 205 22% 84%;
     --input: 205 22% 84%;
-    --ring: 200 34% 44%;
+    --ring: 200 38% 34%;
     --chart-1: 200 34% 44%;
     --chart-2: 200 34% 62%;          /* #8FB8D1 */
     --chart-3: 205 30% 16%;
@@ -53,16 +52,16 @@
     --card-foreground: 210 33% 93%;
     --popover: 205 30% 14%;
     --popover-foreground: 210 33% 93%;
-    --primary: 200 40% 58%;          /* #4A7C96 más luminoso */
+    --primary: 200 45% 66%;          /* #4A7C96 más luminoso */
     --primary-foreground: 205 35% 10%;
     --secondary: 205 25% 20%;
     --secondary-foreground: 210 25% 82%;
     --muted: 205 25% 17%;
-    --muted-foreground: 205 18% 55%;
+    --muted-foreground: 205 18% 70%;
     --accent: 200 40% 58%;
     --accent-foreground: 205 35% 10%;
-    --destructive: 0 62% 48%;
-    --destructive-foreground: 0 0% 98%;
+    --destructive: 0 75% 70%;
+    --destructive-foreground: 0 0% 8%;
     --border: 205 25% 22%;
     --input: 205 25% 22%;
     --ring: 200 40% 58%;
@@ -99,4 +98,22 @@
     -webkit-user-select: none;
     user-select: none;
   }
+}
+
+/* Lectura: letra, interlineado y contraste elegidos por la persona */
+html[data-fuente="dislexia"] body, html[data-fuente="dislexia"] body * { font-family: 'OpenDyslexic', sans-serif !important; }
+html[data-fuente="sistema"] body, html[data-fuente="sistema"] body * { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif !important; }
+html[data-interlinea="amplia"] body * { line-height: 1.95 !important; }
+html[data-contraste="alto"] {
+  --background: 0 0% 100%; --foreground: 0 0% 0%; --card: 0 0% 100%; --card-foreground: 0 0% 0%;
+  --popover: 0 0% 100%; --popover-foreground: 0 0% 0%; --muted-foreground: 0 0% 15%; --border: 0 0% 25%; --input: 0 0% 25%;
+}
+html.dark[data-contraste="alto"] {
+  --background: 0 0% 0%; --foreground: 0 0% 100%; --card: 0 0% 4%; --card-foreground: 0 0% 100%;
+  --popover: 0 0% 4%; --popover-foreground: 0 0% 100%; --muted-foreground: 0 0% 88%; --border: 0 0% 70%; --input: 0 0% 70%;
+}
+*:focus-visible { outline: 3px solid #1F5FA8; outline-offset: 2px; }
+.dark *:focus-visible { outline-color: #8FBFFF; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }

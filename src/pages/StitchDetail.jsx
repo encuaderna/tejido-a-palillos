@@ -21,10 +21,10 @@ export default function StitchDetail() {
 
   if (!stitch) {
     return (
-      <div className="flex flex-col items-center justify-center min-h-[60vh] text-stone-400 px-4">
+      <div className="flex flex-col items-center justify-center min-h-[60vh] text-muted-foreground px-4">
         <p className="text-4xl mb-3">🧶</p>
-        <p className="text-stone-600 font-medium">Punto no encontrado</p>
-        <Link to="/biblioteca" className="text-amber-600 text-sm mt-3 font-medium hover:underline">
+        <p className="text-muted-foreground font-medium">Punto no encontrado</p>
+        <Link to="/biblioteca" className="text-amber-700 dark:text-amber-300 text-sm mt-3 font-medium hover:underline">
           ← Volver a la biblioteca
         </Link>
       </div>
@@ -105,7 +105,7 @@ export default function StitchDetail() {
 
         {/* Tips */}
         <section className="bg-secondary rounded-2xl p-4 border border-border">
-          <SectionTitle icon={<Lightbulb className="w-4 h-4 text-amber-600" />} title="Consejos" amber />
+          <SectionTitle icon={<Lightbulb className="w-4 h-4 text-amber-700 dark:text-amber-300" />} title="Consejos" amber />
           <ul className="mt-3 space-y-2">
             {stitch.tips.map((t, i) => (
               <li key={i} className="text-sm text-foreground flex items-start gap-2 leading-relaxed">
@@ -135,7 +135,7 @@ export default function StitchDetail() {
                     <span className="flex-shrink-0">❌</span> {err}
                   </p>
                   {stitch.solutions?.[i] && (
-                    <p className="text-sm text-emerald-700 flex items-start gap-2 leading-relaxed">
+                    <p className="text-sm text-emerald-700 dark:text-emerald-300 flex items-start gap-2 leading-relaxed">
                       <span className="flex-shrink-0">✅</span> {stitch.solutions[i]}
                     </p>
                   )}

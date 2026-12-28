@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tejido-palillos-v1';
+const CACHE_NAME = 'tejido-palillos-v2';
 
 // Install: cache app shell
 self.addEventListener('install', (event) => {
@@ -10,11 +10,11 @@ self.addEventListener('install', (event) => {
   self.skipWaiting();
 });
 
-// Activate: clean old caches
+// Activate: borra solo versiones viejas de esta app (el dominio se comparte con otras apps)
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((names) =>
-      Promise.all(names.filter((n) => n !== CACHE_NAME).map((n) => caches.delete(n)))
+      Promise.all(names.filter((n) => n.startsWith('tejido-palillos-') && n !== CACHE_NAME).map((n) => caches.delete(n)))
     )
   );
   self.clients.claim();

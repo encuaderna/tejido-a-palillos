@@ -36,7 +36,7 @@ export default function Progress() {
       <div className="max-w-2xl mx-auto px-4 py-5 space-y-5">
 
         {/* Big Progress Ring / Summary */}
-        <div className="bg-gradient-to-br from-amber-50 to-orange-50 rounded-2xl p-5 border border-amber-100">
+        <div className="bg-gradient-to-br from-amber-50 dark:from-amber-950/40 to-orange-50 rounded-2xl p-5 border border-amber-100 dark:border-amber-900">
           <div className="flex items-center gap-4">
             <div className="relative w-20 h-20 flex-shrink-0">
               <svg viewBox="0 0 80 80" className="w-full h-full -rotate-90">
@@ -51,24 +51,24 @@ export default function Progress() {
                 />
               </svg>
               <div className="absolute inset-0 flex items-center justify-center">
-                <span className="text-lg font-bold text-amber-700">{totalPct}%</span>
+                <span className="text-lg font-bold text-amber-700 dark:text-amber-300">{totalPct}%</span>
               </div>
             </div>
             <div>
-              <p className="text-sm font-bold text-stone-800">
+              <p className="text-sm font-bold text-foreground">
                 {completedCount} de {totalStitches} puntos
               </p>
-              <p className="text-xs text-stone-500 mt-0.5">aprendidos en total</p>
+              <p className="text-xs text-muted-foreground mt-0.5">aprendidos en total</p>
               {completedCount === 0 && (
-                <p className="text-xs text-amber-600 mt-2">¡Empieza con el Punto Derecho! 🧶</p>
+                <p className="text-xs text-amber-700 dark:text-amber-300 mt-2">¡Empieza con el Punto Derecho! 🧶</p>
               )}
               {completedCount > 0 && completedCount < totalStitches && (
-                <Link to="/aprende" className="inline-block text-xs text-amber-600 font-semibold mt-2 hover:underline">
+                <Link to="/aprende" className="inline-block text-xs text-amber-700 dark:text-amber-300 font-semibold mt-2 hover:underline">
                   Continuar aprendiendo →
                 </Link>
               )}
               {completedCount === totalStitches && (
-                <p className="text-xs text-emerald-600 font-semibold mt-2">🎉 ¡Completaste todos los puntos!</p>
+                <p className="text-xs text-emerald-700 dark:text-emerald-300 font-semibold mt-2">🎉 ¡Completaste todos los puntos!</p>
               )}
             </div>
           </div>
@@ -76,17 +76,17 @@ export default function Progress() {
 
         {/* Stats Row */}
         <div className="grid grid-cols-3 gap-2.5">
-          <div className="bg-white rounded-2xl p-3.5 text-center border border-stone-100">
-            <p className="text-2xl font-bold text-amber-700">{completedCount}</p>
-            <p className="text-[10px] text-stone-400 mt-0.5 leading-tight">Puntos<br />aprendidos</p>
+          <div className="bg-card rounded-2xl p-3.5 text-center border border-border">
+            <p className="text-2xl font-bold text-amber-700 dark:text-amber-300">{completedCount}</p>
+            <p className="text-xs text-muted-foreground mt-0.5 leading-tight">Puntos<br />aprendidos</p>
           </div>
-          <div className="bg-white rounded-2xl p-3.5 text-center border border-stone-100">
-            <p className="text-2xl font-bold text-emerald-600">{completedProjects}</p>
-            <p className="text-[10px] text-stone-400 mt-0.5 leading-tight">Proyectos<br />terminados</p>
+          <div className="bg-card rounded-2xl p-3.5 text-center border border-border">
+            <p className="text-2xl font-bold text-emerald-700 dark:text-emerald-300">{completedProjects}</p>
+            <p className="text-xs text-muted-foreground mt-0.5 leading-tight">Proyectos<br />terminados</p>
           </div>
-          <div className="bg-white rounded-2xl p-3.5 text-center border border-stone-100">
+          <div className="bg-card rounded-2xl p-3.5 text-center border border-border">
             <p className="text-2xl font-bold text-blue-500">{inProgressProjects}</p>
-            <p className="text-[10px] text-stone-400 mt-0.5 leading-tight">En<br />progreso</p>
+            <p className="text-xs text-muted-foreground mt-0.5 leading-tight">En<br />progreso</p>
           </div>
         </div>
 
@@ -98,19 +98,19 @@ export default function Progress() {
           const isComplete = done === stitches.length;
 
           return (
-            <div key={levelKey} className="bg-white rounded-2xl border border-stone-100 overflow-hidden">
-              <div className="px-4 py-3 border-b border-stone-50">
+            <div key={levelKey} className="bg-card rounded-2xl border border-border overflow-hidden">
+              <div className="px-4 py-3 border-b border-border">
                 <div className="flex items-center gap-2">
                   <span className="text-base">{level.icon}</span>
-                  <h3 className="font-semibold text-stone-800 text-sm">{level.label}</h3>
-                  {isComplete && <Award className="w-4 h-4 text-amber-500 ml-1" />}
-                  <span className="text-xs text-stone-400 ml-auto">{done}/{stitches.length}</span>
+                  <h2 className="font-semibold text-foreground text-sm">{level.label}</h2>
+                  {isComplete && <Award className="w-4 h-4 text-amber-700 dark:text-amber-300 ml-1" />}
+                  <span className="text-xs text-muted-foreground ml-auto">{done}/{stitches.length}</span>
                 </div>
                 <div className="mt-2">
                   <ProgressBar value={done} max={stitches.length} />
                 </div>
               </div>
-              <div className="px-4 py-2 divide-y divide-stone-50">
+              <div className="px-4 py-2 divide-y divide-border">
                 {stitches.map((s) => {
                   const isDone = completed.includes(s.id);
                   return (
@@ -120,15 +120,15 @@ export default function Progress() {
                       className="flex items-center gap-2.5 py-2.5 group"
                     >
                       {isDone ? (
-                        <CheckCircle2 className="w-4 h-4 text-emerald-500 flex-shrink-0" />
+                        <CheckCircle2 className="w-4 h-4 text-emerald-700 dark:text-emerald-300 flex-shrink-0" />
                       ) : (
-                        <Circle className="w-4 h-4 text-stone-200 flex-shrink-0" />
+                        <Circle className="w-4 h-4 text-muted-foreground/60 flex-shrink-0" />
                       )}
-                      <span className={`text-sm flex-1 ${isDone ? "text-stone-400 line-through" : "text-stone-700 group-hover:text-amber-700"} transition-colors`}>
+                      <span className={`text-sm flex-1 ${isDone ? "text-muted-foreground line-through" : "text-foreground group-hover:text-amber-700"} transition-colors`}>
                         {s.name}
                       </span>
                       {!isDone && (
-                        <span className="text-[10px] text-amber-500 opacity-0 group-hover:opacity-100 transition-opacity">Ir →</span>
+                        <span className="text-xs text-amber-700 dark:text-amber-300 opacity-0 group-hover:opacity-100 transition-opacity">Ir →</span>
                       )}
                     </Link>
                   );

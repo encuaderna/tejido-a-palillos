@@ -47,7 +47,7 @@ export default function YarnCalculator() {
         onClick={() => setOpen(!open)}
         className="w-full flex items-center gap-2 px-4 py-3 bg-amber-50 dark:bg-amber-950/30 hover:bg-amber-100 dark:hover:bg-amber-950/50 transition-colors text-left"
       >
-        <Calculator className="w-4 h-4 text-amber-600 flex-shrink-0" />
+        <Calculator className="w-4 h-4 text-amber-700 dark:text-amber-300 flex-shrink-0" />
         <span className="text-sm font-semibold text-amber-800 dark:text-amber-300">Calculadora ovillos</span>
         <span className="ml-auto text-xs text-muted-foreground">{open ? "▲" : "▼"}</span>
       </button>
@@ -60,7 +60,7 @@ export default function YarnCalculator() {
 
           <div className="grid grid-cols-2 gap-3">
             <div>
-              <label className="text-[10px] text-muted-foreground font-semibold uppercase tracking-wide block mb-1">Ancho (cm)</label>
+              <label className="text-xs text-muted-foreground font-semibold uppercase tracking-wide block mb-1">Ancho (cm)</label>
               <input
                 type="number"
                 min="1"
@@ -71,7 +71,7 @@ export default function YarnCalculator() {
               />
             </div>
             <div>
-              <label className="text-[10px] text-muted-foreground font-semibold uppercase tracking-wide block mb-1">Largo (cm)</label>
+              <label className="text-xs text-muted-foreground font-semibold uppercase tracking-wide block mb-1">Largo (cm)</label>
               <input
                 type="number"
                 min="1"
@@ -84,7 +84,7 @@ export default function YarnCalculator() {
           </div>
 
           <div>
-            <label className="text-[10px] text-muted-foreground font-semibold uppercase tracking-wide block mb-1">Tipo de punto</label>
+            <label className="text-xs text-muted-foreground font-semibold uppercase tracking-wide block mb-1">Tipo de punto</label>
             <select
               value={stitch}
               onChange={(e) => { setStitch(e.target.value); setResult(null); }}
@@ -97,7 +97,7 @@ export default function YarnCalculator() {
           </div>
 
           <div>
-            <label className="text-[10px] text-muted-foreground font-semibold uppercase tracking-wide block mb-1">Palillo</label>
+            <label className="text-xs text-muted-foreground font-semibold uppercase tracking-wide block mb-1">Palillo</label>
             <select
               value={needle}
               onChange={(e) => { setNeedle(e.target.value); setResult(null); }}

@@ -1,3 +1,4 @@
+import reciclarLana from "@/assets/reciclar-lana.webp";
 import React, { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { BookOpen, Library, FolderKanban, TrendingUp, Camera, HelpCircle } from "lucide-react";
@@ -99,7 +100,7 @@ export default function Home() {
                 <div className={`w-9 h-9 rounded-xl flex items-center justify-center ${link.color}`}>
                   <link.icon className="w-5 h-5" />
                 </div>
-                <span className="text-[10px] font-medium text-muted-foreground text-center leading-tight">{link.label}</span>
+                <span className="text-xs font-medium text-muted-foreground text-center leading-tight">{link.label}</span>
               </Link>
             ))}
           </div>
@@ -146,16 +147,16 @@ export default function Home() {
                       <p className="text-sm font-medium text-card-foreground truncate">{p.name}</p>
                       {total > 0 ? (
                         <div className="mt-1">
-                          <div className="w-full h-1.5 bg-stone-100 rounded-full overflow-hidden">
+                          <div className="w-full h-1.5 bg-muted rounded-full overflow-hidden">
                             <div
                               className="h-full bg-primary rounded-full transition-all"
                               style={{ width: `${Math.round((done / total) * 100)}%` }}
                             />
                           </div>
-                          <p className="text-[10px] text-stone-400 mt-0.5">{done}/{total} pasos</p>
+                          <p className="text-xs text-muted-foreground mt-0.5">{done}/{total} pasos</p>
                         </div>
                       ) : (
-                        <p className="text-xs text-stone-400">{p.status === "in_progress" ? "En progreso" : "Pendiente"}</p>
+                        <p className="text-xs text-muted-foreground">{p.status === "in_progress" ? "En progreso" : "Pendiente"}</p>
                       )}
                     </div>
                   </Link>
@@ -181,7 +182,7 @@ export default function Home() {
                     <p className="text-sm font-semibold text-foreground leading-snug">{title}</p>
                     <p className="text-xs text-muted-foreground mt-0.5 leading-relaxed">{desc}</p>
                   </div>
-                  <Link to={path} className="flex-shrink-0 text-[10px] font-semibold text-primary bg-primary/10 px-2 py-1 rounded-lg hover:bg-primary/20 transition-colors whitespace-nowrap self-center">
+                  <Link to={path} className="flex-shrink-0 text-xs font-semibold text-primary bg-primary/10 px-2 py-1 rounded-lg hover:bg-primary/20 transition-colors whitespace-nowrap self-center">
                     {btn}
                   </Link>
                 </div>
@@ -222,7 +223,7 @@ export default function Home() {
           <div className="space-y-4 mb-4">
             <div className="bg-card rounded-xl border border-border overflow-hidden">
               <img
-                src="https://media.base44.com/images/public/6a499333676168de5ddceb6b/4d15f7a47_image.png"
+                src={reciclarLana}
                 alt="Guía técnica: cómo reciclar lana en casa"
                 className="w-full object-contain"
               />
@@ -232,7 +233,7 @@ export default function Home() {
             </div>
             <div className="bg-card rounded-xl border border-border overflow-hidden">
               <img
-                src="https://media.base44.com/images/public/6a499333676168de5ddceb6b/951d3ecb1_image.png"
+                src={reciclarLana}
                 alt="Guía técnica: cómo reciclar lana en casa (segunda parte)"
                 className="w-full object-contain"
               />

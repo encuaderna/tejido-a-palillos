@@ -7,11 +7,11 @@ export default function ProgressBar({ value = 0, max = 100, label, className = "
     <div className={className}>
       {label && (
         <div className="flex justify-between items-center mb-1.5">
-          <span className="text-xs text-stone-500">{label}</span>
+          <span className="text-xs text-muted-foreground">{label}</span>
           <span className="text-xs font-semibold text-primary">{pct}%</span>
         </div>
       )}
-      <div className="w-full h-2 bg-stone-100 rounded-full overflow-hidden">
+      <div className="w-full h-2 bg-muted rounded-full overflow-hidden">
         <div
           className="h-full bg-gradient-to-r from-primary to-accent rounded-full transition-all duration-500"
           style={{ width: `${pct}%` }}
@@ -19,8 +19,8 @@ export default function ProgressBar({ value = 0, max = 100, label, className = "
       </div>
       {!label && (
         <div className="flex justify-between mt-1">
-          <span className="text-[10px] text-stone-400">{value} de {max}</span>
-          <span className="text-[10px] font-medium text-primary">{pct}%</span>
+          <span className="text-xs text-muted-foreground">{value} de {max}</span>
+          <span className="text-xs font-medium text-primary">{pct}%</span>
         </div>
       )}
     </div>

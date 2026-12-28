@@ -43,8 +43,15 @@ export function ThemeProvider({ children }) {
     setDark(window.matchMedia("(prefers-color-scheme: dark)").matches);
   }
 
+  function setTheme(key) {
+    if (key === "system") return setSystemTheme();
+    setFollowSystem(false);
+    localStorage.setItem("theme", key);
+    setDark(key === "dark");
+  }
+
   return (
-    <ThemeContext.Provider value={{ dark, toggle, followSystem, setSystemTheme }}>
+    <ThemeContext.Provider value={{ dark, toggle, followSystem, setSystemTheme, setTheme }}>
       {children}
     </ThemeContext.Provider>
   );

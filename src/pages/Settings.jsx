@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import AjustesLectura from "@/components/AjustesLectura";
 import PageHeader from "@/components/PageHeader";
 import { useTheme } from "@/lib/ThemeContext";
 import { Sun, Moon, Monitor, Trash2, AlertTriangle, CheckCircle2 } from "lucide-react";
@@ -26,25 +27,13 @@ const THEME_OPTIONS = [
 ];
 
 export default function Settings() {
-  const { dark, toggle, followSystem, setSystemTheme } = useTheme();
+  const { dark, followSystem, setTheme } = useTheme();
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [deleted, setDeleted] = useState(false);
 
   const currentTheme = followSystem ? "system" : dark ? "dark" : "light";
 
-  function handleThemeSelect(key) {
-    if (key === "system") {
-      setSystemTheme();
-    } else if (key === "dark" && !dark) {
-      if (followSystem) setSystemTheme(); // reset to system first so toggle works correctly
-      toggle();
-    } else if (key === "light" && dark) {
-      if (followSystem) setSystemTheme();
-      toggle();
-    } else if (key !== currentTheme) {
-      toggle();
-    }
-  }
+  const handleThemeSelect = setTheme;
 
   function handleDeleteAll() {
     clearAllData();
@@ -85,6 +74,14 @@ export default function Settings() {
           </div>
         </section>
 
+        {/* Lectura */}
+        <section className="bg-card rounded-2xl border border-border overflow-hidden">
+          <div className="px-4 py-3 border-b border-border">
+            <h2 className="text-xs font-bold text-muted-foreground uppercase tracking-wide">Lectura y vista</h2>
+          </div>
+          <div className="p-4"><AjustesLectura /></div>
+        </section>
+
         {/* Eliminar datos */}
         <section className="bg-card rounded-2xl border border-border overflow-hidden">
           <div className="px-4 py-3 border-b border-border">
@@ -97,7 +94,7 @@ export default function Settings() {
             </p>
 
             {deleted ? (
-              <div className="flex items-center gap-2 text-emerald-600 bg-emerald-50 dark:bg-emerald-900/20 rounded-xl p-3">
+              <div className="flex items-center gap-2 text-emerald-700 dark:text-emerald-300 bg-emerald-50 dark:bg-emerald-900/20 rounded-xl p-3">
                 <CheckCircle2 className="w-4 h-4 flex-shrink-0" />
                 <p className="text-sm font-medium">Todos los datos han sido eliminados.</p>
               </div>

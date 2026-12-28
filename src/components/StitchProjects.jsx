@@ -6,38 +6,38 @@ const LEVEL_CONFIG = {
   niños: {
     label: "Niños",
     icon: "🌟",
-    badge: "bg-violet-100 text-violet-700 border-violet-200",
-    tab: "bg-violet-500 text-white",
-    tabInactive: "text-violet-600 hover:bg-violet-50",
-    card: "border-violet-100 bg-violet-50/30",
-    stepColor: "text-violet-500",
+    badge: "bg-violet-100 dark:bg-violet-950/40 text-violet-700 dark:text-violet-300 border-violet-200 dark:border-violet-900",
+    tab: "bg-violet-600 text-white",
+    tabInactive: "text-violet-700 dark:text-violet-300 hover:bg-violet-50",
+    card: "border-violet-100 dark:border-violet-900 bg-violet-50/30 dark:bg-violet-950/40",
+    stepColor: "text-violet-700 dark:text-violet-300",
   },
   básico: {
     label: "Básico",
     icon: "🧶",
-    badge: "bg-emerald-100 text-emerald-700 border-emerald-200",
-    tab: "bg-emerald-500 text-white",
-    tabInactive: "text-emerald-600 hover:bg-emerald-50",
-    card: "border-emerald-100 bg-emerald-50/20",
-    stepColor: "text-emerald-500",
+    badge: "bg-emerald-100 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-900",
+    tab: "bg-emerald-700 text-white",
+    tabInactive: "text-emerald-700 dark:text-emerald-300 hover:bg-emerald-50",
+    card: "border-emerald-100 dark:border-emerald-900 bg-emerald-50/20 dark:bg-emerald-950/40",
+    stepColor: "text-emerald-700 dark:text-emerald-300",
   },
   intermedio: {
     label: "Intermedio",
     icon: "🪡",
-    badge: "bg-amber-100 text-amber-700 border-amber-200",
-    tab: "bg-amber-500 text-white",
-    tabInactive: "text-amber-600 hover:bg-amber-50",
-    card: "border-amber-100 bg-amber-50/20",
-    stepColor: "text-amber-500",
+    badge: "bg-amber-100 dark:bg-amber-950/40 text-amber-700 dark:text-amber-300 border-amber-200 dark:border-amber-900",
+    tab: "bg-amber-700 text-white",
+    tabInactive: "text-amber-700 dark:text-amber-300 hover:bg-amber-50",
+    card: "border-amber-100 dark:border-amber-900 bg-amber-50/20 dark:bg-amber-950/40",
+    stepColor: "text-amber-700 dark:text-amber-300",
   },
   avanzado: {
     label: "Avanzado",
     icon: "⭐",
     badge: "bg-rose-100 text-rose-700 border-rose-200",
-    tab: "bg-rose-500 text-white",
-    tabInactive: "text-rose-600 hover:bg-rose-50",
-    card: "border-rose-100 bg-rose-50/20",
-    stepColor: "text-rose-500",
+    tab: "bg-rose-700 text-white",
+    tabInactive: "text-rose-700 dark:text-rose-300 hover:bg-rose-50",
+    card: "border-rose-100 dark:border-rose-900 bg-rose-50/20 dark:bg-rose-950/40",
+    stepColor: "text-rose-700 dark:text-rose-300",
   },
 };
 
@@ -72,7 +72,7 @@ export default function StitchProjects({ projects, stitchName }) {
               <span>{c.icon}</span>
               {c.label}
               {p.level === "niños" && !isActive && (
-                <span className="ml-0.5 text-[9px] bg-violet-100 text-violet-600 px-1 rounded-full font-bold">KIDS</span>
+                <span className="ml-0.5 text-[11px] bg-violet-100 dark:bg-violet-950/40 text-violet-700 dark:text-violet-300 px-1 rounded-full font-bold">KIDS</span>
               )}
             </button>
           );
@@ -85,8 +85,8 @@ export default function StitchProjects({ projects, stitchName }) {
           {/* Header */}
           <div className="flex items-start justify-between gap-2 mb-3">
             <div>
-              <h4 className="font-semibold text-foreground font-heading text-sm leading-tight">{activeProject.title}</h4>
-              <span className={`inline-flex items-center gap-1 mt-1 text-[10px] font-semibold px-2 py-0.5 rounded-full border ${cfg.badge}`}>
+              <h3 className="font-semibold text-foreground font-heading text-sm leading-tight">{activeProject.title}</h3>
+              <span className={`inline-flex items-center gap-1 mt-1 text-xs font-semibold px-2 py-0.5 rounded-full border ${cfg.badge}`}>
                 {cfg.icon} {cfg.label}
                 {activeProject.level === "niños" && <span className="font-bold">· Apto para niños</span>}
               </span>
@@ -110,7 +110,7 @@ export default function StitchProjects({ projects, stitchName }) {
             <p className="text-[11px] font-semibold text-muted-foreground uppercase tracking-wide mb-1.5">Pasos</p>
             <ol className="space-y-1.5">
               {activeProject.steps.map((step, i) => (
-                <li key={i} className="flex gap-2 text-xs text-stone-700">
+                <li key={i} className="flex gap-2 text-xs text-foreground">
                   <span className={`font-bold flex-shrink-0 ${cfg.stepColor}`}>{i + 1}.</span>
                   <span className="leading-relaxed text-foreground">{step}</span>
                 </li>
@@ -121,7 +121,7 @@ export default function StitchProjects({ projects, stitchName }) {
           {/* Tip */}
           {activeProject.tips && (
             <div className="bg-card/70 rounded-xl px-3 py-2 border border-border mb-3">
-              <p className="text-xs text-stone-600 flex gap-1.5 items-start">
+              <p className="text-xs text-muted-foreground flex gap-1.5 items-start">
                 <span className="flex-shrink-0">💡</span>
                 <span className="italic">{activeProject.tips}</span>
               </p>

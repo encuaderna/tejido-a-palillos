@@ -27,7 +27,7 @@ export default function StitchLibrary() {
       <div className="max-w-2xl mx-auto px-4 py-4 space-y-4">
         <SearchFilter search={search} onSearchChange={setSearch} level={level} onLevelChange={setLevel} />
         {filtered.length === 0 ? (
-          <div className="text-center py-12 text-stone-400">
+          <div className="text-center py-12 text-muted-foreground">
             <p className="text-lg">🧶</p>
             <p className="text-sm mt-2">No se encontraron puntos</p>
           </div>

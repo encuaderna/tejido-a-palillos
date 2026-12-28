@@ -61,10 +61,10 @@ export default function ShoppingList({ project }) {
         className="flex items-center justify-between w-full text-left px-4 py-3 bg-emerald-50 dark:bg-emerald-950/30 hover:bg-emerald-100 dark:hover:bg-emerald-950/50 transition-colors"
       >
         <div className="flex items-center gap-2">
-          <ShoppingCart className="w-4 h-4 text-emerald-600 flex-shrink-0" />
+          <ShoppingCart className="w-4 h-4 text-emerald-700 dark:text-emerald-300 flex-shrink-0" />
           <span className="text-sm font-semibold text-emerald-800 dark:text-emerald-300">Lista tienda</span>
           {doneCount > 0 && (
-            <span className="text-xs font-medium text-emerald-600 bg-emerald-100 dark:bg-emerald-900 px-1.5 py-0.5 rounded-full">{doneCount}/{materials.length}</span>
+            <span className="text-xs font-medium text-emerald-700 dark:text-emerald-300 bg-emerald-100 dark:bg-emerald-900 px-1.5 py-0.5 rounded-full">{doneCount}/{materials.length}</span>
           )}
         </div>
         {open ? <ChevronUp className="w-4 h-4 text-emerald-400" /> : <ChevronDown className="w-4 h-4 text-emerald-400" />}
@@ -79,11 +79,11 @@ export default function ShoppingList({ project }) {
               className="flex items-center gap-2 w-full text-left group"
             >
               {checked[item] ? (
-                <CheckSquare className="w-4 h-4 text-emerald-500 flex-shrink-0" />
+                <CheckSquare className="w-4 h-4 text-emerald-700 dark:text-emerald-300 flex-shrink-0" />
               ) : (
-                <Square className="w-4 h-4 text-stone-300 flex-shrink-0 group-hover:text-stone-400" />
+                <Square className="w-4 h-4 text-muted-foreground flex-shrink-0 group-hover:text-foreground" />
               )}
-              <span className={`text-sm leading-snug ${checked[item] ? "line-through text-stone-300" : "text-stone-700"}`}>
+              <span className={`text-sm leading-snug ${checked[item] ? "line-through text-muted-foreground" : "text-foreground"}`}>
                 {item}
               </span>
             </button>
@@ -92,7 +92,7 @@ export default function ShoppingList({ project }) {
           {doneCount > 0 && (
             <button
               onClick={reset}
-              className="flex items-center gap-1.5 text-xs text-stone-400 hover:text-stone-600 transition-colors mt-1 pt-1 border-t border-stone-200 w-full"
+              className="flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground transition-colors mt-1 pt-1 border-t border-border w-full"
             >
               <RotateCcw className="w-3 h-3" /> Reiniciar lista
             </button>

@@ -4,7 +4,7 @@ import PageHeader from "@/components/PageHeader";
 const SHARE_LINKS = [
   {
     name: "WhatsApp",
-    color: "bg-green-500",
+    color: "bg-green-700",
     icon: "💬",
     getUrl: (text) => `https://wa.me/?text=${encodeURIComponent(text)}`,
   },
@@ -42,9 +42,9 @@ export default function SharePage() {
       <PageHeader title="Compartir" subtitle="Comparte tu pasión por el tejido" />
 
       <div className="max-w-2xl mx-auto px-4 py-6 space-y-6">
-        <div className="bg-white rounded-2xl p-5 border border-stone-100 text-center">
+        <div className="bg-card rounded-2xl p-5 border border-border text-center">
           <p className="text-4xl mb-3">🧶</p>
-          <p className="text-sm text-stone-600 leading-relaxed">{shareText}</p>
+          <p className="text-sm text-muted-foreground leading-relaxed">{shareText}</p>
         </div>
 
         <div className="grid grid-cols-2 gap-3">
@@ -71,8 +71,8 @@ export default function SharePage() {
           </button>
         )}
 
-        <div className="bg-amber-50 rounded-2xl p-4 border border-amber-100">
-          <p className="text-xs text-amber-800">
+        <div className="bg-amber-50 dark:bg-amber-950/40 rounded-2xl p-4 border border-amber-100 dark:border-amber-900">
+          <p className="text-xs text-amber-800 dark:text-amber-300">
             <strong>📸 Instagram:</strong> Como Instagram no permite compartir texto directo, se abrirá la app. 
             Puedes copiar el texto y pegarlo en tu historia o publicación.
           </p>

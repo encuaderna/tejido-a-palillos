@@ -1,6 +1,6 @@
 import React from "react";
 
-const SPRITE_URL = "https://media.base44.com/images/public/6a499333676168de5ddceb6b/c33cbe9c8_Gemini_Generated_Image_nx6ym1nx6ym1nx6y.png";
+import SPRITE_URL from "@/assets/muestras.webp";
 
 const COLS = 5;
 const ROWS = 3;
